@@ -61,20 +61,29 @@ Las reglas completas están en **`CLAUDE.md`** (Claude las carga solo). Resumen:
 | Historial de cambios (lo último arriba) | `design-system/changelog.md` |
 | Comando para sincronizar con Figma | `/sync-ui-kit` (`.claude/commands/sync-ui-kit.md`) |
 
-## 5. Decisiones recientes que hay que respetar (20 al 23 de noviembre)
+## 5. Decisiones recientes que hay que respetar (20 al 27 de noviembre)
 
 Detalle completo en `design-system/changelog.md`. Lo principal:
 
 - **Coral 600 retirado del kit.** El acento de texto sobre claro (etiquetas, badges) es Navy 600. El coral corporativo (Coral 500, #FF5959) queda para cifras, líneas, barras, hover y fondos oscuros.
-- **Excepciones de contraste aprobadas** (coral como texto): las cifras destacadas (incluidas las de Mercados en Productos, también sobre crema), el año del acordeón de documentos y el hover del botón terciario (texto, subrayado y flecha en Coral 500).
+- **Excepciones de contraste aprobadas** (coral como texto): las cifras destacadas (incluidas las de Mercados en Productos, también sobre crema), el año del acordeón de documentos, los años y números del recorrido, la etiqueta "Valores" de Nosotros y el hover del botón terciario y de los accesos de tarjetas y filas ("Ver noticia", ofertas, buscador, "Ver perfil"): texto, subrayado y flecha en Coral 500 sobre todo fondo claro, crema incluido (token `--color-text-link-hover`).
 - **Botón de acento sobre fondos oscuros, foto o video:** blanco con texto Navy 900; hover Navy 100.
-- **Fotos y videos:** ya no van en círculos. Son rectángulos 16:9 con bordes `--radius-xl` (home, compañía integrada, soluciones, marcas, relato); en la integración vertical (recorrido) van en vertical 4:5. Los pasos inactivos llevan un tinte azul suave, no blanco y negro.
+- **Fotos y videos:** ya no van en círculos. Son rectángulos 16:9 con bordes `--radius-xl` (compañía integrada, soluciones, marcas, relato, Estrategia ABC); en la integración vertical (recorrido) van en vertical 4:5. Los pasos inactivos llevan un tinte azul suave, no blanco y negro.
 - **Tipografía:** Título 2 en Sora 400 y Título 3 en Sora 500 (se carga Sora 500 en todas las páginas). Pestaña activa del sub-menú de Inversionistas en Manrope 700 e inactivas en gris claro.
 - **Cifras:** solo líneas horizontales, sin divisores verticales.
-- **Nuestras marcas (Productos):** el video se ve siempre (sin estado previo), sin contorno, título a la izquierda y más aire arriba y abajo (`.section--spacious`).
+- **Nuestras marcas (Productos):** rectángulos con contorno y logo en color; con hover, el video llena el rectángulo, el logo pasa a blanco y aparece "Ir al sitio". Título a la izquierda y más aire arriba y abajo (`.section--spacious`).
 - **GLOBALG.A.P.** ya no va (eliminada de Productos, Sustentabilidad y preguntas frecuentes).
-- **Home › Productos:** mano tipo cursor en lugar del play; "Ver productos" fuera del video, como botón terciario.
-- **Productos › Mercados:** botón "Contacto" a la derecha de las oficinas, lleva a `contacto.html#oficinas`.
+- **Menú principal:** Nosotros · Productos · Sustentabilidad · Inversionistas.
+- **Inicio:**
+  - "Your salmon solution partner": plato recortado (`.cutout-photo`, `assets/img/plato.webp`) en lugar de la foto con video; "Ver productos" como botón terciario bajo el texto.
+  - Integración vertical después de "Una salmonera del sur de Chile": es el Web Component `<vertical-integration>` en `js/layout.js`, compartido con Productos (un cambio se ve en ambas). Fotos definitivas de los seis pasos, sin videos.
+  - "Conoce nuestro desempeño" con fondo de agua (`.section--water`, `assets/img/fondo-conoce.jpg`).
+- **Productos:**
+  - Catálogo con la mesa de madera de fondo (`.section--table`) y el plato de tataki a la derecha (`.catalog-cta__plate`); sin arco abajo.
+  - Mercados: oficinas Puerto Montt, Miami y Shanghái (también en el globo), cifras en coral, sin botón Contacto.
+- **Nosotros:** etiqueta "Valores" en coral sobre la lista de valores.
+- **Gobernanza:** sin la sección Políticas (también salió del buscador).
+- **Sustentabilidad › Estrategia ABC:** foto 16:9 en lugar de las metas con cifras (fotos provisorias).
 - Se probó y **se revirtió** el cambio de tamaños del año y del hito en Nuestra historia (Nosotros): quedó como estaba.
 
 ## 6. Pendientes y temas abiertos
@@ -82,20 +91,21 @@ Detalle completo en `design-system/changelog.md`. Lo principal:
 **Para llevar a Figma** (hechos en código, marcados "pendiente de Figma" en `tokens.css` y en el changelog): tokens de color nuevos (botón de acento sobre oscuro, acento Navy 600, cifras en coral sobre crema, grises Ink 400/500, verde y rojo de variación), pesos de Título 2 y 3, cifras, pestaña activa, `--icon-xl`, el ícono de mano `i-hand` y los íconos dibujados a mano. Usar `/sync-ui-kit` cuando el Figma esté al día.
 
 **Material:**
-- La foto recortada del home (`assets/img/home-productos.webp`) viene de un archivo de 514 px de ancho y se ve blanda en pantallas retina: pedir la misma composición al doble (≈ 1200 px).
 - Fotos definitivas: se le pasó a la diseñadora del cliente esta especificación (JPG 80–90 %, sRGB, sin texto encima, sujeto al centro):
   - horizontal 3:2, mínimo 2400 × 1600;
   - cuadrada 1:1, mínimo 1600 × 1600;
   - retrato 4:5, mínimo 1200 × 1500.
   - Los videos de los heros van aparte.
+- Foto de fondo + plato por separado (como el catálogo de Productos): fondo 2400 × 1600 JPG y plato PNG transparente de 1600 × 1600 con su sombra. Si viene en una sola imagen de 2400 px, dejar 500 px de margen a cada lado; en mobile, versión vertical de 1125 × 2600.
+- Estrategia ABC (Sustentabilidad): faltan las tres fotos definitivas (horizontales 2400 × 1600, se recortan a 16:9).
 - Contenidos marcados `[contenido por definir]` y fotos `[foto por definir]` siguen en espera del cliente. De las 54 noticias, solo las 9 más recientes tienen foto real.
 
 **Detalles vistos y no resueltos (decidir si se hacen):**
-- Nuestras marcas no tiene muestra en `kit.html`.
-- El comportamiento "video solo en hover" (`data-hover-video` en `js/components.js`) ya no lo usa ninguna página.
-- El círculo detrás de la imagen del catálogo sigue redondo (no tiene foto adentro).
+- Nuestras marcas y el catálogo no tienen muestra en `kit.html`.
+- La foto con video (`[data-media-circle]`) quedó en el kit sin uso en páginas.
 - Las cifras de Mercados, desde tablet, quedaron sin ninguna línea (se podría agregar una arriba y otra abajo).
-- En Productos solo aparecen las oficinas de Puerto Montt y Miami; Contacto también muestra Santiago.
+- Shanghái está en Productos pero no en Contacto ni en el footer (`OFFICES` en `js/layout.js`): falta su dirección y teléfono.
+- Los recorridos de Nosotros y Sustentabilidad siguen con fotos y videos provisorios.
 
 **En prueba** (pueden cambiar): sección oscura `.section--inverse`, transiciones Apertura y Horizonte entre secciones, la frase que cambia en el hero del inicio (`css/pruebas.css`).
 
