@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Header: sin lupa en la barra utilitaria
+- Figma pendiente · Código ✓ · Pedido de Felipe. Sale el ícono del buscador de la barra utilitaria (desktop): quedan Contacto, Noticias y ES/EN. En desktop se busca desde el campo del menú hamburguesa; en mobile y tablet se mantiene la lupa junto a la hamburguesa.
+
 ## 2026-12-14 · Header y menú: nueva estructura de enlaces
 - Figma pendiente · Código ✓ · Pedido de Felipe. Barra utilitaria del header (desktop): quedan solo Contacto, Noticias y el switch ES/EN (más el ícono del buscador); salen Portal Proveedores y Diving X. Menú hamburguesa: Portal Proveedores pasa a "La compañía" (Nosotros, Trabaja con Nosotros, Portal Proveedores, Noticias); "Negocio" sigue igual. El grupo "Portales" de la franja inferior queda sin enlaces y no se muestra; Recursos se mantiene. Diving X se agregará cuando esté listo (`MENU_PORTALS` / `UTILITY` en `js/layout.js`).
 

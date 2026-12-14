@@ -271,7 +271,7 @@
   /* ======================================================================
      <site-header>
        Dos filas en desktop: barra utilitaria (Contacto · Noticias ·
-       buscador · ES/EN) y fila principal (logo · accesos centrados · hamburguesa).
+       ES/EN; el buscador está en el menú) y fila principal (logo · accesos centrados · hamburguesa).
        variant="overlay"   Transparente sobre el hero; pasa a sólido al hacer scroll.
        (sin variant)       Sólido desde el inicio (páginas interiores).
        current="..."       Acceso activo (nosotros | productos | sustentabilidad | inversionistas).
@@ -325,7 +325,6 @@
               '<ul class="header__utility-list" role="list">' +
                 UTILITY.map(function (l) { return '<li><a class="hit" href="' + l.href + '">' + esc(l.label) + '</a></li>'; }).join('') +
               '</ul>' +
-              '<button type="button" class="header__utility-icon hit" data-open-search aria-haspopup="dialog" aria-label="Buscar en el sitio">' + icon('search') + '</button>' +
               langSwitch('header__lang') +
             '</div>' +
           '</div>' +
