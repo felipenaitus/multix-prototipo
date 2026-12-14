@@ -513,7 +513,7 @@ window.MX_SEARCH = {
     ["Reporte de Sostenibilidad 2024","30 abr 2025 · PDF 9,1 MB","2024","gobernanza","Reportes ESG","gobernanza.html#reportes-esg"],
     ["Indicadores ESG 2024 (GRI y SASB)","30 abr 2025 · XLSX 610 KB","2024","gobernanza","Reportes ESG","gobernanza.html#reportes-esg"],
     ["Reporte de Sostenibilidad 2023","30 abr 2024 · PDF 8,7 MB","2023","gobernanza","Reportes ESG","gobernanza.html#reportes-esg"],
-    ["Memoria Integrada 2024","abr 2025 · PDF 18 MB","2024","sustentabilidad","Documentos","sustentabilidad.html#docs-title"],
+    ["Memoria Integrada 2025","abr 2026 · PDF 12,4 MB","2025","sustentabilidad","Documentos","sustentabilidad.html#docs-title"],
     ["Informe TCFD 2024","jul 2024 · PDF 2,1 MB","2024","sustentabilidad","Documentos","sustentabilidad.html#docs-title"],
     ["Reporte de Sostenibilidad 2022","may 2023 · PDF 9,4 MB","2022","sustentabilidad","Documentos","sustentabilidad.html#docs-title"],
     ["Reporte de Sostenibilidad 2021 [contenido por definir]","may 2022 · PDF 8,8 MB","2021","sustentabilidad","Documentos","sustentabilidad.html#docs-title"],
