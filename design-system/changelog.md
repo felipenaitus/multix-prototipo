@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Inicio: menos espacio entre las cifras y Control en cada etapa
+- Código ✓ · Pedido de Felipe. La segunda sección del inicio pasa a `section--joined` (sin espacio superior propio): entre ambas queda el aire de una sola sección (72 a 128 px según el ancho) en vez de dos.
+
 ## 2026-12-14 · Nosotros: Nos mueve el desarrollo de las personas
 - Código ✓ · Pedido de Felipe. Título nuevo; los dos pilares (`.pillars`) y la cifra total (`.figure-total`) se reemplazan por dos cifras (`.stats`: +6.000 colaboradores y % de contratación local, por definir) y el slider con texto (`.photo-slider--story`) con tres fotos: Formación y desarrollo, Comité de Equidad de Género y Cross Check. Textos de ejemplo a partir de los temas que dio Felipe, marcados `[contenido por definir]`; fotos provisorias.
 
