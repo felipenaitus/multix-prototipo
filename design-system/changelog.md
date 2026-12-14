@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Subpáginas de Inversionistas sin bajadas
+- Código ✓ · Pedido de Felipe. En Centro de Resultados, Gobernanza, Calendario y Eventos, Acción y Contacto Inversionistas se quitan las bajadas bajo el título de la página y bajo los títulos de sección (quedan solo los títulos). En el contacto IR se mantiene "Para consultas de accionistas, analistas e inversionistas." y se le quita el marcador [contenido por definir] (Inversionistas, Contacto Inversionistas y Contacto).
+
 ## 2026-12-14 · Inversionistas: textos del cliente
 - Código ✓ · Contenido entregado por el cliente ("Contenido Pagina Inversionistas (General).docx"):
   - Intro: título "Relación con Inversionistas" y texto introductorio.
