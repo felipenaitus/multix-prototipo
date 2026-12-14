@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: Una salmonicultura moderna y responsable
+- Figma pendiente · Código ✓ · Pedido de Felipe. Nueva sección después de La proteína del futuro, con cuatro pilares con foto: "Una operación eficiente y responsable" (alimentación remota), "Cuidamos a las personas que hacen la salmonicultura posible" (buzo Cross Check), "Integramos tecnología para cuidar los recursos naturales" (Multisea) y "La innovación al servicio de una salmonicultura resiliente" (maqueta de redes). Nueva variante `.pillars--four` (los cuatro en fila desde 1024 px, 2 y 2 en tablet). Fotos provisorias del prototipo [foto por definir].
+
 ## 2026-12-14 · Sustentabilidad: Estrategia ABC primero
 - Código ✓ · Pedido de Felipe. La sección Estrategia ABC pasa a ser la primera de la página, justo después del hero. El resto mantiene su orden: intro con cifras, memoria integrada, transparencia y reportes, la proteína del futuro, operaciones, comunidades, certificaciones, proyectos y preguntas frecuentes.
 

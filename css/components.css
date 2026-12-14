@@ -8508,6 +8508,15 @@ html:not(.js) .company-visual__tag {
   }
 }
 
+/* Cuatro pilares (.pillars--four): 2 y 2 en tablet y los cuatro en fila desde
+   1024 px, solo con foto y título. Sustentabilidad › Una salmonicultura moderna. */
+@media (min-width: 1024px) {
+  .pillars.pillars--four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-32);
+  }
+}
+
 @media (min-width: 1024px) {
   .pillars {
     gap: var(--space-64);
