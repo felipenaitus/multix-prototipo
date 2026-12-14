@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Nosotros: cifras en coral sobre crema
+- Código ✓ · Pedido de Felipe. Las cinco cifras de Presentes en el sur de Chile (fondo crema) pasan de Navy 600 a Coral 500, como en la home. Segunda excepción acotada a la regla "sin coral sobre crema", en `tokens.css` (`.section--subtle .home-stats`); la regla sigue para el resto.
+
 ## 2026-12-14 · Nosotros: cifras de Presentes en el sur de Chile
 - Código ✓ · Pedido de Felipe. Las cuatro cifras (regiones, comunas, localidades, centros de cultivo) se reemplazan por cinco: 40 años de trayectoria, 8 pisciculturas, 105 concesiones de agua de mar, 3 plantas de proceso y 3 marcas propias. Pasan a `.stats--five` (las cinco en una fila desde 1024 px, como en la home).
 

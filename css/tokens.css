@@ -218,6 +218,12 @@
   --color-bg-accent-hover: var(--color-coral-500);
 }
 
+/* Excepción: las cifras de Nosotros › Presentes en el sur de Chile van en Coral
+   500 sobre crema, como las cifras destacadas sobre blanco (Felipe, 2026-12-14) */
+.section--subtle .home-stats {
+  --color-text-accent-on-dark: var(--color-coral-500);
+}
+
 /* Menú hamburguesa desde tablet: el panel es transparente sobre el sitio oscurecido,
    así que su contenido usa los colores sobre oscuro (textos blancos, secundarios
    Navy 300, líneas Navy 600, hover Navy 900) y, sin coral sobre azul, las
