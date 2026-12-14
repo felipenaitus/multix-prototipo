@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: sin línea sobre la memoria
+- Código ✓ · Pedido de Felipe. La sección de la memoria pasa de `.section--continued` a `.section--joined`: sale la línea que quedaba bajo el cierre de las métricas; entre ambas queda solo el aire de una sección.
+
 ## 2026-12-14 · Sustentabilidad: solo la memoria más reciente
 - Código ✓ · Pedido de Felipe. "Memoria integrada y documentos" pasa a "Memoria integrada": solo el acceso a la última memoria, con el bloque destacado de Centro de Resultados (`.annual-featured`), y "Ver memorias anteriores" a `centro-de-resultados.html#memoria-anual`. Bajada genérica, sin año. Ajuste de Felipe: sin textos sobre la portada (salen "Más reciente", el título y los datos); quedan la portada y los botones. Salen los acordeones de Reportes ESG y Políticas (y sus entradas en el buscador). Se ajustan la descripción de la página, la ficha de Sustentabilidad en el buscador y la pregunta frecuente sobre la memoria.
 
