@@ -7087,10 +7087,11 @@ html:not(.js) .company-visual__tag {
   color: var(--color-text-brand);
 }
 
+/* Flecha blanca sobre coral: nunca azul sobre coral (pedido del cliente, 2026-12-14) */
 .offer-row:hover .offer-row__arrow {
   border-color: var(--color-bg-accent);
   background: var(--color-bg-accent);
-  color: var(--color-text-on-accent);
+  color: var(--color-text-inverse);
 }
 
 .offer-row:hover .offer-row__arrow .icon {

@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Ofertas por región: flecha blanca sobre coral
+- Código ✓ · Pedido del cliente vía Felipe: nunca azul sobre coral. En el hover de `.offer-row` (Inicio › Trabaja con nosotros) la flecha del círculo Coral 400 pasa de Ink 900 a blanco (`--color-text-inverse`). Ojo: choca con CLAUDE.md §4 ("nunca texto blanco sobre coral", por contraste: blanco sobre Coral 400 ≈ 2,3:1); aquí es un ícono, no texto, y manda el pedido del cliente. Falta decidir si la regla vale también para el botón de acento (texto Ink 900 sobre Coral 400).
+
 ## 2026-12-14 · Inicio: menos espacio entre las cifras y Control en cada etapa
 - Código ✓ · Pedido de Felipe. La segunda sección del inicio pasa a `section--joined` (sin espacio superior propio): entre ambas queda el aire de una sola sección (72 a 128 px según el ancho) en vez de dos.
 
