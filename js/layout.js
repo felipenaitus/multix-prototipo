@@ -212,10 +212,11 @@
     href: 'noticia.html?id=accidentabilidad'
   };
 
-  // internal: página del sitio (sin pestaña nueva ni ícono de enlace externo).
-  // Vacío por ahora: Portal Proveedores pasó a "La compañía" y Diving X se
-  // agrega cuando esté listo. Sin enlaces, el grupo "Portales" no se muestra.
-  var MENU_PORTALS = [];
+  // internal: página del sitio (sin pestaña nueva ni ícono de enlace externo)
+  var MENU_PORTALS = [
+    { label: 'Portal Proveedores', href: 'proveedores.html', internal: true },
+    { label: 'Diving X', href: '#' }
+  ];
   // external: sitio externo (pestaña nueva e ícono de enlace externo, como en Portales)
   var MENU_RESOURCES = [
     { label: 'Contacto', href: 'contacto.html' },

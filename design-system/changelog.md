@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Menú: vuelve el grupo Portales
+- Código ✓ · Corrección de Felipe. La salida de Diving X y Portal Proveedores era solo para la barra utilitaria del header. En la franja inferior del menú vuelve "Portales" (Portal Proveedores y Diving X), como antes. Portal Proveedores sigue también en "La compañía".
+
 ## 2026-12-14 · Header: sin lupa en la barra utilitaria
 - Figma pendiente · Código ✓ · Pedido de Felipe. Sale el ícono del buscador de la barra utilitaria (desktop): quedan Contacto, Noticias y ES/EN. En desktop se busca desde el campo del menú hamburguesa; en mobile y tablet se mantiene la lupa junto a la hamburguesa.
 
