@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Lista con foto: títulos en Sora 200
+- Código ✓ · Pedido de Felipe (Sora 300 se veía igual). Los títulos de `.media-switch` pasan a Sora 200 (`--text-display-light-weight`). Excepción a CLAUDE.md §2.6, que reserva Sora 200 para el Display destacado; avisado a Felipe.
+
 ## 2026-12-14 · Lista con foto: títulos más livianos
 - Código ✓ · Pedido de Felipe. Los títulos de `.media-switch` bajan de Sora 500 (peso del Título 3) a Sora 300 (peso del Título 1, `--text-h1-weight`); mismo tamaño.
 
