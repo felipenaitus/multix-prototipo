@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Mercados: cifras con el + adelante
+- Código ✓ · Pedido de Felipe. En las cifras de Mercados (Productos) el "+" va siempre antes del número, en las tres: +30, +400 y +90 mil (antes "30+" y "90 mil"). Se quita el marcador [contenido por definir] de sus textos.
+
 ## 2026-12-14 · Certificaciones y membresías: logo siempre visible
 - Código ✓ · Pedido del cliente vía Felipe (la gente reconoce el logo). En la grilla de certificaciones y membresías (`.cert-grid`, Productos y Sustentabilidad) el logo sale del desplegable y queda arriba de cada celda, en sus colores originales y a la altura de `--size-cert-logo`; debajo, el nombre, su bajada y el "+". Al hacer clic se abre solo la descripción. El logo va con `alt=""` porque el nombre ya está escrito al lado.
 
