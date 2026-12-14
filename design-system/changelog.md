@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Footer: sin Legislación
+- Código ✓ · Pedido de Felipe. Sale "Legislación" del grupo Información del footer; quedan Preguntas Frecuentes y Canal de Denuncias. La página `legislacion.html` se mantiene, pero ya no tiene acceso desde el sitio.
+
 ## 2026-12-14 · Cifras: unidad chica
 - Figma pendiente · Código ✓ · Pedido de Felipe. Nuevo `.stat__unit`: la unidad junto a la cifra va en Cifra S ("118 mil" en Inversionistas), para que "118 mil" no quede pegado a la cifra siguiente en la fila de cinco. Se agrega al kit junto con la muestra de `.stats--five`, que faltaba.
 
