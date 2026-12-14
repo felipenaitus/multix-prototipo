@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Menú: sin grupo Portales
+- Código ✓ · Pedido de Felipe. Sale el grupo "Portales" de la franja inferior del menú (Portal Proveedores ya está en "La compañía"; Diving X se agrega cuando esté listo). En la franja quedan Recursos, el idioma (mobile y tablet) y las redes sociales.
+
 ## 2026-12-14 · Menú: vuelve el grupo Portales
 - Código ✓ · Corrección de Felipe. La salida de Diving X y Portal Proveedores era solo para la barra utilitaria del header. En la franja inferior del menú vuelve "Portales" (Portal Proveedores y Diving X), como antes. Portal Proveedores sigue también en "La compañía".
 
