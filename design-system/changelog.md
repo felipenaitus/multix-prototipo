@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: sale Proyectos de alto estándar
+- Código ✓ · Pedido de Felipe. Se elimina la sección (integración vertical `.journey--four`, que sigue en el kit). Preguntas frecuentes deja `section--continued`: ahora viene después del crema de Certificaciones y no lleva línea. Orden de la página actualizado en ui-kit.md.
+
 ## 2026-12-14 · Sustentabilidad: sección Comunidades
 - Figma pendiente · Código ✓ · Pedido de Felipe, con sus textos. "Vinculación comunitaria" pasa a "Comunidades": bajada nueva, tres pilares con foto, título y texto (Educación, Vinculación comunitaria, Orgullo por el producto) con la nueva variante `.pillars--three` en kit.html (los tres en fila desde tablet), y debajo la frase "Estamos presentes y contribuimos al desarrollo de:" con las cifras 5 regiones, 22 comunas y 38 localidades. Sale la lista de tres ejes (`.value-list`). Fotos provisorias.
 
