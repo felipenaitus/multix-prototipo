@@ -856,6 +856,20 @@
     });
   }
 
+  /* ---------- Lista con foto ([data-media-switch]) ----------
+     Al pasar el mouse por un título, ese queda activo y su foto aparece (el
+     cambio es de CSS: fundido y leve acercamiento). Queda el último elegido. */
+  function initMediaSwitch() {
+    $all('[data-media-switch]').forEach(function (box) {
+      var items = $all('.media-switch__item', box);
+      items.forEach(function (item) {
+        item.addEventListener('mouseenter', function () {
+          items.forEach(function (it) { it.classList.toggle('is-active', it === item); });
+        });
+      });
+    });
+  }
+
   function initJourney() {
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
     $all('[data-journey]').forEach(function (box) {
@@ -2176,6 +2190,7 @@
     initChain();
     initJourney();
     initPhotoSlider();
+    initMediaSwitch();
     initContactForm();
     initPeople();
     initRevealMore();

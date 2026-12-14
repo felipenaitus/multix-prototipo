@@ -568,48 +568,44 @@
       </div>
     </section>
 
-    <!-- Una salmonicultura moderna y responsable: slider de fotos grandes (.photo-slider)
-         con el texto sobre la foto, la siguiente asomada y avance automático -->
+    <!-- Una salmonicultura moderna y responsable: lista con foto (.media-switch): los
+         títulos a la izquierda y la foto del título activo a la derecha -->
     <section class="section section--continued" aria-labelledby="modern-title">
       <div class="container">
         <div class="section-head reveal">
           <h2 class="t-h2" id="modern-title">Una salmonicultura moderna y responsable</h2>
         </div>
-        <div class="photo-slider reveal" data-photo-slider>
-          <ul class="photo-slider__track" role="list" aria-label="Una salmonicultura moderna y responsable">
-            <li class="photo-slide">
+        <div class="media-switch reveal" data-media-switch>
+          <ul class="media-switch__list" role="list">
+            <li class="media-switch__item is-active">
               <!-- [foto por definir]: Alimentación remota (foto provisoria) -->
-              <img class="photo-slide__img" src="assets/img/foto-centros-mar.jpg" alt="" width="1600" height="900" loading="lazy">
-              <h3 class="t-h2 photo-slide__title">Una operación eficiente y responsable</h3>
+              <img class="media-switch__img" src="assets/img/foto-centros-mar.jpg" alt="" width="1600" height="1200" loading="lazy">
+              <span class="t-small media-switch__num" aria-hidden="true">01</span>
+              <h3 class="t-h3 media-switch__title">Una operación eficiente y responsable</h3>
+              <svg class="icon media-switch__icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </li>
-            <li class="photo-slide">
+            <li class="media-switch__item">
               <!-- [foto por definir]: Buzo Cross Check (foto provisoria) -->
-              <img class="photo-slide__img" src="assets/img/paso-03-centros-mar.webp" alt="" width="1600" height="900" loading="lazy">
-              <h3 class="t-h2 photo-slide__title">Cuidamos a las personas que hacen la salmonicultura posible</h3>
+              <img class="media-switch__img" src="assets/img/paso-03-centros-mar.webp" alt="" width="1600" height="1200" loading="lazy">
+              <span class="t-small media-switch__num" aria-hidden="true">02</span>
+              <h3 class="t-h3 media-switch__title">Cuidamos a las personas que hacen la salmonicultura posible</h3>
+              <svg class="icon media-switch__icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </li>
-            <li class="photo-slide">
+            <li class="media-switch__item">
               <!-- [foto por definir]: Multisea (foto provisoria) -->
-              <img class="photo-slide__img" src="assets/img/foto-agua-dulce.jpg" alt="" width="1600" height="900" loading="lazy">
-              <h3 class="t-h2 photo-slide__title">Integramos tecnología para cuidar los recursos naturales</h3>
+              <img class="media-switch__img" src="assets/img/foto-agua-dulce.jpg" alt="" width="1600" height="1200" loading="lazy">
+              <span class="t-small media-switch__num" aria-hidden="true">03</span>
+              <h3 class="t-h3 media-switch__title">Integramos tecnología para cuidar los recursos naturales</h3>
+              <svg class="icon media-switch__icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </li>
-            <li class="photo-slide">
+            <li class="media-switch__item">
               <!-- [foto por definir]: Maqueta de redes (foto provisoria) -->
-              <img class="photo-slide__img" src="assets/img/foto-genetica.jpg" alt="" width="1600" height="900" loading="lazy">
-              <h3 class="t-h2 photo-slide__title">La innovación al servicio de una salmonicultura resiliente</h3>
+              <img class="media-switch__img" src="assets/img/foto-genetica.jpg" alt="" width="1600" height="1200" loading="lazy">
+              <span class="t-small media-switch__num" aria-hidden="true">04</span>
+              <h3 class="t-h3 media-switch__title">La innovación al servicio de una salmonicultura resiliente</h3>
+              <svg class="icon media-switch__icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </li>
           </ul>
-          <div class="photo-slider__foot">
-            <div class="photo-slider__dots">
-              <button class="photo-slider__dot" type="button" aria-label="Ver foto 1 de 4"><span class="photo-slider__progress" aria-hidden="true"></span></button>
-              <button class="photo-slider__dot" type="button" aria-label="Ver foto 2 de 4"><span class="photo-slider__progress" aria-hidden="true"></span></button>
-              <button class="photo-slider__dot" type="button" aria-label="Ver foto 3 de 4"><span class="photo-slider__progress" aria-hidden="true"></span></button>
-              <button class="photo-slider__dot" type="button" aria-label="Ver foto 4 de 4"><span class="photo-slider__progress" aria-hidden="true"></span></button>
-            </div>
-            <div class="chain__arrows">
-              <button class="chain__arrow chain__arrow--prev" type="button" data-slider-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
-              <button class="chain__arrow" type="button" data-slider-next aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
-            </div>
-          </div>
         </div>
       </div>
     </section>

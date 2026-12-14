@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Una salmonicultura moderna: lista con foto
+- Figma pendiente · Código ✓ · Decisión de Felipe (opción "Lista + foto" de tres propuestas), para no repetir el slider de Estrategia ABC. Nuevo componente `.media-switch` en kit.html: títulos numerados a la izquierda y la foto del activo a la derecha, que cambia con el mouse; en mobile, cada título con su foto. Nuevo patrón en motion.md; comportamiento en `initMediaSwitch` (`js/components.js`).
+
 ## 2026-12-14 · Inicio: Producir cuidando el sur de Chile sin fondo azul
 - Código ✓ · Pedido de Felipe. La sección deja el fondo azul con textura de agua (y el arco del Horizonte): vuelve a ser una sección blanca con el slider de fotos. `.section--water` sigue en Inversionistas y Sustentabilidad.
 

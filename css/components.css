@@ -8675,6 +8675,127 @@ html:not(.js) .company-visual__tag {
   }
 }
 
+/* Lista con foto (.media-switch + [data-media-switch]): títulos numerados
+   separados por líneas delgadas. Mobile: cada título con su foto encima (2 por
+   fila en tablet). Desde 1024 px, la lista queda a la izquierda y las fotos se
+   apilan a la derecha (todas en el mismo lugar): al pasar el mouse por un
+   título se vuelve el activo y su foto aparece con un fundido y un leve
+   acercamiento. Sin cajas. Sustentabilidad › Una salmonicultura moderna. */
+.media-switch {
+  container-type: inline-size;
+}
+
+.media-switch__list {
+  display: grid;
+  gap: var(--space-40);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.media-switch__item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: var(--space-16);
+  align-items: baseline;
+}
+
+.media-switch__img {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  margin-bottom: var(--space-16);
+  object-fit: cover;
+  border-radius: var(--radius-xl);
+}
+
+.media-switch__num {
+  color: var(--color-text-tertiary);
+}
+
+.media-switch__title {
+  margin: 0;
+  color: var(--color-text-brand);
+}
+
+.media-switch__icon {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .media-switch__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-32);
+  }
+}
+
+@media (min-width: 1024px) {
+  .media-switch__list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-height: calc(55cqw * 3 / 4);
+    padding-right: calc(55cqw + var(--space-64));
+  }
+
+  .media-switch__item:last-child {
+    border-bottom: var(--border-thin) solid var(--color-border-default);
+  }
+
+  .media-switch__item {
+    flex: 1;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    padding-block: var(--space-24);
+    border-top: var(--border-thin) solid var(--color-border-default);
+    cursor: default;
+  }
+
+  /* Fotos apiladas a la derecha; solo se ve la del título activo */
+  .media-switch__img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 55cqw;
+    height: 100%;
+    margin: 0;
+    aspect-ratio: auto;
+    opacity: 0;
+    transform: scale(1.04);
+    transition: opacity var(--duration-slow) var(--easing-standard), transform var(--duration-reveal) var(--easing-standard);
+  }
+
+  .media-switch__item.is-active .media-switch__img {
+    z-index: 1;
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  .media-switch__title {
+    color: var(--color-text-tertiary);
+    transition: color var(--duration-base) var(--easing-standard);
+  }
+
+  .media-switch__item.is-active .media-switch__title {
+    color: var(--color-text-brand);
+  }
+
+  .media-switch__icon {
+    display: block;
+    color: var(--color-bg-accent-hover);
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--space-8)));
+    transition: opacity var(--duration-base) var(--easing-standard), transform var(--duration-base) var(--easing-standard);
+  }
+
+  .media-switch__item.is-active .media-switch__icon {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* Slider con texto (.photo-slider--story): título y párrafo sobre la foto, abajo
    a la izquierda. El texto va en el flujo, así la foto crece si el párrafo no
    cabe (todas las fotos de la pista toman la altura de la más alta). El degradado
