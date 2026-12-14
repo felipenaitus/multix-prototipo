@@ -4252,7 +4252,10 @@ a.pagination__item:hover,
 /* Sección oscura con textura de agua (.section--water, sobre .section--inverse):
    foto de agua en vez del Navy 950 liso. Abajo se funde con el Navy 950, que es
    el color del arco del Horizonte (.section--curve-bottom), así no se ve corte.
-   Home › Inversionistas (decisión de Felipe, 2026-11-27). [foto entregada por Felipe] */
+   Todas las secciones azules del sitio (decisión de Felipe, 2026-11-27 en el
+   inicio y 2026-12-14 en el resto): Home › Inversionistas, Inversionistas ›
+   Documentos y eventos, Sustentabilidad › Operaciones. La sección del catálogo de
+   Productos usa su foto de mesa (.section--table). [foto entregada por Felipe] */
 .section--water {
   background:
     linear-gradient(to bottom, transparent 60%, var(--color-bg-inverse)),

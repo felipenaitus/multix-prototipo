@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Textura de agua en todas las secciones azules
+- Código ✓ · Pedido de Felipe. La textura de agua del inicio (`.section--water`) se aplica también a las demás secciones azules: Inversionistas › Documentos y eventos y Sustentabilidad › Operaciones (y la muestra de sección oscura del kit). El catálogo de Productos mantiene su foto de mesa.
+
 ## 2026-12-14 · Integración vertical: cinco pasos
 - Código ✓ · Pedido de Felipe. El bloque `<vertical-integration>` (Productos e inicio) pasa a cinco pasos: 01 Genética y reproducción, 02 Agua dulce, 03 Agua de mar, 04 Procesos y 05 Distribución y venta. Sale Cosecha (y su foto). Nueva variante `.journey--five`: los cinco en una fila desde tablet. Las descripciones de cada paso siguen [contenido por definir].
 
