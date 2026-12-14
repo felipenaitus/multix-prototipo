@@ -1162,6 +1162,40 @@
       </div>
 
       <div class="kit-block">
+        <h3 class="t-label kit-block__title">Slider de fotos con texto (<code>.photo-slider--story</code> + <code>data-autoplay="off"</code>: título y párrafo sobre la foto, sin avance automático): Sustentabilidad › Estrategia ABC</h3>
+        <div class="photo-slider photo-slider--story reveal" data-photo-slider data-autoplay="off">
+          <ul class="photo-slider__track" role="list" aria-label="Ejemplo de slider con texto">
+            <li class="photo-slide">
+              <!-- [foto por definir]: foto provisoria -->
+              <img class="photo-slide__img" src="assets/img/foto-centros-mar.jpg" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">A · Animal</h3>
+                <p class="t-body-l photo-slide__desc">Salud y bienestar de los peces, incluyendo el uso responsable de antibióticos, la certificación de biomasa, índice de mortalidad, escape de peces y el factor de conversión alimenticia (FCA).</p>
+              </div>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: foto provisoria -->
+              <img class="photo-slide__img" src="assets/img/foto-agua-dulce.jpg" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">B · Biósfera</h3>
+                <p class="t-body-l photo-slide__desc">Operar en armonía con el ecosistema, monitoreando rigurosamente parámetros ambientales, reduciendo impactos y gestionando riesgos y oportunidades climáticas y ambientales. Se busca tener una menor huella de carbono, el uso eficiente de agua y energía, economía circular y abastecimiento responsable del alimento.</p>
+              </div>
+            </li>
+          </ul>
+          <div class="photo-slider__foot">
+            <div class="photo-slider__dots">
+              <button class="photo-slider__dot" type="button" aria-label="Ver A, Animal"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver B, Biósfera"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+            </div>
+            <div class="chain__arrows">
+              <button class="chain__arrow chain__arrow--prev" type="button" data-slider-prev aria-label="Pilar anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+              <button class="chain__arrow" type="button" data-slider-next aria-label="Pilar siguiente"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="kit-block">
         <h3 class="t-label kit-block__title">Pilares con foto (<code>.pillars</code>) y cifra total (<code>.figure-total</code>)</h3>
         <ul class="pillars" role="list">
           <li class="pillar">

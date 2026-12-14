@@ -769,7 +769,7 @@
       if (!track || slides.length < 2) return;
       var index = 0;
       var timer = null;
-      var stopped = false;
+      var stopped = box.getAttribute('data-autoplay') === 'off';
       var paused = false;
       var visible = false;
       var programmatic = false;

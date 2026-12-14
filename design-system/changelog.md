@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Estrategia ABC: slider de fotos con texto
+- Figma pendiente · Código ✓ · Pedido de Felipe (referente: slider de producto de Tesla). Las pestañas A/B/C (`.abc`) pasan a un slider de fotos grandes con título y párrafo sobre la foto: nueva variante `.photo-slider--story` en kit.html, sin avance automático (`data-autoplay="off"`). Textos nuevos de la bajada y de los tres pilares (C pasa a "Comunidad"). `.abc` queda en el kit sin uso.
+
 ## 2026-12-14 · Slider de fotos: tramo de la foto actual siempre marcado
 - Código ✓ · Pedido de Felipe. Cuando el slider está detenido (flechas, tramos o deslizar) o en pausa (mouse o foco dentro), el tramo de la foto actual queda lleno en Coral 500; antes no quedaba ninguno marcado.
 
