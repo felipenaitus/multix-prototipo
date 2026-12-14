@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Tabla comparativa: íconos por animal
+- Figma pendiente · Código ✓ · Pedido de Felipe. En `.data-table--compare` cada alternativa lleva su ícono (40 px) sobre el nombre, con las columnas centradas: salmón en Coral 500 y pollo, cerdo y vacuno en gris. En mobile, ícono y nombre junto a cada valor. Ícono nuevo `i-pollo` en `js/layout.js`, dibujado en el estilo de los de salmón, cerdo y vacuno.
+
 ## 2026-12-14 · Sustentabilidad: La proteína del futuro con tabla comparativa
 - Figma pendiente · Código ✓ · Pedido de Felipe. "La proteína del futuro" pasa justo después de Transparencia y reportes, con bajada nueva ("El salmón es una proteína nutritiva, rica y sustentable…") y una tabla que compara salmón, pollo, cerdo y vacuno en huella de carbono por 40 g de carne comestible, litros de agua por kg de proteína y porción comestible total. Nueva variante `.data-table--compare` (kit.html, ui-kit.md y responsive.md). Salen las tres cifras con íconos de huella de carbono (2,9 / 5,9 / 30) y su leyenda.
 

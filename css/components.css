@@ -7835,6 +7835,7 @@ html:not(.js) .company-visual__tag {
 .data-table--compare thead th {
   padding-top: 0;
   padding-bottom: var(--space-12);
+  vertical-align: bottom;
 }
 
 .data-table--compare tbody th {
@@ -7847,6 +7848,32 @@ html:not(.js) .company-visual__tag {
 
 .data-table--compare .is-highlight {
   color: var(--color-text-brand);
+}
+
+/* Columnas de las alternativas centradas, con su ícono (40 px) sobre el nombre.
+   Ícono en Coral 500 (elemento gráfico) en la destacada y gris en las demás. */
+.data-table--compare .is-num {
+  text-align: center;
+}
+
+.data-table__key {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.data-table__icon {
+  color: var(--color-text-tertiary);
+}
+
+.is-highlight .data-table__icon {
+  color: var(--color-bg-accent-hover);
+}
+
+/* El ícono + nombre dentro de cada valor solo se ve en mobile (tarjetas) */
+.data-table__key--inline {
+  display: none;
 }
 
 @media (max-width: 767px) {
@@ -7875,6 +7902,24 @@ html:not(.js) .company-visual__tag {
 
   .data-table--compare td {
     align-items: center;
+  }
+
+  .data-table--compare td::before {
+    content: none;
+  }
+
+  .data-table--compare .is-num {
+    text-align: left;
+  }
+
+  .data-table--compare .data-table__key--inline {
+    display: inline-flex;
+    flex-direction: row;
+    gap: var(--space-12);
+    font-size: var(--text-small-size);
+    line-height: var(--text-small-lh);
+    font-weight: var(--text-ui-strong-weight);
+    color: var(--color-text-secondary);
   }
 }
 
