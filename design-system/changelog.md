@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Cifras: unidad chica
+- Figma pendiente · Código ✓ · Pedido de Felipe. Nuevo `.stat__unit`: la unidad junto a la cifra va en Cifra S ("118 mil" en Inversionistas), para que "118 mil" no quede pegado a la cifra siguiente en la fila de cinco. Se agrega al kit junto con la muestra de `.stats--five`, que faltaba.
+
 ## 2026-12-14 · Cinco cifras en una sola fila
 - Código ✓ · Pedido de Felipe. `.stats--five` (inicio e Inversionistas) pasa de 3 + 2 a las cinco en una fila desde 1024 px, con menos aire entre columnas (20 px a la derecha de cada cifra). Entre 1024 y 1279 px se mantiene la Cifra M. Mobile y tablet siguen con 2 por fila.
 

@@ -1769,6 +1769,15 @@ a.pagination__item:hover,
   color: var(--color-text-secondary);
 }
 
+/* Unidad chica junto a la cifra ("118 mil"): Cifra S, mismo color y peso, en la
+   línea base. El contador va en un span propio para no borrar la unidad. */
+.stat__unit {
+  margin-left: var(--space-6);
+  font-size: var(--text-figure-s-size);
+  line-height: var(--text-figure-s-lh);
+  letter-spacing: var(--text-figure-s-ls);
+}
+
 /* Ícono representativo sobre la cifra (opcional): línea coral (Coral 500,
    elemento gráfico), 40 px. Sustentabilidad › La proteína del futuro */
 .stat__icon {
