@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Cinco cifras en una sola fila
+- Código ✓ · Pedido de Felipe. `.stats--five` (inicio e Inversionistas) pasa de 3 + 2 a las cinco en una fila desde 1024 px, con menos aire entre columnas (20 px a la derecha de cada cifra). Entre 1024 y 1279 px se mantiene la Cifra M. Mobile y tablet siguen con 2 por fila.
+
 ## 2026-12-14 · Inicio: cifras definitivas
 - Código ✓ · Pedido de Felipe. Las cifras de Quiénes somos (inicio) pasan a cinco, con `.stats--five`: 40 años de trayectoria, +30 mercados, Top 1 exportador de salmón ahumado en Chile, Top 1 productor de porciones y Top 2 productor de salmón en Chile. Salen 34 años, +3.500 colaboradores, 30+ países de destino y 100% integración vertical.
 
