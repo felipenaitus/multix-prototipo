@@ -8716,11 +8716,10 @@ html:not(.js) .company-visual__tag {
   color: var(--color-bg-accent-hover);
 }
 
-/* Título 3 en Sora 200 (Extra Light, el peso liviano del Display destacado):
-   excepción pedida por Felipe el 2026-12-14 (ver changelog) */
+/* Título 3 en peso liviano (Sora 300, el peso del Título 1) */
 .media-switch__title {
   margin: 0;
-  font-weight: var(--text-display-light-weight);
+  font-weight: var(--text-h1-weight);
   color: var(--color-text-brand);
 }
 
