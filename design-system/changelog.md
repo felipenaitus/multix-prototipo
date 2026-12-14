@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Inicio: Producir cuidando el sur de Chile sin fondo azul
+- Código ✓ · Pedido de Felipe. La sección deja el fondo azul con textura de agua (y el arco del Horizonte): vuelve a ser una sección blanca con el slider de fotos. `.section--water` sigue en Inversionistas y Sustentabilidad.
+
 ## 2026-12-14 · Inicio: Producir cuidando el sur de Chile con slider de fotos
 - Código ✓ · Pedido de Felipe. Las cuatro cifras de la sección se reemplazan por el slider con texto (`.photo-slider--story`, el mismo de Estrategia ABC) con cuatro iniciativas: Cross Check, Diving X, Multisea y Sala de Alimentación Remota (fotos y textos provisorios, `[contenido por definir]`). Se mantienen el título, la bajada y "Ir a Sustentabilidad".
 
