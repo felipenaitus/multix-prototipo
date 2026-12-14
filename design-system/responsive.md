@@ -51,7 +51,7 @@ Regla general: cada funcionalidad se construye para desktop y mobile en la misma
 | Matriz trimestre × tipo | Tabla completa | Scroll horizontal con la columna "Período" fija y un divisor (`--border-thin`) a su derecha que indica que hay más; sin sombra (la única sombra del sistema es `--shadow-card`). Alternativa: acordeón por trimestre con la lista de documentos |
 | Tabla comparativa (`.data-table--compare`) | Tabla: indicador a la izquierda y una columna por alternativa, la destacada en color de marca | Una tarjeta por indicador: el indicador arriba y debajo, por cada alternativa, su ícono y nombre junto al valor |
 | Slider de fotos (`.photo-slider`) | Foto 16:9 al 80 % del ancho del contenido; la pista llega a los bordes de la pantalla y ahí se asoma la siguiente (o la anterior); tramos y flechas debajo | Foto 4:5 al 86 % del ancho; se desliza con el dedo; tramos y flechas debajo |
-| Slider con texto (`.photo-slider--story`) | Igual que el slider de fotos; título y párrafo sobre la foto con margen derecho amplio | Igual que el slider de fotos; la foto se alarga si el párrafo no cabe en 4:5 |
+| Slider con texto (`.photo-slider--story`) | Foto 4:3 al 80 % del ancho del contenido; título y párrafo (Body) sobre la foto con margen derecho amplio | Foto 9:16 al 86 % del ancho; párrafo en Small; la foto se alarga si el texto no cabe |
 | Tablas en general (dividendos, etc.) | Tabla | Si tiene ≤ 3 columnas, se mantiene; si tiene más, cada fila pasa a tarjeta con pares etiqueta–valor |
 | Paginación | Números + flechas | Flechas + "Página 2 de 8" |
 | Gráfico de la acción | Gráfico con ejes y tooltip al hover | Gráfico simplificado; tooltip al tocar; selector de período en tira con scroll |

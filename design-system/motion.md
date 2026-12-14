@@ -62,7 +62,7 @@ Si una sección necesita un movimiento que no está en este catálogo: proponerl
 - Avanza solo cada 8 × `--duration-reveal` mientras está a la vista (IntersectionObserver); al llegar a la última vuelve a la primera. El tramo de la foto activa se llena en Coral 500 en ese tiempo (lineal). El cambio de foto es un desplazamiento suave de la pista.
 - Se pausa con el mouse o el foco dentro y se detiene del todo cuando la persona usa las flechas, los tramos o desliza la pista.
 - Con movimiento reducido no avanza solo y el desplazamiento es instantáneo. Aprobado por Felipe el 2026-12-14.
-- Variante con texto (`.photo-slider--story`, Sustentabilidad › Estrategia ABC) con `data-autoplay="off"`: no avanza sola porque los párrafos son largos; solo flechas, tramos o deslizar.
+- Variante con texto (`.photo-slider--story`, Sustentabilidad › Estrategia ABC): mismo avance automático. Un slider puede apagarlo con `data-autoplay="off"`.
 
 ## Firma · Globo de mercados (solo Productos › Mercado y oficinas comerciales)
 - Giro continuo (aprox. una vuelta cada 25 segundos; antes cada 3 minutos, acelerado por pedido de Felipe el 2026-12-14) solo mientras el globo está a la vista (IntersectionObserver); se detiene con el mouse encima o con un pin seleccionado.

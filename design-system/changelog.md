@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Estrategia ABC: avanza solo, foto más alta y párrafo más chico
+- Código ✓ · Pedido de Felipe. El slider con texto pasa a avanzar solo (se quita `data-autoplay="off"`). Foto más alta: 9:16 en mobile y 4:3 desde tablet (antes 4:5 y 16:9). Párrafo en Body (antes Body L) y Small en mobile; el degradado sube menos (hasta el 65 % de la foto).
+
 ## 2026-12-14 · Estrategia ABC: slider de fotos con texto
 - Figma pendiente · Código ✓ · Pedido de Felipe (referente: slider de producto de Tesla). Las pestañas A/B/C (`.abc`) pasan a un slider de fotos grandes con título y párrafo sobre la foto: nueva variante `.photo-slider--story` en kit.html, sin avance automático (`data-autoplay="off"`). Textos nuevos de la bajada y de los tres pilares (C pasa a "Comunidad"). `.abc` queda en el kit sin uso.
 

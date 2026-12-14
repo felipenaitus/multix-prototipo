@@ -8686,23 +8686,23 @@ html:not(.js) .company-visual__tag {
   /* Proporción como alto mínimo (cqw = ancho del contenido): con overflow hidden
      aspect-ratio no crece con el texto */
   aspect-ratio: auto;
-  min-height: calc(86cqw * 5 / 4);
+  min-height: calc(86cqw * 16 / 9);
 }
 
 @media (min-width: 768px) {
   .photo-slider--story .photo-slide {
-    min-height: calc(84cqw * 9 / 16);
+    min-height: calc(84cqw * 3 / 4);
   }
 }
 
 @media (min-width: 1024px) {
   .photo-slider--story .photo-slide {
-    min-height: calc(80cqw * 9 / 16);
+    min-height: calc(80cqw * 3 / 4);
   }
 }
 
 .photo-slider--story .photo-slide::after {
-  background: linear-gradient(to top, color-mix(in srgb, var(--color-bg-inverse) 92%, transparent) 0%, color-mix(in srgb, var(--color-bg-inverse) 70%, transparent) 45%, transparent 85%);
+  background: linear-gradient(to top, color-mix(in srgb, var(--color-bg-inverse) 92%, transparent) 0%, color-mix(in srgb, var(--color-bg-inverse) 65%, transparent) 35%, transparent 65%);
 }
 
 .photo-slide__body {
@@ -8721,6 +8721,14 @@ html:not(.js) .company-visual__tag {
 .photo-slide__desc {
   margin: 0;
   color: var(--color-text-inverse);
+}
+
+/* Mobile: el párrafo baja a tamaño Small para tapar menos la foto */
+@media (max-width: 767px) {
+  .photo-slide__desc {
+    font-size: var(--text-small-size);
+    line-height: var(--text-small-lh);
+  }
 }
 
 @media (min-width: 768px) {
