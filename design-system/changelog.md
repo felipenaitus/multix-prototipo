@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Lista con foto: títulos más livianos
+- Código ✓ · Pedido de Felipe. Los títulos de `.media-switch` bajan de Sora 500 (peso del Título 3) a Sora 300 (peso del Título 1, `--text-h1-weight`); mismo tamaño.
+
 ## 2026-12-14 · Lista con foto: números en coral (excepción AA)
 - Código ✓ · Pedido de Felipe, avisado del conflicto con CLAUDE.md §4 (sin texto coral sobre fondos claros: Coral 500 sobre blanco ≈ 3:1, no cumple AA para texto chico). Los números 01–04 de `.media-switch` pasan a Coral 500 (`--color-bg-accent-hover`, el mismo de la flecha). Excepción acotada a este componente.
 
