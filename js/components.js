@@ -754,6 +754,107 @@
      --duration-reveal mientras la sección está a la vista; se pausa con el mouse o
      el foco dentro y se detiene cuando la persona elige un paso (o usa las flechas).
      Con movimiento reducido no avanza ni reproduce (queda la foto). */
+  /* ---------- Slider de fotos ([data-photo-slider]) ----------
+     Pista horizontal con scroll-snap. Avanza sola cada 8 × --duration-reveal
+     mientras está a la vista (vuelve a la primera al final); se pausa con el
+     mouse o el foco dentro y se detiene del todo cuando la persona usa las
+     flechas, los tramos o desliza. El tramo activo se llena en ese tiempo.
+     Con movimiento reducido no avanza sola y el desplazamiento es instantáneo. */
+  function initPhotoSlider() {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    $all('[data-photo-slider]').forEach(function (box) {
+      var track = box.querySelector('.photo-slider__track');
+      var slides = $all('.photo-slide', box);
+      var dots = $all('.photo-slider__dot', box);
+      if (!track || slides.length < 2) return;
+      var index = 0;
+      var timer = null;
+      var stopped = false;
+      var paused = false;
+      var visible = false;
+      var programmatic = false;
+      var duration = cssMs('--duration-reveal') * 8;
+
+      function left(i) { return slides[i].offsetLeft - slides[0].offsetLeft; }
+
+      function mark(i) {
+        index = i;
+        dots.forEach(function (d, n) {
+          d.classList.remove('is-active');
+          if (n === i) d.setAttribute('aria-current', 'true');
+          else d.removeAttribute('aria-current');
+        });
+        if (dots[i]) {
+          void dots[i].offsetWidth; // reinicia el llenado del tramo
+          dots[i].classList.add('is-active');
+        }
+      }
+
+      function go(i) {
+        programmatic = true;
+        track.scrollTo({ left: left(i), behavior: reduce.matches ? 'auto' : 'smooth' });
+        setTimeout(function () { programmatic = false; }, 900);
+        mark(i);
+        schedule();
+      }
+
+      function canRun() { return !stopped && !paused && visible && !reduce.matches && duration > 0; }
+
+      function schedule() {
+        clearTimeout(timer);
+        box.style.setProperty('--slider-duration', canRun() ? duration + 'ms' : '0ms');
+        if (!canRun()) {
+          dots.forEach(function (d) { d.classList.remove('is-active'); });
+          if (dots[index]) dots[index].setAttribute('aria-current', 'true');
+          return;
+        }
+        if (dots[index] && !dots[index].classList.contains('is-active')) mark(index);
+        timer = setTimeout(function () { go((index + 1) % slides.length); }, duration);
+      }
+
+      function stop() { stopped = true; schedule(); }
+
+      box.querySelector('[data-slider-prev]').addEventListener('click', function () {
+        stop(); go((index - 1 + slides.length) % slides.length);
+      });
+      box.querySelector('[data-slider-next]').addEventListener('click', function () {
+        stop(); go((index + 1) % slides.length);
+      });
+      dots.forEach(function (d, n) { d.addEventListener('click', function () { stop(); go(n); }); });
+
+      // Deslizar a mano: se detiene el avance y el tramo sigue a la foto más cercana
+      ['pointerdown', 'wheel', 'touchstart'].forEach(function (ev) {
+        track.addEventListener(ev, function () { if (!stopped) stop(); }, { passive: true });
+      });
+      var scrollT;
+      track.addEventListener('scroll', function () {
+        if (programmatic) return;
+        clearTimeout(scrollT);
+        scrollT = setTimeout(function () {
+          var max = track.scrollWidth - track.clientWidth;
+          var i = 0;
+          if (track.scrollLeft >= max - 2) i = slides.length - 1;
+          else slides.forEach(function (s, n) { if (Math.abs(left(n) - track.scrollLeft) < Math.abs(left(i) - track.scrollLeft)) i = n; });
+          if (i !== index) { mark(i); schedule(); }
+        }, 120);
+      });
+
+      box.addEventListener('mouseenter', function () { paused = true; schedule(); });
+      box.addEventListener('mouseleave', function () { paused = false; schedule(); });
+      box.addEventListener('focusin', function () { paused = true; schedule(); });
+      box.addEventListener('focusout', function (e) { if (!box.contains(e.relatedTarget)) { paused = false; schedule(); } });
+
+      if (hasIO) {
+        new IntersectionObserver(function (entries) {
+          visible = entries[0].isIntersecting;
+          schedule();
+        }, { threshold: 0.4 }).observe(box);
+      }
+      mark(0);
+      schedule();
+    });
+  }
+
   function initJourney() {
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
     $all('[data-journey]').forEach(function (box) {
@@ -2073,6 +2174,7 @@
     initSteps();
     initChain();
     initJourney();
+    initPhotoSlider();
     initContactForm();
     initPeople();
     initRevealMore();

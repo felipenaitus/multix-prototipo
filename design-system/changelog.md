@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Una salmonicultura moderna: slider de fotos
+- Figma pendiente · Código ✓ · Pedido de Felipe. Los cuatro pilares pasan a un slider de fotos grandes (`.photo-slider`, nuevo en kit.html): la siguiente se asoma, el título va sobre la foto con un degradado azul abajo y avanza solo, con tramos y flechas. Se retira la variante `.pillars--four`. Nuevo patrón de movimiento en motion.md; comportamiento en `initPhotoSlider` (`js/components.js`).
+
 ## 2026-12-14 · Sustentabilidad: Una salmonicultura moderna y responsable
 - Figma pendiente · Código ✓ · Pedido de Felipe. Nueva sección después de La proteína del futuro, con cuatro pilares con foto: "Una operación eficiente y responsable" (alimentación remota), "Cuidamos a las personas que hacen la salmonicultura posible" (buzo Cross Check), "Integramos tecnología para cuidar los recursos naturales" (Multisea) y "La innovación al servicio de una salmonicultura resiliente" (maqueta de redes). Nueva variante `.pillars--four` (los cuatro en fila desde 1024 px, 2 y 2 en tablet). Fotos provisorias del prototipo [foto por definir].
 

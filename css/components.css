@@ -8508,12 +8508,149 @@ html:not(.js) .company-visual__tag {
   }
 }
 
-/* Cuatro pilares (.pillars--four): 2 y 2 en tablet y los cuatro en fila desde
-   1024 px, solo con foto y título. Sustentabilidad › Una salmonicultura moderna. */
+/* Slider de fotos (.photo-slider + [data-photo-slider]): fotos grandes en una pista
+   horizontal con scroll-snap; la siguiente se asoma a la derecha. El título va
+   sobre la foto, abajo, sobre un degradado Navy 950 para que se lea. Avanza solo
+   (8 × --duration-reveal) mientras está a la vista; se pausa con el mouse o el
+   foco dentro y se detiene al usar flechas, tramos o deslizar. Debajo, un tramo
+   por foto (el activo se llena en Coral 500) y las flechas. Sustentabilidad ›
+   Una salmonicultura moderna y responsable. */
+.photo-slider__track {
+  display: flex;
+  gap: var(--space-16);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.photo-slider__track::-webkit-scrollbar {
+  display: none;
+}
+
+.photo-slide {
+  position: relative;
+  flex: 0 0 86%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-bg-inverse);
+  scroll-snap-align: start;
+}
+
+.photo-slide__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Degradado azul en la parte inferior, bajo el texto */
+.photo-slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, color-mix(in srgb, var(--color-bg-inverse) 92%, transparent) 0%, color-mix(in srgb, var(--color-bg-inverse) 55%, transparent) 30%, transparent 60%);
+  pointer-events: none;
+}
+
+.photo-slide__title {
+  position: absolute;
+  right: var(--space-24);
+  bottom: var(--space-24);
+  left: var(--space-24);
+  z-index: 1;
+  margin: 0;
+  color: var(--color-text-inverse);
+}
+
+.photo-slider__foot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-24);
+  margin-top: var(--space-24);
+}
+
+.photo-slider__dots {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: var(--space-8);
+  flex: 1;
+}
+
+/* Tramo: zona táctil de 44 px con una línea delgada; el activo se llena en coral */
+.photo-slider__dot {
+  position: relative;
+  height: var(--touch-target);
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.photo-slider__dot::before,
+.photo-slider__progress {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: var(--border-indicator);
+  margin-top: calc(var(--border-indicator) / -2);
+}
+
+.photo-slider__dot::before {
+  background: var(--color-border-default);
+}
+
+.photo-slider__progress {
+  background: var(--color-bg-accent-hover);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.photo-slider__dot.is-active .photo-slider__progress {
+  transform: scaleX(1);
+  transition: transform var(--slider-duration, 0ms) linear;
+}
+
+.photo-slider__dot:hover::before {
+  background: var(--color-border-brand);
+}
+
+@media (min-width: 768px) {
+  .photo-slider__track {
+    gap: var(--space-24);
+  }
+
+  .photo-slide {
+    flex-basis: 84%;
+    aspect-ratio: 16 / 9;
+  }
+
+  .photo-slide__title {
+    right: 30%;
+    bottom: var(--space-40);
+    left: var(--space-40);
+  }
+}
+
 @media (min-width: 1024px) {
-  .pillars.pillars--four {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: var(--space-32);
+  .photo-slide {
+    flex-basis: 80%;
+  }
+
+  .photo-slide__title {
+    bottom: var(--space-48);
+    left: var(--space-48);
+  }
+
+  .photo-slider__foot {
+    margin-top: var(--space-32);
   }
 }
 

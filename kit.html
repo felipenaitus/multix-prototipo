@@ -1122,29 +1122,43 @@
       </div>
 
       <div class="kit-block">
-        <h3 class="t-label kit-block__title">Cuatro pilares con foto (<code>.pillars--four</code>: 2 y 2 en tablet, los cuatro en fila desde 1024 px): Sustentabilidad</h3>
-        <ul class="pillars pillars--four" role="list">
-          <li class="pillar reveal" style="--reveal-step: 0">
-            <!-- [foto por definir]: Alimentación remota (foto provisoria) -->
-            <div class="pillar__media"><img src="assets/img/foto-centros-mar.jpg" alt="" width="1200" height="900" loading="lazy"></div>
-            <h3 class="t-h3">Una operación eficiente y responsable</h3>
-          </li>
-          <li class="pillar reveal" style="--reveal-step: 1">
-            <!-- [foto por definir]: Buzo Cross Check (foto provisoria) -->
-            <div class="pillar__media"><img src="assets/img/paso-03-centros-mar.webp" alt="" width="1200" height="900" loading="lazy"></div>
-            <h3 class="t-h3">Cuidamos a las personas que hacen la salmonicultura posible</h3>
-          </li>
-          <li class="pillar reveal" style="--reveal-step: 2">
-            <!-- [foto por definir]: Multisea (foto provisoria) -->
-            <div class="pillar__media"><img src="assets/img/foto-agua-dulce.jpg" alt="" width="1200" height="900" loading="lazy"></div>
-            <h3 class="t-h3">Integramos tecnología para cuidar los recursos naturales</h3>
-          </li>
-          <li class="pillar reveal" style="--reveal-step: 3">
-            <!-- [foto por definir]: Maqueta de redes (foto provisoria) -->
-            <div class="pillar__media"><img src="assets/img/foto-genetica.jpg" alt="" width="1200" height="900" loading="lazy"></div>
-            <h3 class="t-h3">La innovación al servicio de una salmonicultura resiliente</h3>
-          </li>
-        </ul>
+        <h3 class="t-label kit-block__title">Slider de fotos (<code>.photo-slider</code> + <code>[data-photo-slider]</code>: foto grande con texto sobre degradado azul, la siguiente asomada, avance automático, tramos y flechas): Sustentabilidad</h3>
+        <div class="photo-slider reveal" data-photo-slider>
+          <ul class="photo-slider__track" role="list" aria-label="Ejemplo de slider de fotos">
+            <li class="photo-slide">
+              <!-- [foto por definir]: Alimentación remota (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/foto-centros-mar.jpg" alt="" width="1600" height="900" loading="lazy">
+              <h3 class="t-h2 photo-slide__title">Una operación eficiente y responsable</h3>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: Buzo Cross Check (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/paso-03-centros-mar.webp" alt="" width="1600" height="900" loading="lazy">
+              <h3 class="t-h2 photo-slide__title">Cuidamos a las personas que hacen la salmonicultura posible</h3>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: Multisea (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/foto-agua-dulce.jpg" alt="" width="1600" height="900" loading="lazy">
+              <h3 class="t-h2 photo-slide__title">Integramos tecnología para cuidar los recursos naturales</h3>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: Maqueta de redes (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/foto-genetica.jpg" alt="" width="1600" height="900" loading="lazy">
+              <h3 class="t-h2 photo-slide__title">La innovación al servicio de una salmonicultura resiliente</h3>
+            </li>
+          </ul>
+          <div class="photo-slider__foot">
+            <div class="photo-slider__dots">
+              <button class="photo-slider__dot" type="button" aria-label="Ver foto 1 de 4"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver foto 2 de 4"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver foto 3 de 4"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver foto 4 de 4"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+            </div>
+            <div class="chain__arrows">
+              <button class="chain__arrow chain__arrow--prev" type="button" data-slider-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+              <button class="chain__arrow" type="button" data-slider-next aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="kit-block">
