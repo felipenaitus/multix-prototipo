@@ -9,7 +9,7 @@ Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descrip
   - Intro: título "Relación con Inversionistas" y texto introductorio.
   - Cinco métricas: 40 años de trayectoria, +35 países de destino, Top 1 exportador de salmón ahumado en Chile, 118 mil toneladas WFE cosechadas (2025) y 871 MMUSD en ventas (2025). Por pedido de Felipe no se agrega "Top 2 · Exportador de Salmón Atlántico en Chile". Las unidades largas ("ton WFE", "MMUSD") pasan a la descripción para que la cifra quepa. Nueva variante `.stats--five`.
   - Descripción de la compañía: los dos párrafos del documento. El título no vino en el documento ("xxxxx"): se mantiene "Una compañía integrada del sur de Chile".
-  - Contacto IR: Pedro S. Castillo Cubas, Head de Investor Relations, pcastillo@multi-xsalmon.com; sin teléfono (vino "NA").
+  - Contacto IR: Pedro S. Castillo Cubas, Head de Investor Relations, pcastillo@multi-xsalmon.com; sin teléfono (vino "NA"). También en Contacto (pestaña Inversionistas) y Contacto Inversionistas.
   - Preguntas frecuentes de Inversionistas (`js/faqs.js`, también en Preguntas frecuentes): las 6 del documento, con los "link" convertidos en enlaces a cada sección.
 
 ## 2026-11-27 · Productos › Catálogo: mesa de fondo y plato a la derecha
