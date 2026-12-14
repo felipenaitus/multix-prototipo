@@ -5772,6 +5772,14 @@ a.pagination__item:hover,
   }
 }
 
+/* Variante de cinco pasos (.journey--five): integración vertical de Productos e
+   inicio (<vertical-integration>). Los cinco en una fila desde tablet. */
+@media (min-width: 768px) {
+  .journey--five .journey__steps {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
 /* Variante de cuatro pasos (.journey--four): Sustentabilidad › Proyectos de
    alto estándar */
 @media (min-width: 768px) {

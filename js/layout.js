@@ -1051,7 +1051,7 @@
      definición para Productos y el inicio. Cada página pone su <section> y su
      .container alrededor. Solo fotos (sin video): el paso activo muestra su foto
      en color. */
-  var VERTICAL_INTEGRATION = `<div class="journey" data-journey>
+  var VERTICAL_INTEGRATION = `<div class="journey journey--five" data-journey>
   <div class="section-head reveal">
     <h2 class="t-h2" id="chain-title">Control en cada etapa, calidad en cada producto</h2>
     <p class="t-body-l section-head__lead">Nuestra integración vertical abarca desde la ova hasta el producto final. El control de cada etapa permite asegurar la trazabilidad y mantener estándares de calidad e inocuidad, para entregar productos consistentes a nuestros clientes.</p>
@@ -1063,7 +1063,7 @@
           <img class="journey__photo" src="assets/img/paso-01-genetica.webp" alt="" width="800" height="800" loading="lazy">
         </span>
         <span class="t-label journey__num">01</span>
-        <span class="t-ui-strong journey__name">Genética y ovas</span>
+        <span class="t-ui-strong journey__name">Genética y reproducción</span>
         <span class="t-body journey__desc">Programa genético propio para peces sanos y de crecimiento eficiente. [contenido por definir]</span>
         <span class="journey__progress" aria-hidden="true"></span>
       </button>
@@ -1085,7 +1085,7 @@
           <img class="journey__photo" src="assets/img/paso-03-centros-mar.webp" alt="" width="800" height="800" loading="lazy">
         </span>
         <span class="t-label journey__num">03</span>
-        <span class="t-ui-strong journey__name">Centros de mar</span>
+        <span class="t-ui-strong journey__name">Agua de mar</span>
         <span class="t-body journey__desc">Engorda en las regiones de Los Lagos, Aysén y Magallanes. [contenido por definir]</span>
         <span class="journey__progress" aria-hidden="true"></span>
       </button>
@@ -1093,32 +1093,21 @@
     <li class="journey__step">
       <button class="journey__trigger" type="button" aria-controls="journey-4" aria-expanded="false">
         <span class="journey__media" aria-hidden="true">
-          <img class="journey__photo" src="assets/img/paso-04-cosecha.webp" alt="" width="800" height="800" loading="lazy">
+          <img class="journey__photo" src="assets/img/paso-05-proceso.webp" alt="" width="800" height="800" loading="lazy">
         </span>
         <span class="t-label journey__num">04</span>
-        <span class="t-ui-strong journey__name">Cosecha</span>
-        <span class="t-body journey__desc">Cosecha planificada según la demanda de cada mercado. [contenido por definir]</span>
+        <span class="t-ui-strong journey__name">Procesos</span>
+        <span class="t-body journey__desc">Plantas propias de proceso primario, secundario y ahumado. [contenido por definir]</span>
         <span class="journey__progress" aria-hidden="true"></span>
       </button>
     </li>
     <li class="journey__step">
       <button class="journey__trigger" type="button" aria-controls="journey-5" aria-expanded="false">
         <span class="journey__media" aria-hidden="true">
-          <img class="journey__photo" src="assets/img/paso-05-proceso.webp" alt="" width="800" height="800" loading="lazy">
-        </span>
-        <span class="t-label journey__num">05</span>
-        <span class="t-ui-strong journey__name">Proceso</span>
-        <span class="t-body journey__desc">Plantas propias de proceso primario, secundario y ahumado. [contenido por definir]</span>
-        <span class="journey__progress" aria-hidden="true"></span>
-      </button>
-    </li>
-    <li class="journey__step">
-      <button class="journey__trigger" type="button" aria-controls="journey-6" aria-expanded="false">
-        <span class="journey__media" aria-hidden="true">
           <img class="journey__photo" src="assets/img/paso-06-distribucion.webp" alt="" width="800" height="800" loading="lazy">
         </span>
-        <span class="t-label journey__num">06</span>
-        <span class="t-ui-strong journey__name">Distribución</span>
+        <span class="t-label journey__num">05</span>
+        <span class="t-ui-strong journey__name">Distribución y venta</span>
         <span class="t-body journey__desc">Despacho aéreo y marítimo a clientes en más de 30 países. [contenido por definir]</span>
         <span class="journey__progress" aria-hidden="true"></span>
       </button>
@@ -1127,7 +1116,7 @@
   <div class="journey__foot reveal">
     <div class="journey__detail" aria-live="polite">
       <div class="journey__panel" id="journey-1">
-        <p class="t-h3 journey__title">01. Genética y ovas</p>
+        <p class="t-h3 journey__title">01. Genética y reproducción</p>
         <p class="t-body-l journey__text">Programa genético propio para peces sanos y de crecimiento eficiente. [contenido por definir]</p>
       </div>
       <div class="journey__panel" id="journey-2" hidden>
@@ -1135,19 +1124,15 @@
         <p class="t-body-l journey__text">Pisciculturas con recirculación donde crecen alevines y smolts. [contenido por definir]</p>
       </div>
       <div class="journey__panel" id="journey-3" hidden>
-        <p class="t-h3 journey__title">03. Centros de mar</p>
+        <p class="t-h3 journey__title">03. Agua de mar</p>
         <p class="t-body-l journey__text">Engorda en las regiones de Los Lagos, Aysén y Magallanes. [contenido por definir]</p>
       </div>
       <div class="journey__panel" id="journey-4" hidden>
-        <p class="t-h3 journey__title">04. Cosecha</p>
-        <p class="t-body-l journey__text">Cosecha planificada según la demanda de cada mercado. [contenido por definir]</p>
-      </div>
-      <div class="journey__panel" id="journey-5" hidden>
-        <p class="t-h3 journey__title">05. Proceso</p>
+        <p class="t-h3 journey__title">04. Procesos</p>
         <p class="t-body-l journey__text">Plantas propias de proceso primario, secundario y ahumado. [contenido por definir]</p>
       </div>
-      <div class="journey__panel" id="journey-6" hidden>
-        <p class="t-h3 journey__title">06. Distribución</p>
+      <div class="journey__panel" id="journey-5" hidden>
+        <p class="t-h3 journey__title">05. Distribución y venta</p>
         <p class="t-body-l journey__text">Despacho aéreo y marítimo a clientes en más de 30 países. [contenido por definir]</p>
       </div>
     </div>

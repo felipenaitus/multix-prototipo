@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Integración vertical: cinco pasos
+- Código ✓ · Pedido de Felipe. El bloque `<vertical-integration>` (Productos e inicio) pasa a cinco pasos: 01 Genética y reproducción, 02 Agua dulce, 03 Agua de mar, 04 Procesos y 05 Distribución y venta. Sale Cosecha (y su foto). Nueva variante `.journey--five`: los cinco en una fila desde tablet. Las descripciones de cada paso siguen [contenido por definir].
+
 ## 2026-12-14 · Mercados: cifras con el + adelante
 - Código ✓ · Pedido de Felipe. En las cifras de Mercados (Productos) el "+" va siempre antes del número, en las tres: +30, +400 y +90 mil (antes "30+" y "90 mil"). Se quita el marcador [contenido por definir] de sus textos.
 
