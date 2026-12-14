@@ -59,7 +59,7 @@ Si una sección necesita un movimiento que no está en este catálogo: proponerl
 - Con movimiento reducido no avanza solo ni reproduce video (queda la foto).
 
 ## Firma · Globo de mercados (solo Productos › Mercado y oficinas comerciales)
-- Giro continuo pausado (aprox. una vuelta cada minuto y medio; antes cada 3 minutos, acelerado por pedido de Felipe el 2026-12-14) solo mientras el globo está a la vista (IntersectionObserver); se detiene con el mouse encima o con un pin seleccionado.
+- Giro continuo (aprox. una vuelta cada 40 segundos; antes cada 3 minutos, acelerado por pedido de Felipe el 2026-12-14) solo mientras el globo está a la vista (IntersectionObserver); se detiene con el mouse encima o con un pin seleccionado.
 - Arrastrar gira el globo. Con foco o clic en un pin, el globo gira hasta centrarlo (3 × `--duration-slow`, salida suave) y muestra su nombre (`--duration-fast`).
 - Con `prefers-reduced-motion`: sin giro automático y el centrado es instantáneo.
 
