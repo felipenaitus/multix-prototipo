@@ -8530,6 +8530,21 @@ html:not(.js) .company-visual__tag {
   display: none;
 }
 
+/* La foto que se asoma se funde hacia el fondo en el borde derecho (máscara: solo
+   cuenta la opacidad del color, por eso un token cualquiera; así
+   sirve sobre cualquier color de sección). Al llegar al final (.is-end) se asoma
+   la anterior, que se funde igual en el borde izquierdo. */
+.photo-slider__track {
+  --slider-fade-from: 90%;
+  -webkit-mask-image: linear-gradient(to right, var(--color-bg-inverse) var(--slider-fade-from), transparent);
+  mask-image: linear-gradient(to right, var(--color-bg-inverse) var(--slider-fade-from), transparent);
+}
+
+.photo-slider.is-end .photo-slider__track {
+  -webkit-mask-image: linear-gradient(to left, var(--color-bg-inverse) var(--slider-fade-from), transparent);
+  mask-image: linear-gradient(to left, var(--color-bg-inverse) var(--slider-fade-from), transparent);
+}
+
 .photo-slide {
   position: relative;
   flex: 0 0 86%;
@@ -8632,6 +8647,10 @@ html:not(.js) .company-visual__tag {
     aspect-ratio: 16 / 9;
   }
 
+  .photo-slider__track {
+    --slider-fade-from: 87%;
+  }
+
   .photo-slide__title {
     right: 30%;
     bottom: var(--space-40);
@@ -8642,6 +8661,10 @@ html:not(.js) .company-visual__tag {
 @media (min-width: 1024px) {
   .photo-slide {
     flex-basis: 80%;
+  }
+
+  .photo-slider__track {
+    --slider-fade-from: 84%;
   }
 
   .photo-slide__title {
