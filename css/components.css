@@ -1803,7 +1803,7 @@ a.pagination__item:hover,
 /* Cinco cifras (.stats--five): 2 por fila en mobile y tablet; desde 1024 px,
    3 + 2. Como la última fila queda incompleta, solo llevan las líneas de arriba y
    abajo del bloque (sin línea entre filas). Entre 1024 y 1279 px las cifras bajan
-   a Cifra M para que quepan. Inversionistas. */
+   a Cifra M para que quepan. Inicio e Inversionistas. */
 .stats--five .stat:nth-child(n + 3) {
   border-top: 0;
 }

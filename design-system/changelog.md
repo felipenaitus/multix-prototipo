@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Inicio: cifras definitivas
+- Código ✓ · Pedido de Felipe. Las cifras de Quiénes somos (inicio) pasan a cinco, con `.stats--five`: 40 años de trayectoria, +30 mercados, Top 1 exportador de salmón ahumado en Chile, Top 1 productor de porciones y Top 2 productor de salmón en Chile. Salen 34 años, +3.500 colaboradores, 30+ países de destino y 100% integración vertical.
+
 ## 2026-12-14 · Menú: sin grupo Portales
 - Código ✓ · Pedido de Felipe. Sale el grupo "Portales" de la franja inferior del menú (Portal Proveedores ya está en "La compañía"; Diving X se agrega cuando esté listo). En la franja quedan Recursos, el idioma (mobile y tablet) y las redes sociales.
 
