@@ -212,6 +212,12 @@
   --color-text-on-accent-hover: var(--color-neutral-0);
 }
 
+/* Excepción: el ícono destacado de la tabla comparativa sigue en Coral 500 sobre
+   crema (Felipe, 2026-12-14: coral sobre crema sí está permitido) */
+.section--subtle .data-table--compare .is-highlight .data-table__icon {
+  --color-bg-accent-hover: var(--color-coral-500);
+}
+
 /* Menú hamburguesa desde tablet: el panel es transparente sobre el sitio oscurecido,
    así que su contenido usa los colores sobre oscuro (textos blancos, secundarios
    Navy 300, líneas Navy 600, hover Navy 900) y, sin coral sobre azul, las

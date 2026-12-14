@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Tabla comparativa: ícono destacado en coral también sobre crema
+- Código ✓ · Pedido de Felipe ("coral sobre crema sí está permitido"). En La proteína del futuro (fondo crema) el ícono del salmón vuelve a Coral 500: excepción acotada en `tokens.css` (`.section--subtle .data-table--compare .is-highlight .data-table__icon`). La regla general "sin coral sobre crema" del 2026-10-30 sigue vigente para el resto de los componentes hasta que Felipe confirme si se retira.
+
 ## 2026-12-14 · Sustentabilidad: el fondo crema pasa de Estrategia ABC a La proteína del futuro
 - Código ✓ · Pedido de Felipe. Estrategia ABC queda en blanco y La proteína del futuro toma el fondo crema con apertura y arco inferior (`section--subtle section--open-in section--curve-bottom`). Ajustes de separación por el cambio: "¿Qué nos hace sustentables?" pasa a `section--continued` (línea, porque ahora sigue a otra sección blanca) y Una salmonicultura moderna deja `section--continued` (ya no lleva línea, viene después del crema). En crema, el ícono destacado de la tabla pasa a azul por la regla "sin coral sobre crema".
 
