@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Inicio: sin ancla a Inversionistas; sustentabilidad en azul
+- Código ✓ · Pedido de Felipe. Sale del inicio la sección "Conoce nuestro desempeño" (ancla a Inversionistas con último reporte y próximo evento). Su tratamiento de fondo pasa a "Producir cuidando el sur de Chile": sección azul con textura de agua, apertura al entrar y arco inferior (`.section--inverse.section--water`, `.section--open-in`, `.section--curve-bottom`). Sus cifras siguen la regla de sin coral sobre azul (Navy 300). `.ir-highlights` se mantiene en el kit.
+
 ## 2026-12-14 · Footer: sin Legislación
 - Código ✓ · Pedido de Felipe. Sale "Legislación" del grupo Información del footer; quedan Preguntas Frecuentes y Canal de Denuncias. La página `legislacion.html` se mantiene, pero ya no tiene acceso desde el sitio.
 
