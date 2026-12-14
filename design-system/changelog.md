@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: el fondo crema pasa de Estrategia ABC a La proteína del futuro
+- Código ✓ · Pedido de Felipe. Estrategia ABC queda en blanco y La proteína del futuro toma el fondo crema con apertura y arco inferior (`section--subtle section--open-in section--curve-bottom`). Ajustes de separación por el cambio: "¿Qué nos hace sustentables?" pasa a `section--continued` (línea, porque ahora sigue a otra sección blanca) y Una salmonicultura moderna deja `section--continued` (ya no lleva línea, viene después del crema). En crema, el ícono destacado de la tabla pasa a azul por la regla "sin coral sobre crema".
+
 ## 2026-12-14 · Lista con foto: títulos de vuelta en Sora 300
 - Código ✓ · Pedido de Felipe (Sora 200 quedó demasiado delgada). Los títulos de `.media-switch` vuelven a Sora 300 (`--text-h1-weight`); se retira la excepción de Sora 200.
 
