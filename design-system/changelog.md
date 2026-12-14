@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Nosotros: cifras de Presentes en el sur de Chile
+- Código ✓ · Pedido de Felipe. Las cuatro cifras (regiones, comunas, localidades, centros de cultivo) se reemplazan por cinco: 40 años de trayectoria, 8 pisciculturas, 105 concesiones de agua de mar, 3 plantas de proceso y 3 marcas propias. Pasan a `.stats--five` (las cinco en una fila desde 1024 px, como en la home).
+
 ## 2026-12-14 · Sustentabilidad: sale Proyectos de alto estándar
 - Código ✓ · Pedido de Felipe. Se elimina la sección (integración vertical `.journey--four`, que sigue en el kit). Preguntas frecuentes deja `section--continued`: ahora viene después del crema de Certificaciones y no lleva línea. Orden de la página actualizado en ui-kit.md.
 
