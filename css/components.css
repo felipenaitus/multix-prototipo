@@ -8710,8 +8710,10 @@ html:not(.js) .company-visual__tag {
   border-radius: var(--radius-xl);
 }
 
+/* Número en Coral 500 (mismo token que la flecha): excepción a la regla AA de
+   texto coral sobre claro, pedida por Felipe el 2026-12-14 (ver changelog) */
 .media-switch__num {
-  color: var(--color-text-tertiary);
+  color: var(--color-bg-accent-hover);
 }
 
 .media-switch__title {

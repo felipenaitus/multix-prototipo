@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Lista con foto: números en coral (excepción AA)
+- Código ✓ · Pedido de Felipe, avisado del conflicto con CLAUDE.md §4 (sin texto coral sobre fondos claros: Coral 500 sobre blanco ≈ 3:1, no cumple AA para texto chico). Los números 01–04 de `.media-switch` pasan a Coral 500 (`--color-bg-accent-hover`, el mismo de la flecha). Excepción acotada a este componente.
+
 ## 2026-12-14 · Una salmonicultura moderna: lista con foto
 - Figma pendiente · Código ✓ · Decisión de Felipe (opción "Lista + foto" de tres propuestas), para no repetir el slider de Estrategia ABC. Nuevo componente `.media-switch` en kit.html: títulos numerados a la izquierda y la foto del activo a la derecha, que cambia con el mouse; en mobile, cada título con su foto. Nuevo patrón en motion.md; comportamiento en `initMediaSwitch` (`js/components.js`).
 
