@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: solo la memoria más reciente
+- Código ✓ · Pedido de Felipe. "Memoria integrada y documentos" pasa a "Memoria integrada": solo el acceso a la última memoria, con el bloque destacado de Centro de Resultados (`.annual-featured`), y "Ver memorias anteriores" a `centro-de-resultados.html#memoria-anual`. Bajada genérica, sin año. Salen los acordeones de Reportes ESG y Políticas (y sus entradas en el buscador). Se ajustan la descripción de la página, la ficha de Sustentabilidad en el buscador y la pregunta frecuente sobre la memoria.
+
 ## 2026-12-14 · Sustentabilidad: portada de la memoria
 - Código ✓ · Pedido de Felipe. En "Memoria integrada y documentos" (Sustentabilidad), bajo la bajada, va la portada de la memoria sobre el rectángulo redondeado, igual que en Centro de Resultados › Memoria anual (`.annual-featured__media` + `.annual-featured__cover`, `assets/img/memoria-2025.webp`). Para que coincida con la portada, la bajada y el documento pasan a la Memoria Integrada 2025 (abr 2026 · PDF 12,4 MB, como en Centro de Resultados), también en el buscador; sale "nuestra primera… correspondiente a 2024".
 
