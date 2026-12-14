@@ -8,10 +8,12 @@
    ========================================================================== */
 window.MX_FAQS = {
   inversionistas: [
-    ["¿Dónde encuentro los poderes para la Junta de Accionistas?","En Gobernanza › Junta de Accionistas, dentro de los documentos de cada año. [contenido por definir]"],
-    ["¿Cuándo se publican los próximos resultados?","Los resultados del tercer trimestre se publican el 12 de noviembre de 2026. Revisa el calendario completo en Calendario y Eventos. [contenido por definir]"],
-    ["¿Cómo me inscribo para recibir información a accionistas?","Escribe a <a href=\"mailto:inversionistas@multi-x.cl\">inversionistas@multi-x.cl</a> con tu nombre y RUT. [contenido por definir]"],
-    ["¿Las memorias y políticas están disponibles en inglés?","Sí, todas las memorias y políticas corporativas tienen versión en inglés. [contenido por definir]"]
+    ["¿Dónde puedo encontrar la documentación referente a la próxima junta de accionistas?","Toda la información y documentación necesaria para la asistencia a las juntas de accionistas de la sociedad se puede encontrar en <a href=\"gobernanza.html#junta-de-accionistas\">Junta de Accionistas</a>."],
+    ["¿Dónde se puede encontrar la información de resultados trimestrales?","La información se encuentra disponible en el <a href=\"centro-de-resultados.html#resultados-trimestrales\">Centro de Resultados</a>. Para cada entrega trimestral se podrá encontrar Estados Financieros, Análisis Razonado y Presentación de Resultados."],
+    ["¿Cuándo se llevará a cabo la próxima entrega de resultados y/o próximos eventos relevantes?","Lo anterior se encuentra detallado en la sección de <a href=\"calendario.html\">Calendario</a>. Para cualquier información adicional, por favor contactar directamente a <a href=\"contacto-inversionistas.html\">Investor Relations</a>."],
+    ["¿Dónde se encuentra la información referente a hechos esenciales?","El listado histórico de hechos esenciales publicados con la Comisión para el Mercado Financiero (CMF) se puede encontrar en <a href=\"gobernanza.html#hechos-esenciales\">Hechos Esenciales</a>."],
+    ["¿Dónde se encuentra la memoria integrada de la compañía?","La última edición de la Memoria Anual integrada puede ser descargada directamente en <a href=\"centro-de-resultados.html#memoria-anual\">Memoria anual</a>."],
+    ["¿Cuál es la estructura societaria de la compañía?","Multiexport Foods S.A. transa en la Bolsa de Comercio de Santiago y mantiene el control sobre su filial Multi X mediante una participación accionaria de 51%. Al cierre del 2025, el 64,43% de la propiedad de Multiexport Foods S.A. se encuentra en manos del grupo controlador, a través de distintas sociedades de inversión."]
   ],
   productos: [
     ["¿Qué productos de salmón ofrece Multi X?","Multi X produce y comercializa salmón fresco, congelado y ahumado, desde salmón entero, filetes y porciones hasta productos de valor agregado. Su portafolio responde a distintas necesidades de procesamiento, distribución y consumo."],

@@ -4,6 +4,14 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Inversionistas: textos del cliente
+- Código ✓ · Contenido entregado por el cliente ("Contenido Pagina Inversionistas (General).docx"):
+  - Intro: título "Relación con Inversionistas" y texto introductorio.
+  - Cinco métricas: 40 años de trayectoria, +35 países de destino, Top 1 exportador de salmón ahumado en Chile, 118 mil toneladas WFE cosechadas (2025) y 871 MMUSD en ventas (2025). Por pedido de Felipe no se agrega "Top 2 · Exportador de Salmón Atlántico en Chile". Las unidades largas ("ton WFE", "MMUSD") pasan a la descripción para que la cifra quepa. Nueva variante `.stats--five`.
+  - Descripción de la compañía: los dos párrafos del documento. El título no vino en el documento ("xxxxx"): se mantiene "Una compañía integrada del sur de Chile".
+  - Contacto IR: Pedro S. Castillo Cubas, Head de Investor Relations, pcastillo@multi-xsalmon.com; sin teléfono (vino "NA").
+  - Preguntas frecuentes de Inversionistas (`js/faqs.js`, también en Preguntas frecuentes): las 6 del documento, con los "link" convertidos en enlaces a cada sección.
+
 ## 2026-11-27 · Productos › Catálogo: mesa de fondo y plato a la derecha
 - Código ✓ · Pedido de Felipe, con las imágenes entregadas por separado (`fondo-mesa.jpg` y `plato-tataki.png`, pasadas a WebP). La sección del catálogo cambia el fondo azul liso por la mesa de madera (`.section--table`, con velo Navy 950 desde el lado del texto para la lectura) y la imagen del catálogo sobre el círculo por el plato recortado a la derecha (vista `data-variant="plate"`, `.catalog-cta__plate`). Texto y botón "Descargar catálogo" se mantienen. Se quita el arco del Horizonte de esta sección: con la foto de fondo, termina en recto.
 

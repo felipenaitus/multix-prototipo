@@ -1800,6 +1800,32 @@ a.pagination__item:hover,
   }
 }
 
+/* Cinco cifras (.stats--five): 2 por fila en mobile y tablet; desde 1024 px,
+   3 + 2. Como la última fila queda incompleta, solo llevan las líneas de arriba y
+   abajo del bloque (sin línea entre filas). Entre 1024 y 1279 px las cifras bajan
+   a Cifra M para que quepan. Inversionistas. */
+.stats--five .stat:nth-child(n + 3) {
+  border-top: 0;
+}
+
+@media (min-width: 1024px) {
+  .stats--five {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .stats--five .stat:nth-child(3n + 1) {
+    padding-left: 0;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .stats--five .stat__value {
+    font-size: var(--text-figure-m-size);
+    line-height: var(--text-figure-m-lh);
+    letter-spacing: var(--text-figure-m-ls);
+  }
+}
+
 /* Último resultado + próximo evento: apiladas en mobile, lado a lado en desktop */
 .ir-pair {
   display: grid;
