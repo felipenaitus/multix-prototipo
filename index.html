@@ -87,19 +87,61 @@
       </div>
     </section>
 
-    <!-- Sustentabilidad: cifras destacadas + acceso, sobre fondo azul con textura de agua -->
+    <!-- Sustentabilidad: slider de fotos con texto (.photo-slider--story) + acceso, sobre fondo azul con textura de agua -->
     <section class="section section--inverse section--water on-dark section--open-in section--curve-bottom" aria-labelledby="home-sus-title" data-section-open data-section-curve>
       <div class="container">
         <div class="section-head reveal">
           <h2 class="t-h2" id="home-sus-title">Producir cuidando el sur de Chile</h2>
           <p class="t-body-l section-head__lead">Metas medibles en bienestar animal, emisiones y comunidades, reportadas cada año. [contenido por definir]</p>
         </div>
-        <ul class="stats stats--accent" role="list">
-          <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="100" data-suffix="%">100%</span><span class="stat__label t-small">centros de mar con certificación ASC</span></li>
-          <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="18" data-prefix="−" data-suffix="%">−18%</span><span class="stat__label t-small">emisiones desde 2020 (meta −30% al 2030)</span></li>
-          <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="72" data-suffix="%">72%</span><span class="stat__label t-small">compras a proveedores locales</span></li>
-          <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="41" data-suffix="%">41%</span><span class="stat__label t-small">energía renovable en plantas</span></li>
-        </ul>
+        <div class="photo-slider photo-slider--story reveal" data-photo-slider>
+          <ul class="photo-slider__track" role="list" aria-label="Iniciativas de sustentabilidad">
+            <li class="photo-slide">
+              <!-- [foto por definir]: Cross Check (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/paso-03-centros-mar.webp" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">Cross Check</h3>
+                <p class="t-body photo-slide__desc">Buzos revisan en terreno cada centro de cultivo para verificar redes, fondeos y estructuras, y así prevenir escapes. [contenido por definir]</p>
+              </div>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: Diving X (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/foto-cosecha.jpg" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">Diving X</h3>
+                <p class="t-body photo-slide__desc">Servicios de buceo profesional para la inspección y mantención submarina de nuestros centros, con equipos especializados. [contenido por definir]</p>
+              </div>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: Multisea (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/paso-02-agua-dulce.webp" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">Multisea</h3>
+                <p class="t-body photo-slide__desc">Plataforma que integra en tiempo real datos ambientales y productivos de los centros para decidir mejor y cuidar los recursos naturales. [contenido por definir]</p>
+              </div>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: Sala de Alimentación Remota (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/foto-centros-mar.jpg" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">Sala de Alimentación Remota</h3>
+                <p class="t-body photo-slide__desc">Desde tierra, un equipo controla la alimentación de los centros con cámaras y sensores, y ajusta cada ración para no perder alimento. [contenido por definir]</p>
+              </div>
+            </li>
+          </ul>
+          <div class="photo-slider__foot">
+            <div class="photo-slider__dots">
+              <button class="photo-slider__dot" type="button" aria-label="Ver Cross Check"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver Diving X"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver Multisea"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver Sala de Alimentación Remota"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+            </div>
+            <div class="chain__arrows">
+              <button class="chain__arrow chain__arrow--prev" type="button" data-slider-prev aria-label="Anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+              <button class="chain__arrow" type="button" data-slider-next aria-label="Siguiente"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </div>
+        </div>
         <div class="home-cta reveal"><a class="btn btn--tertiary hit" href="#">Ir a Sustentabilidad<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
       </div>
     </section>

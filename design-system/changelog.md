@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Inicio: Producir cuidando el sur de Chile con slider de fotos
+- Código ✓ · Pedido de Felipe. Las cuatro cifras de la sección se reemplazan por el slider con texto (`.photo-slider--story`, el mismo de Estrategia ABC) con cuatro iniciativas: Cross Check, Diving X, Multisea y Sala de Alimentación Remota (fotos y textos provisorios, `[contenido por definir]`). Se mantienen el título, la bajada y "Ir a Sustentabilidad".
+
 ## 2026-12-14 · Estrategia ABC: avanza solo, foto más alta y párrafo más chico
 - Código ✓ · Pedido de Felipe. El slider con texto pasa a avanzar solo (se quita `data-autoplay="off"`). Foto más alta: 9:16 en mobile y 4:3 desde tablet (antes 4:5 y 16:9). Párrafo en Body (antes Body L) y Small en mobile; el degradado sube menos (hasta el 65 % de la foto).
 

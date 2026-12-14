@@ -58,11 +58,11 @@ Si una sección necesita un movimiento que no está en este catálogo: proponerl
 - Al activarse un paso, su rectángulo pasa de 0,9 a 1 (`--duration-reveal`, salida suave) y su video aparece sobre la foto con un fundido (`--duration-slow`) y se reproduce en loop; el paso anterior vuelve a la foto, que pasa a blanco y negro con transparencia (`--duration-slow`). El texto del paso entra con `fade-up`.
 - Con movimiento reducido no avanza solo ni reproduce video (queda la foto).
 
-## Firma · Slider de fotos (solo Sustentabilidad › Una salmonicultura moderna y responsable)
+## Firma · Slider de fotos (Sustentabilidad › Una salmonicultura moderna y Estrategia ABC; Inicio › Producir cuidando el sur de Chile)
 - Avanza solo cada 8 × `--duration-reveal` mientras está a la vista (IntersectionObserver); al llegar a la última vuelve a la primera. El tramo de la foto activa se llena en Coral 500 en ese tiempo (lineal). El cambio de foto es un desplazamiento suave de la pista.
 - Se pausa con el mouse o el foco dentro y se detiene del todo cuando la persona usa las flechas, los tramos o desliza la pista.
 - Con movimiento reducido no avanza solo y el desplazamiento es instantáneo. Aprobado por Felipe el 2026-12-14.
-- Variante con texto (`.photo-slider--story`, Sustentabilidad › Estrategia ABC): mismo avance automático. Un slider puede apagarlo con `data-autoplay="off"`.
+- Variante con texto (`.photo-slider--story`, Sustentabilidad › Estrategia ABC e Inicio › Producir cuidando el sur de Chile): mismo avance automático. Un slider puede apagarlo con `data-autoplay="off"`.
 
 ## Firma · Globo de mercados (solo Productos › Mercado y oficinas comerciales)
 - Giro continuo (aprox. una vuelta cada 25 segundos; antes cada 3 minutos, acelerado por pedido de Felipe el 2026-12-14) solo mientras el globo está a la vista (IntersectionObserver); se detiene con el mouse encima o con un pin seleccionado.
