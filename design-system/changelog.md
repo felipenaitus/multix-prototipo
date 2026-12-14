@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: La proteína del futuro con tabla comparativa
+- Figma pendiente · Código ✓ · Pedido de Felipe. "La proteína del futuro" pasa justo después de Transparencia y reportes, con bajada nueva ("El salmón es una proteína nutritiva, rica y sustentable…") y una tabla que compara salmón, pollo, cerdo y vacuno en huella de carbono por 40 g de carne comestible, litros de agua por kg de proteína y porción comestible total. Nueva variante `.data-table--compare` (kit.html, ui-kit.md y responsive.md). Salen las tres cifras con íconos de huella de carbono (2,9 / 5,9 / 30) y su leyenda.
+
 ## 2026-12-14 · Sustentabilidad: Transparencia y reportes
 - Código ✓ · Pedido de Felipe. Nueva sección "Transparencia y reportes" bajo la memoria, con la estructura de documentos de Inversionistas (buscador, filtros por año y tipo, lista por año): 21 memorias integradas/anuales (2007–2025), 5 reportes de sostenibilidad (2021–2025) y 5 políticas. Como ahí están todas las memorias, sale "Ver memorias anteriores" de la sección de la memoria. Se actualizan el buscador del sitio (reportes, políticas y memoria 2025 apuntan a la sección nueva), la descripción de la página y la pregunta frecuente sobre la memoria.
 

@@ -7822,6 +7822,68 @@ html:not(.js) .company-visual__tag {
   }
 }
 
+/* Tabla comparativa (.data-table--compare): una fila por indicador y una columna
+   por alternativa. Valores en Cifra S; la columna destacada (.is-highlight, ej.:
+   Salmón) en color de marca y Cifra destacada, las demás en gris. Sustentabilidad ›
+   La proteína del futuro. */
+.data-table--compare th,
+.data-table--compare td {
+  padding-block: var(--space-24);
+  vertical-align: middle;
+}
+
+.data-table--compare thead th {
+  padding-top: 0;
+  padding-bottom: var(--space-12);
+}
+
+.data-table--compare tbody th {
+  font-weight: var(--text-body-weight);
+}
+
+.data-table--compare td {
+  color: var(--color-text-secondary);
+}
+
+.data-table--compare .is-highlight {
+  color: var(--color-text-brand);
+}
+
+@media (max-width: 767px) {
+  .data-table--compare tr {
+    gap: var(--space-8);
+    padding-block: var(--space-24);
+  }
+
+  .data-table--compare th,
+  .data-table--compare td {
+    padding: 0;
+  }
+
+  .data-table--compare tbody th {
+    padding-bottom: var(--space-8);
+  }
+
+  .data-table--compare tbody th {
+    display: block;
+    font-weight: var(--text-ui-strong-weight);
+  }
+
+  .data-table--compare tbody th::before {
+    content: none;
+  }
+
+  .data-table--compare td {
+    align-items: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .data-table--compare tbody th {
+    width: 40%;
+  }
+}
+
 /* Fecha con etiqueta al lado (ej.: "Próximo") dentro de una celda */
 .data-table__with-badge {
   display: inline-flex;
@@ -8599,10 +8661,6 @@ html:not(.js) .company-visual__tag {
 }
 
 /* Página Sustentabilidad: espaciados entre piezas del kit */
-.protein__caption {
-  margin-bottom: var(--space-16);
-}
-
 .community__stats {
   margin-top: var(--space-64);
 }

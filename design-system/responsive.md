@@ -49,6 +49,7 @@ Regla general: cada funcionalidad se construye para desktop y mobile en la misma
 | Postulación (`.apply-form`) | Dos columnas | Una columna; "Adjuntar currículum" y el nombre del archivo se apilan si no caben |
 | Tabla de dividendos | Tabla de 6 columnas con nota al pie; el hecho esencial con "Ver PDF" y "Descargar" | Cada pago pasa a tarjeta con pares etiqueta–valor (`.data-table--cards`); el pie se apila |
 | Matriz trimestre × tipo | Tabla completa | Scroll horizontal con la columna "Período" fija y un divisor (`--border-thin`) a su derecha que indica que hay más; sin sombra (la única sombra del sistema es `--shadow-card`). Alternativa: acordeón por trimestre con la lista de documentos |
+| Tabla comparativa (`.data-table--compare`) | Tabla: indicador a la izquierda y una columna por alternativa, la destacada en color de marca | Una tarjeta por indicador: el indicador arriba y los pares alternativa–valor debajo |
 | Tablas en general (dividendos, etc.) | Tabla | Si tiene ≤ 3 columnas, se mantiene; si tiene más, cada fila pasa a tarjeta con pares etiqueta–valor |
 | Paginación | Números + flechas | Flechas + "Página 2 de 8" |
 | Gráfico de la acción | Gráfico con ejes y tooltip al hover | Gráfico simplificado; tooltip al tocar; selector de período en tira con scroll |
