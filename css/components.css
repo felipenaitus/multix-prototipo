@@ -9079,6 +9079,17 @@ html:not(.js) .company-visual__tag {
 }
 
 /* Página Sustentabilidad: espaciados entre piezas del kit */
+/* Nosotros › Personas: aire entre las cifras y el slider de fotos */
+.people__stats {
+  margin-bottom: var(--space-48);
+}
+
+@media (min-width: 1024px) {
+  .people__stats {
+    margin-bottom: var(--space-64);
+  }
+}
+
 /* Presencia territorial: frase y tres cifras bajo los pilares (las líneas son las
    de .stats) */
 .community__presence {

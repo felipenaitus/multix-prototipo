@@ -105,28 +105,55 @@
       </div>
     </section>
 
-    <!-- Personas: excelencia, innovación y total de colaboradores -->
+    <!-- Personas: cifras (colaboradores y contratación local) y slider de fotos con texto (.photo-slider--story) -->
     <section class="section" aria-labelledby="people-title">
       <div class="container">
         <div class="section-head reveal">
-          <h2 class="t-h2" id="people-title">Nos mueve el desarrollo y crecimiento de nuestra gente</h2>
+          <h2 class="t-h2" id="people-title">Nos mueve el desarrollo de las personas</h2>
           <p class="t-body-l section-head__lead">Cultivamos la pasión por lo que hacemos e incentivamos a nuestra gente a desarrollar al máximo sus capacidades.</p>
         </div>
-        <ul class="pillars" role="list">
-          <li class="pillar reveal" style="--reveal-step: 0">
-            <div class="pillar__media"><span class="t-small">[foto por definir]</span></div>
-            <h3 class="t-h3">Apasionados por un espíritu de excelencia</h3>
-            <p class="t-body pillar__text">Comprometidos a hacer las cosas bien, a tener espacios de mejora continua y a buscar niveles de excelencia en todo lo que hacemos.</p>
-          </li>
-          <li class="pillar reveal" style="--reveal-step: 1">
-            <div class="pillar__media"><span class="t-small">[foto por definir]</span></div>
-            <h3 class="t-h3">Movilizados por la innovación</h3>
-            <p class="t-body pillar__text">Comprometidos a mantener un espíritu pionero e innovador para identificar nuevas oportunidades y aportar a la industria con las mejores prácticas.</p>
-          </li>
+        <ul class="stats stats--accent people__stats" role="list" aria-label="Nuestra gente">
+          <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="6000" data-prefix="+">+6.000</span><span class="stat__label t-small">colaboradores</span></li>
+          <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="80" data-suffix=" %">80 %</span><span class="stat__label t-small">de contratación local [contenido por definir]</span></li>
         </ul>
-        <div class="figure-total reveal">
-          <span class="t-figure-l t-figure-strong figure-total__value" data-count="6000" data-prefix="+">+6.000</span>
-          <span class="t-label figure-total__label">colaboradores en total</span>
+        <div class="photo-slider photo-slider--story reveal" data-photo-slider>
+          <ul class="photo-slider__track" role="list" aria-label="Desarrollo de las personas">
+            <li class="photo-slide">
+              <!-- [foto por definir]: Formación y desarrollo (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/foto-proceso.jpg" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">Formación y desarrollo</h3>
+                <p class="t-body photo-slide__desc">Miles de horas de capacitación al año, nuestra Training Week y movilidades internas que abren nuevas oportunidades de crecimiento dentro de la compañía. [contenido por definir]</p>
+              </div>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: Comité de Equidad de Género (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/foto-distribucion.jpg" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">Comité de Equidad de Género</h3>
+                <p class="t-body photo-slide__desc">Desde su fundación impulsa un plan de acción de ocho pilares para promover la igualdad de oportunidades en toda la compañía. [contenido por definir]</p>
+              </div>
+            </li>
+            <li class="photo-slide">
+              <!-- [foto por definir]: Cross Check (foto provisoria) -->
+              <img class="photo-slide__img" src="assets/img/paso-03-centros-mar.webp" alt="" width="1600" height="900" loading="lazy">
+              <div class="photo-slide__body">
+                <h3 class="t-h2 photo-slide__title">Cross Check</h3>
+                <p class="t-body photo-slide__desc">Desde su lanzamiento, este programa de seguridad nos ha permitido reducir la accidentabilidad en nuestras operaciones. Últimas cifras: [contenido por definir]</p>
+              </div>
+            </li>
+          </ul>
+          <div class="photo-slider__foot">
+            <div class="photo-slider__dots">
+              <button class="photo-slider__dot" type="button" aria-label="Ver Formación y desarrollo"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver Comité de Equidad de Género"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+              <button class="photo-slider__dot" type="button" aria-label="Ver Cross Check"><span class="photo-slider__progress" aria-hidden="true"></span></button>
+            </div>
+            <div class="chain__arrows">
+              <button class="chain__arrow chain__arrow--prev" type="button" data-slider-prev aria-label="Anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+              <button class="chain__arrow" type="button" data-slider-next aria-label="Siguiente"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </div>
         </div>
       </div>
     </section>

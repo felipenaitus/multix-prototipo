@@ -62,7 +62,7 @@ Si una sección necesita un movimiento que no está en este catálogo: proponerl
 - Al pasar el mouse por un título, ese queda activo: su foto aparece sobre la anterior con un fundido (`--duration-slow`) y un leve acercamiento (1,04 → 1, `--duration-reveal`); el título pasa a color de marca y la flecha entra desde la izquierda con fundido (`--duration-base`). Queda activo el último elegido.
 - Solo desde 1024 px y con mouse; en mobile y tablet cada título lleva su foto y no hay movimiento. Con movimiento reducido el cambio es instantáneo. Aprobado por Felipe el 2026-12-14.
 
-## Firma · Slider de fotos (Sustentabilidad › Estrategia ABC; Inicio › Producir cuidando el sur de Chile)
+## Firma · Slider de fotos (Sustentabilidad › Estrategia ABC; Inicio › Producir cuidando el sur de Chile; Nosotros › Personas)
 - Avanza solo cada 8 × `--duration-reveal` mientras está a la vista (IntersectionObserver); al llegar a la última vuelve a la primera. El tramo de la foto activa se llena en Coral 500 en ese tiempo (lineal). El cambio de foto es un desplazamiento suave de la pista.
 - Se pausa con el mouse o el foco dentro y se detiene del todo cuando la persona usa las flechas, los tramos o desliza la pista.
 - Con movimiento reducido no avanza solo y el desplazamiento es instantáneo. Aprobado por Felipe el 2026-12-14.

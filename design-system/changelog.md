@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Nosotros: Nos mueve el desarrollo de las personas
+- Código ✓ · Pedido de Felipe. Título nuevo; los dos pilares (`.pillars`) y la cifra total (`.figure-total`) se reemplazan por dos cifras (`.stats`: +6.000 colaboradores y % de contratación local, por definir) y el slider con texto (`.photo-slider--story`) con tres fotos: Formación y desarrollo, Comité de Equidad de Género y Cross Check. Textos de ejemplo a partir de los temas que dio Felipe, marcados `[contenido por definir]`; fotos provisorias.
+
 ## 2026-12-14 · Nosotros: cifras en coral sobre crema
 - Código ✓ · Pedido de Felipe. Las cinco cifras de Presentes en el sur de Chile (fondo crema) pasan de Navy 600 a Coral 500, como en la home. Segunda excepción acotada a la regla "sin coral sobre crema", en `tokens.css` (`.section--subtle .home-stats`); la regla sigue para el resto.
 
