@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Certificaciones y membresías: logo siempre visible
+- Código ✓ · Pedido del cliente vía Felipe (la gente reconoce el logo). En la grilla de certificaciones y membresías (`.cert-grid`, Productos y Sustentabilidad) el logo sale del desplegable y queda arriba de cada celda, en sus colores originales y a la altura de `--size-cert-logo`; debajo, el nombre, su bajada y el "+". Al hacer clic se abre solo la descripción. El logo va con `alt=""` porque el nombre ya está escrito al lado.
+
 ## 2026-12-14 · Globo de mercados: sin oficinas y giro más rápido
 - Código ✓ · Pedido de Felipe. En el globo de Productos se quitan los puntos de las oficinas comerciales (Puerto Montt, Miami y Shanghái) y su ítem en la leyenda: las oficinas quedan solo como texto a la derecha. La rotación pasa de una vuelta cada ~3 minutos a una cada ~40 segundos (`js/components.js`; una primera prueba a 1,5 minutos no se notaba).
 
