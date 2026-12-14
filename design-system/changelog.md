@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: portada de la memoria
+- Código ✓ · Pedido de Felipe. En "Memoria integrada y documentos" (Sustentabilidad), bajo la bajada, va la portada de la memoria sobre el rectángulo redondeado, igual que en Centro de Resultados › Memoria anual (`.annual-featured__media` + `.annual-featured__cover`, `assets/img/memoria-2025.webp`).
+
 ## 2026-12-14 · Inicio: sin ancla a Inversionistas; sustentabilidad en azul
 - Código ✓ · Pedido de Felipe. Sale del inicio la sección "Conoce nuestro desempeño" (ancla a Inversionistas con último reporte y próximo evento). Su tratamiento de fondo pasa a "Producir cuidando el sur de Chile": sección azul con textura de agua, apertura al entrar y arco inferior (`.section--inverse.section--water`, `.section--open-in`, `.section--curve-bottom`). Sus cifras siguen la regla de sin coral sobre azul (Navy 300). `.ir-highlights` se mantiene en el kit.
 
