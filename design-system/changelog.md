@@ -5,7 +5,7 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
 ## 2026-12-14 · Slider de fotos: fundido en el borde derecho
-- Código ✓ · Pedido de Felipe. La foto que se asoma ya no termina en un corte recto: se funde hacia el color de fondo en el borde derecho (máscara en `.photo-slider__track`). Al llegar a la última, la anterior se funde igual en el borde izquierdo.
+- Código ✓ · Pedido de Felipe. La foto que se asoma ya no termina en un corte recto: se funde hacia el color de fondo en el borde derecho (máscara en `.photo-slider__track`). Al llegar a la última, la anterior se funde igual en el borde izquierdo. Ajuste: fundido más angosto (el último 5 % del ancho en mobile, 6 % en tablet y 7 % en desktop).
 
 ## 2026-12-14 · Una salmonicultura moderna: slider de fotos
 - Figma pendiente · Código ✓ · Pedido de Felipe. Los cuatro pilares pasan a un slider de fotos grandes (`.photo-slider`, nuevo en kit.html): la siguiente se asoma, el título va sobre la foto con un degradado azul abajo y avanza solo, con tramos y flechas. Se retira la variante `.pillars--four`. Nuevo patrón de movimiento en motion.md; comportamiento en `initPhotoSlider` (`js/components.js`).

@@ -8535,7 +8535,7 @@ html:not(.js) .company-visual__tag {
    sirve sobre cualquier color de sección). Al llegar al final (.is-end) se asoma
    la anterior, que se funde igual en el borde izquierdo. */
 .photo-slider__track {
-  --slider-fade-from: 90%;
+  --slider-fade-from: 95%;
   -webkit-mask-image: linear-gradient(to right, var(--color-bg-inverse) var(--slider-fade-from), transparent);
   mask-image: linear-gradient(to right, var(--color-bg-inverse) var(--slider-fade-from), transparent);
 }
@@ -8648,7 +8648,7 @@ html:not(.js) .company-visual__tag {
   }
 
   .photo-slider__track {
-    --slider-fade-from: 87%;
+    --slider-fade-from: 94%;
   }
 
   .photo-slide__title {
@@ -8664,7 +8664,7 @@ html:not(.js) .company-visual__tag {
   }
 
   .photo-slider__track {
-    --slider-fade-from: 84%;
+    --slider-fade-from: 93%;
   }
 
   .photo-slide__title {
