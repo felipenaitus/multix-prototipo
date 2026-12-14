@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sustentabilidad · Multi X</title>
-  <meta name="description" content="Sustentabilidad en Multi X: Estrategia ABC, operaciones sustentables, vinculación comunitaria, certificaciones y memoria integrada.">
+  <meta name="description" content="Sustentabilidad en Multi X: Estrategia ABC, operaciones sustentables, vinculación comunitaria, certificaciones, memoria integrada, reportes y políticas.">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,14 +52,13 @@
     </section>
 
     <!-- Memoria integrada: acceso a la memoria más reciente (mismo bloque destacado que
-         Centro de Resultados › Memoria anual) y enlace a las anteriores en Inversionistas.
+         Centro de Resultados › Memoria anual). Todas las memorias están en Transparencia y reportes.
          Al publicar una memoria nueva se cambian solo el título, los datos y la portada. -->
     <section class="section section--joined" aria-labelledby="docs-title">
       <div class="container split">
         <div class="section-head reveal">
           <h2 class="t-h2" id="docs-title">Memoria integrada</h2>
           <p class="t-body-l section-head__lead">Conoce nuestra memoria integrada más reciente: el desempeño económico, social y ambiental de Multi X en el último año, con nuestros avances y compromisos de sustentabilidad.</p>
-          <a class="btn btn--tertiary hit" href="centro-de-resultados.html#memoria-anual">Ver memorias anteriores<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
         </div>
         <!-- Solo portada y acciones (sin etiqueta, título ni datos sobre la imagen) -->
         <article class="annual-featured reveal" style="--reveal-step: 1" aria-label="Memoria Integrada 2025">
@@ -71,6 +70,408 @@
             <a class="btn btn--primary hit" href="#" download><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>Descargar<span class="visually-hidden"> Memoria Integrada 2025</span></a>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- Transparencia y reportes: todas las memorias integradas, reportes de
+         sostenibilidad y políticas, con buscador y filtros (misma estructura que
+         Inversionistas › Centro de Resultados: .filters + .doc-years por año) -->
+    <section class="section section--continued" aria-labelledby="transparencia-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="t-h2" id="transparencia-title">Transparencia y reportes</h2>
+        </div>
+        <div class="filters" data-filters data-doc-filter="#tr-years">
+          <div class="filters__bar">
+            <div class="field filters__search">
+              <label class="field__label" for="tr-search">Buscar</label>
+              <div class="control">
+                <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+                <input class="control__input" id="tr-search" type="search" placeholder="Ej: bienestar animal">
+              </div>
+            </div>
+            <button class="btn btn--secondary filters__toggle" type="button" aria-expanded="false" aria-controls="tr-filters">Filtrar <span data-filter-count></span></button>
+
+            <div class="filters__panel" id="tr-filters" role="group" aria-label="Filtros">
+              <div class="filters__panel-head">
+                <p class="t-h3">Filtros</p>
+                <button class="header__icon-btn" type="button" data-filter-close aria-label="Cerrar filtros"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-close"></use></svg></button>
+              </div>
+              <div class="field field--year">
+                <label class="field__label" for="tr-year">Año</label>
+                <div class="control control--select">
+                  <select class="control__input" id="tr-year" name="year">
+                    <option value="">Todos</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option><option value="2009">2009</option><option value="2008">2008</option><option value="2007">2007</option>
+                  </select>
+                  <svg class="icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+                </div>
+              </div>
+              <div class="field field--type">
+                <label class="field__label" for="tr-type">Tipo de documento</label>
+                <div class="control control--select">
+                  <select class="control__input" id="tr-type" name="type">
+                    <option value="">Todos los tipos</option><option value="Memoria">Memoria Integrada</option><option value="Sostenibilidad">Reportes de Sostenibilidad</option><option value="Política">Políticas</option>
+                  </select>
+                  <svg class="icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+                </div>
+              </div>
+              <div class="filters__panel-actions">
+                <button class="btn btn--secondary" type="button" data-filter-clear>Limpiar</button>
+                <button class="btn btn--primary" type="button" data-filter-close>Ver resultados</button>
+              </div>
+            </div>
+            <div class="filters__scrim" aria-hidden="true"></div>
+          </div>
+          <div class="filters__meta">
+            <p class="t-small c-secondary" aria-live="polite" data-doc-count></p>
+            <button class="btn btn--tertiary hit filters__clear" type="button" data-filter-clear><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>Limpiar filtros</button>
+          </div>
+        </div>
+
+        <div class="doc-results">
+          <div class="doc-years" id="tr-years" data-accordion>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="true" aria-controls="tr-2026">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2026</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2026">
+              <div class="doc-row" data-year="2026" data-quarter="" data-type="Política">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Política de sostenibilidad [contenido por definir]</span><span class="doc-row__meta">ene 2026 · PDF 380 KB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Política</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Política de sostenibilidad [contenido por definir] (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Política de sostenibilidad [contenido por definir]</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2025">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2025</span><span class="doc-year__count t-small">4 documentos</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2025" hidden>
+              <div class="doc-row" data-year="2025" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Integrada 2025</span><span class="doc-row__meta">abr 2026 · PDF 12,4 MB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Integrada 2025 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Integrada 2025</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2025" data-quarter="" data-type="Sostenibilidad">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Reporte de Sostenibilidad 2025</span><span class="doc-row__meta">30 abr 2026 · PDF 9,8 MB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Reporte de Sostenibilidad</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Reporte de Sostenibilidad 2025 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Reporte de Sostenibilidad 2025</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2025" data-quarter="" data-type="Política">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Política de bienestar animal [contenido por definir]</span><span class="doc-row__meta">mar 2025 · PDF 260 KB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Política</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Política de bienestar animal [contenido por definir] (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Política de bienestar animal [contenido por definir]</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2025" data-quarter="" data-type="Política">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Política medioambiental [contenido por definir]</span><span class="doc-row__meta">mar 2025 · PDF 240 KB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Política</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Política medioambiental [contenido por definir] (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Política medioambiental [contenido por definir]</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2024">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2024</span><span class="doc-year__count t-small">4 documentos</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2024" hidden>
+              <div class="doc-row" data-year="2024" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Integrada 2024</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Integrada 2024 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Integrada 2024</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2024" data-quarter="" data-type="Sostenibilidad">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Reporte de Sostenibilidad 2024</span><span class="doc-row__meta">30 abr 2025 · PDF 9,1 MB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Reporte de Sostenibilidad</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Reporte de Sostenibilidad 2024 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Reporte de Sostenibilidad 2024</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2024" data-quarter="" data-type="Política">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Política de uso de antibióticos</span><span class="doc-row__meta">oct 2024 · PDF 320 KB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Política</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Política de uso de antibióticos (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Política de uso de antibióticos</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2024" data-quarter="" data-type="Política">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Política de relacionamiento comunitario [contenido por definir]</span><span class="doc-row__meta">nov 2024 · PDF 210 KB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Política</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Política de relacionamiento comunitario [contenido por definir] (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Política de relacionamiento comunitario [contenido por definir]</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2023">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2023</span><span class="doc-year__count t-small">2 documentos</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2023" hidden>
+              <div class="doc-row" data-year="2023" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Integrada 2023</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Integrada 2023 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Integrada 2023</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2023" data-quarter="" data-type="Sostenibilidad">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Reporte de Sostenibilidad 2023</span><span class="doc-row__meta">30 abr 2024 · PDF 8,7 MB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Reporte de Sostenibilidad</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Reporte de Sostenibilidad 2023 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Reporte de Sostenibilidad 2023</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2022">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2022</span><span class="doc-year__count t-small">2 documentos</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2022" hidden>
+              <div class="doc-row" data-year="2022" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2022</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2022 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2022</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2022" data-quarter="" data-type="Sostenibilidad">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Reporte de Sostenibilidad 2022</span><span class="doc-row__meta">may 2023 · PDF 9,4 MB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Reporte de Sostenibilidad</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Reporte de Sostenibilidad 2022 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Reporte de Sostenibilidad 2022</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2021">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2021</span><span class="doc-year__count t-small">2 documentos</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2021" hidden>
+              <div class="doc-row" data-year="2021" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2021</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2021 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2021</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+              <div class="doc-row" data-year="2021" data-quarter="" data-type="Sostenibilidad">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Reporte de Sostenibilidad 2021 [contenido por definir]</span><span class="doc-row__meta">may 2022 · PDF 8,8 MB</span></span>
+                <span class="badge badge--neutral doc-row__badge">Reporte de Sostenibilidad</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Reporte de Sostenibilidad 2021 [contenido por definir] (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Reporte de Sostenibilidad 2021 [contenido por definir]</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2020">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2020</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2020" hidden>
+              <div class="doc-row" data-year="2020" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2020</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2020 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2020</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2019">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2019</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2019" hidden>
+              <div class="doc-row" data-year="2019" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2019</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2019 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2019</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2018">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2018</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2018" hidden>
+              <div class="doc-row" data-year="2018" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2018</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2018 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2018</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2017">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2017</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2017" hidden>
+              <div class="doc-row" data-year="2017" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2017</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2017 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2017</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2016">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2016</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2016" hidden>
+              <div class="doc-row" data-year="2016" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2016</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2016 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2016</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2015">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2015</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2015" hidden>
+              <div class="doc-row" data-year="2015" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2015</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2015 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2015</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2014">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2014</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2014" hidden>
+              <div class="doc-row" data-year="2014" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2014</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2014 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2014</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2013">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2013</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2013" hidden>
+              <div class="doc-row" data-year="2013" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2013</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2013 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2013</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2012">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2012</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2012" hidden>
+              <div class="doc-row" data-year="2012" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2012</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2012 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2012</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2011">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2011</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2011" hidden>
+              <div class="doc-row" data-year="2011" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2011</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2011 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2011</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2010">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2010</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2010" hidden>
+              <div class="doc-row" data-year="2010" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2010</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2010 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2010</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2009">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2009</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2009" hidden>
+              <div class="doc-row" data-year="2009" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2009</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2009 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2009</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2008">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2008</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2008" hidden>
+              <div class="doc-row" data-year="2008" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2008</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2008 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2008</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          <div class="doc-year">
+            <button class="doc-year__head" type="button" aria-expanded="false" aria-controls="tr-2007">
+              <span class="doc-year__title"><span class="doc-year__year t-figure-s">2007</span><span class="doc-year__count t-small">1 documento</span></span>
+              <svg class="icon icon--lg acc-icon" aria-hidden="true"><use href="#i-chev-down"></use></svg>
+            </button>
+            <div class="acc-panel" id="tr-2007" hidden>
+              <div class="doc-row" data-year="2007" data-quarter="" data-type="Memoria">
+                <span class="doc-row__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+                <span class="doc-row__body"><span class="doc-row__title">Memoria Anual 2007</span><span class="doc-row__meta">PDF</span></span>
+                <span class="badge badge--neutral doc-row__badge">Memoria Integrada</span>
+                <span class="doc-row__action doc-row__actions"><a class="doc-link doc-link--view" href="#" target="_blank" rel="noopener">Ver PDF<span class="visually-hidden"> Memoria Anual 2007 (abre en una pestaña nueva)</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a><a class="doc-link" href="#" download>Descargar<span class="visually-hidden"> Memoria Anual 2007</span><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></span>
+              </div>
+            </div>
+          </div>
+          </div>
+          <div class="empty-state" role="status" hidden>
+            <span class="empty-state__icon"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-search"></use></svg></span>
+            <p class="t-h3">Sin resultados</p>
+            <p>Prueba con otra palabra o cambia los filtros.</p>
+            <button class="btn btn--secondary btn--sm hit" type="button" data-empty-clear>Limpiar filtros</button>
+          </div>
+        </div>
       </div>
     </section>
 

@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: Transparencia y reportes
+- Código ✓ · Pedido de Felipe. Nueva sección "Transparencia y reportes" bajo la memoria, con la estructura de documentos de Inversionistas (buscador, filtros por año y tipo, lista por año): 21 memorias integradas/anuales (2007–2025), 5 reportes de sostenibilidad (2021–2025) y 5 políticas. Como ahí están todas las memorias, sale "Ver memorias anteriores" de la sección de la memoria. Se actualizan el buscador del sitio (reportes, políticas y memoria 2025 apuntan a la sección nueva), la descripción de la página y la pregunta frecuente sobre la memoria.
+
 ## 2026-12-14 · Sustentabilidad: sin línea sobre la memoria
 - Código ✓ · Pedido de Felipe. La sección de la memoria pasa de `.section--continued` a `.section--joined`: sale la línea que quedaba bajo el cierre de las métricas; entre ambas queda solo el aire de una sección.
 
