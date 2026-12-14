@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Header y menú: nueva estructura de enlaces
+- Figma pendiente · Código ✓ · Pedido de Felipe. Barra utilitaria del header (desktop): quedan solo Contacto, Noticias y el switch ES/EN (más el ícono del buscador); salen Portal Proveedores y Diving X. Menú hamburguesa: Portal Proveedores pasa a "La compañía" (Nosotros, Trabaja con Nosotros, Portal Proveedores, Noticias); "Negocio" sigue igual. El grupo "Portales" de la franja inferior queda sin enlaces y no se muestra; Recursos se mantiene. Diving X se agregará cuando esté listo (`MENU_PORTALS` / `UTILITY` en `js/layout.js`).
+
 ## 2026-12-14 · Menú: noticia destacada nueva
 - Código ✓ · Pedido de Felipe. La noticia destacada del menú hamburguesa (`FEATURED` en `js/layout.js`) pasa a "Multi X reduce 78% su accidentabilidad y cumple tres años sin accidentes graves ni fatales" (septiembre de 2026), con su foto y enlace al detalle (`noticia.html?id=accidentabilidad`). Antes: término de contingencia en Taraba 7 y 8.
 

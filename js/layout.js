@@ -175,11 +175,10 @@
     { id: 'inversionistas', label: 'Inversionistas', href: 'inversionistas.html', children: INVESTOR_PAGES }
   ];
 
-  // Barra utilitaria (desktop)
+  // Barra utilitaria (desktop). Diving X se agrega cuando esté listo.
   var UTILITY = [
-    { label: 'Portal Proveedores', href: 'proveedores.html' },
-    { label: 'Diving X', href: '#' },
-    { label: 'Contacto', href: 'contacto.html' }
+    { label: 'Contacto', href: 'contacto.html' },
+    { label: 'Noticias', href: 'noticias.html' }
   ];
 
   /* Panel del menú hamburguesa (según el prototipo de venta aprobado:
@@ -190,6 +189,7 @@
       items: [
         { id: 'nosotros', label: 'Nosotros', href: 'nosotros.html' },
         { id: 'trabaja', label: 'Trabaja con Nosotros', href: 'trabaja-con-nosotros.html' },
+        { id: 'proveedores', label: 'Portal Proveedores', href: 'proveedores.html' },
         { id: 'noticias', label: 'Noticias', href: 'noticias.html' }
       ]
     },
@@ -212,11 +212,10 @@
     href: 'noticia.html?id=accidentabilidad'
   };
 
-  // internal: página del sitio (sin pestaña nueva ni ícono de enlace externo)
-  var MENU_PORTALS = [
-    { label: 'Portal Proveedores', href: 'proveedores.html', internal: true },
-    { label: 'Diving X', href: '#' }
-  ];
+  // internal: página del sitio (sin pestaña nueva ni ícono de enlace externo).
+  // Vacío por ahora: Portal Proveedores pasó a "La compañía" y Diving X se
+  // agrega cuando esté listo. Sin enlaces, el grupo "Portales" no se muestra.
+  var MENU_PORTALS = [];
   // external: sitio externo (pestaña nueva e ícono de enlace externo, como en Portales)
   var MENU_RESOURCES = [
     { label: 'Contacto', href: 'contacto.html' },
@@ -271,7 +270,7 @@
 
   /* ======================================================================
      <site-header>
-       Dos filas en desktop: barra utilitaria (Portal Proveedores · Contacto ·
+       Dos filas en desktop: barra utilitaria (Contacto · Noticias ·
        buscador · ES/EN) y fila principal (logo · accesos centrados · hamburguesa).
        variant="overlay"   Transparente sobre el hero; pasa a sólido al hacer scroll.
        (sin variant)       Sólido desde el inicio (páginas interiores).
@@ -387,13 +386,13 @@
                 '</a>' +
               '</div>' +
               '<div class="menu-panel__foot">' +
-                '<div class="menu-foot-group"><p class="t-label menu-foot-group__title">Portales</p><ul class="menu-foot-group__list" role="list">' +
+                (MENU_PORTALS.length ? '<div class="menu-foot-group"><p class="t-label menu-foot-group__title">Portales</p><ul class="menu-foot-group__list" role="list">' +
                   MENU_PORTALS.map(function (l) {
                     return l.internal
                       ? '<li><a href="' + l.href + '">' + esc(l.label) + '</a></li>'
                       : '<li><a href="' + l.href + '" target="_blank" rel="noopener">' + esc(l.label) + icon('external') + '<span class="visually-hidden"> (abre en una pestaña nueva)</span></a></li>';
                   }).join('') +
-                '</ul></div>' +
+                '</ul></div>' : '') +
                 '<div class="menu-foot-group"><p class="t-label menu-foot-group__title">Recursos</p><ul class="menu-foot-group__list" role="list">' +
                   MENU_RESOURCES.map(function (l) {
                     return l.external
