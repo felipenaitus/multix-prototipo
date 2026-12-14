@@ -827,8 +827,6 @@
         track.addEventListener(ev, function () { if (!stopped) stop(); }, { passive: true });
       });
       var scrollT;
-      function edge() { box.classList.toggle('is-end', track.scrollLeft >= track.scrollWidth - track.clientWidth - 2); }
-      track.addEventListener('scroll', edge, { passive: true });
       track.addEventListener('scroll', function () {
         if (programmatic) return;
         clearTimeout(scrollT);
