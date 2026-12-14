@@ -1268,7 +1268,7 @@
         view.lat = tween.from.lat + (tween.to.lat - tween.from.lat) * e;
         if (t >= 1) tween = null;
       } else if (!dragging && !hovering && !active && !reduce.matches) {
-        view.lon -= dt * 0.00016; // giro visible: ~ una vuelta cada 40 segundos
+        view.lon -= dt * 0.00026; // giro visible: ~ una vuelta cada 25 segundos
       } else {
         draw();
         last = 0;
