@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Menú: noticia destacada nueva
+- Código ✓ · Pedido de Felipe. La noticia destacada del menú hamburguesa (`FEATURED` en `js/layout.js`) pasa a "Multi X reduce 78% su accidentabilidad y cumple tres años sin accidentes graves ni fatales" (septiembre de 2026), con su foto y enlace al detalle (`noticia.html?id=accidentabilidad`). Antes: término de contingencia en Taraba 7 y 8.
+
 ## 2026-12-14 · Textura de agua en todas las secciones azules
 - Código ✓ · Pedido de Felipe. La textura de agua del inicio (`.section--water`) se aplica también a las demás secciones azules: Inversionistas › Documentos y eventos y Sustentabilidad › Operaciones (y la muestra de sección oscura del kit). El catálogo de Productos mantiene su foto de mesa.
 

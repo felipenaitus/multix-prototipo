@@ -205,11 +205,11 @@
 
   // Tarjeta fija del menú: noticia destacada (no cambia con el hover de los accesos)
   var FEATURED = {
-    tag: 'Noticias · Octubre de 2026',
-    label: 'Multi X informa término de contingencia en centros Taraba 7 y 8, en la Región de Magallanes',
-    image: 'assets/img/noticia-destacada.jpg',
+    tag: 'Noticias · Septiembre de 2026',
+    label: 'Multi X reduce 78% su accidentabilidad y cumple tres años sin accidentes graves ni fatales',
+    image: 'assets/img/noticias/accidentabilidad.jpg',
     cta: 'Leer noticia',
-    href: 'noticia.html?id=taraba'
+    href: 'noticia.html?id=accidentabilidad'
   };
 
   // internal: página del sitio (sin pestaña nueva ni ícono de enlace externo)
