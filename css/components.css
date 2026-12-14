@@ -5208,10 +5208,9 @@ a.pagination__item:hover,
 }
 
 /* Certificaciones en grilla (8 o más), sin cajas: cada certificación es una celda
-   abierta con una línea delgada arriba. A la vista, el logo (en sus colores
-   originales, siempre visible: la gente lo reconoce primero) y debajo el nombre
-   y su bajada con el "+"; al abrir aparece la descripción. 2 columnas en tablet
-   y 4 en desktop. Decisión de Felipe, 2026-12-14. */
+   abierta con una línea delgada arriba. En la vista previa, solo el nombre y su
+   descripción; al abrir aparecen el logo y el texto. 2 columnas en tablet y 4 en
+   desktop. */
 .cert-grid {
   display: grid;
   align-items: start;
@@ -5228,9 +5227,7 @@ a.pagination__item:hover,
 .cert-card__head {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas:
-    "logo logo"
-    "name icon";
+  grid-template-areas: "name icon";
   align-items: center;
   gap: var(--space-16);
   width: 100%;
@@ -5242,9 +5239,8 @@ a.pagination__item:hover,
   cursor: pointer;
 }
 
-/* Logo arriba de la celda, alineado a la izquierda, siempre visible */
+/* Logo dentro del contenido desplegable, alineado a la izquierda */
 .cert-card__logo {
-  grid-area: logo;
   display: flex;
   align-items: center;
   height: var(--size-cert-logo);
