@@ -7838,8 +7838,12 @@ html:not(.js) .company-visual__tag {
   vertical-align: bottom;
 }
 
+/* Indicadores con el estilo de la bajada de sección (Body L, color secundario) */
 .data-table--compare tbody th {
-  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-l-size);
+  line-height: var(--text-body-l-lh);
+  font-weight: var(--text-body-l-weight);
+  color: var(--color-text-secondary);
 }
 
 .data-table--compare td {
@@ -7893,7 +7897,6 @@ html:not(.js) .company-visual__tag {
 
   .data-table--compare tbody th {
     display: block;
-    font-weight: var(--text-ui-strong-weight);
   }
 
   .data-table--compare tbody th::before {
