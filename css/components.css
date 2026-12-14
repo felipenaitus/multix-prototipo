@@ -8633,6 +8633,12 @@ html:not(.js) .company-visual__tag {
   transition: transform var(--slider-duration, 0ms) linear;
 }
 
+/* Detenido o en pausa (sin avance automático): el tramo de la foto actual queda
+   lleno, para que siempre se vea en qué foto se está (.is-idle lo pone el JS) */
+.photo-slider.is-idle .photo-slider__dot[aria-current="true"] .photo-slider__progress {
+  transform: scaleX(1);
+}
+
 .photo-slider__dot:hover::before {
   background: var(--color-border-brand);
 }

@@ -803,6 +803,7 @@
       function schedule() {
         clearTimeout(timer);
         box.style.setProperty('--slider-duration', canRun() ? duration + 'ms' : '0ms');
+        box.classList.toggle('is-idle', !canRun());
         if (!canRun()) {
           dots.forEach(function (d) { d.classList.remove('is-active'); });
           if (dots[index]) dots[index].setAttribute('aria-current', 'true');

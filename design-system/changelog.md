@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Slider de fotos: tramo de la foto actual siempre marcado
+- Código ✓ · Pedido de Felipe. Cuando el slider está detenido (flechas, tramos o deslizar) o en pausa (mouse o foco dentro), el tramo de la foto actual queda lleno en Coral 500; antes no quedaba ninguno marcado.
+
 ## 2026-12-14 · Slider de fotos: hasta el borde de la pantalla
 - Código ✓ · Decisión de Felipe (opción 1 de tres propuestas). La pista del slider se extiende hasta los bordes de la ventana: cada foto se detiene alineada con el contenido y la que se asoma (siguiente o anterior) la corta el borde de la pantalla. Sale el degradado del borde (y la clase `.is-end`).
 
