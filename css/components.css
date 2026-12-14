@@ -8506,6 +8506,18 @@ html:not(.js) .company-visual__tag {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-40);
   }
+
+  /* Tres pilares (.pillars--three): los tres en fila desde tablet. Sustentabilidad › Comunidades */
+  .pillars.pillars--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-24);
+  }
+}
+
+@media (min-width: 1024px) {
+  .pillars.pillars--three {
+    gap: var(--space-40);
+  }
 }
 
 /* Slider de fotos (.photo-slider + [data-photo-slider]): fotos grandes en una pista
@@ -9067,8 +9079,21 @@ html:not(.js) .company-visual__tag {
 }
 
 /* Página Sustentabilidad: espaciados entre piezas del kit */
-.community__stats {
+/* Presencia territorial: frase y tres cifras bajo los pilares (las líneas son las
+   de .stats) */
+.community__presence {
   margin-top: var(--space-64);
+}
+
+.community__presence-lead {
+  margin: 0 0 var(--space-32);
+  color: var(--color-text-secondary);
+}
+
+@media (min-width: 1024px) {
+  .community__presence {
+    margin-top: var(--space-96);
+  }
 }
 
 .cert-panel {

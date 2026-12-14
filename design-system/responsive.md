@@ -84,6 +84,7 @@ Regla general: cada funcionalidad se construye para desktop y mobile en la misma
 | Línea de tiempo (Nosotros › Historia) | Igual que el relato vertical: título y hito arriba, año sobre el círculo al centro, descripción abajo a la izquierda y la línea con los años abajo a la derecha, flechas debajo | Todo en una columna; los años bajo la línea a todo el ancho (tramos de 44 px de alto) y las flechas debajo a la derecha |
 | Lista de valores | Filas a la derecha del propósito | Debajo del propósito, a ancho completo |
 | Pilares con foto | Dos en fila | Uno debajo del otro, foto a ancho completo |
+| Tres pilares con foto (`.pillars--three`) | Los tres en fila (también en tablet) | Uno debajo del otro, foto a ancho completo |
 | Presentación del último trimestre | Ícono, etiqueta, nombre y datos a la izquierda; "Ver PDF" y "Descargar" a la derecha | Ícono y textos arriba; los dos botones debajo, en dos mitades a lo ancho |
 | Sub-menú de Inversionistas | Franja Navy 900 bajo el hero en la página principal; en las páginas internas, arriba del todo (antes del título), fija bajo la fila compacta del header al hacer scroll | Se desliza de lado con el acceso activo centrado; una flecha blanca a la derecha (sobre un fundido Navy 900) indica que hay más secciones y avanza la tira al tocarla; desaparece al llegar al final; queda arriba del todo cuando el header se esconde y bajo el header cuando reaparece |
 | Bloque en dos columnas (`.split`) | Encabezado 5/12 y contenido 7/12 | Apilado: encabezado arriba, contenido debajo |

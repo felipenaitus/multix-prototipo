@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-14 · Sustentabilidad: sección Comunidades
+- Figma pendiente · Código ✓ · Pedido de Felipe, con sus textos. "Vinculación comunitaria" pasa a "Comunidades": bajada nueva, tres pilares con foto, título y texto (Educación, Vinculación comunitaria, Orgullo por el producto) con la nueva variante `.pillars--three` en kit.html (los tres en fila desde tablet), y debajo la frase "Estamos presentes y contribuimos al desarrollo de:" con las cifras 5 regiones, 22 comunas y 38 localidades. Sale la lista de tres ejes (`.value-list`). Fotos provisorias.
+
 ## 2026-12-14 · Tabla comparativa: ícono destacado en coral también sobre crema
 - Código ✓ · Pedido de Felipe ("coral sobre crema sí está permitido"). En La proteína del futuro (fondo crema) el ícono del salmón vuelve a Coral 500: excepción acotada en `tokens.css` (`.section--subtle .data-table--compare .is-highlight .data-table__icon`). La regla general "sin coral sobre crema" del 2026-10-30 sigue vigente para el resto de los componentes hasta que Felipe confirme si se retira.
 
