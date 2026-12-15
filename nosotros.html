@@ -108,14 +108,17 @@
     <!-- Personas: cifras (colaboradores y contratación local) y slider de fotos con texto (.photo-slider--story) -->
     <section class="section" aria-labelledby="people-title">
       <div class="container">
-        <div class="section-head reveal">
-          <h2 class="t-h2" id="people-title">Nos mueve el desarrollo de las personas</h2>
-          <p class="t-body-l section-head__lead">Cultivamos la pasión por lo que hacemos e incentivamos a nuestra gente a desarrollar al máximo sus capacidades.</p>
+        <!-- Encabezado con cifras (.split--stats): título y bajada a la izquierda, cifras a la derecha -->
+        <div class="split split--stats">
+          <div class="section-head reveal">
+            <h2 class="t-h2" id="people-title">Nos mueve el desarrollo de las personas</h2>
+            <p class="t-body-l section-head__lead">Cultivamos la pasión por lo que hacemos e incentivamos a nuestra gente a desarrollar al máximo sus capacidades.</p>
+          </div>
+          <ul class="stats stats--accent" role="list" aria-label="Nuestra gente">
+            <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="6000" data-prefix="+">+6.000</span><span class="stat__label t-small">colaboradores</span></li>
+            <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="80" data-suffix=" %">80 %</span><span class="stat__label t-small">de contratación local [contenido por definir]</span></li>
+          </ul>
         </div>
-        <ul class="stats stats--accent people__stats" role="list" aria-label="Nuestra gente">
-          <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="6000" data-prefix="+">+6.000</span><span class="stat__label t-small">colaboradores</span></li>
-          <li class="stat reveal"><span class="stat__value t-figure-l t-figure-strong" data-count="80" data-suffix=" %">80 %</span><span class="stat__label t-small">de contratación local [contenido por definir]</span></li>
-        </ul>
         <div class="photo-slider photo-slider--story reveal" data-photo-slider>
           <ul class="photo-slider__track" role="list" aria-label="Desarrollo de las personas">
             <li class="photo-slide">

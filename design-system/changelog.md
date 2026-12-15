@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Nosotros: cifras integradas al encabezado de Personas
+- Código ✓ · Pedido de Felipe (opción A). Nueva variante `.split--stats` (kit, `ui-kit.md` y `responsive.md`): título y bajada a la izquierda, las dos cifras a la derecha sin la franja de líneas, y el slider justo debajo con el aire de un encabezado. Se retira el espaciado propio `.people__stats`. Pendiente de llevar a Figma.
+
 ## 2026-12-15 · Sustentabilidad: Membresías pasa a Asociatividad
 - Código ✓ · Pedido de Felipe. La sección se llama "Certificaciones y asociatividad" y la pestaña "Asociatividad". Quedan solo SalmonChile, Asociación de Salmonicultores de Magallanes, GSI y GSSI (salen DJSI y FAIRR). GSSI es nueva: logo del cliente en `assets/certs/gssi.png` y descripción de ejemplo marcada "(por definir)". También se actualiza la referencia a la sección en una respuesta de preguntas frecuentes (`js/faqs.js`). En `ui-kit.md` se quita de paso la mención a Operaciones sustentables (sección eliminada).
 

@@ -67,6 +67,7 @@ Regla general: cada funcionalidad se construye para desktop y mobile en la misma
 | Encabezado de sección | Etiqueta + Título 2 + bajada al 68 % del contenedor | Bajada a ancho completo |
 | Tarjetas de solución | 3 columnas | Tablet y mobile: slider con scroll-snap (casi 2 tarjetas visibles en tablet; 1 y parte de la siguiente en mobile) |
 | Mercados y oficinas | Globo a la izquierda (2/5) y, a la derecha (3/5), título, tres cifras en fila con líneas verticales entre ellas y oficinas. Entre 1024 y 1279 px las cifras bajan a Cifra M para caber | Título y cifras primero, globo debajo. Tablet: cifras en fila. Mobile: cifras apiladas con líneas horizontales entre ellas |
+| Encabezado con cifras (`.split--stats`) | Título y bajada a la izquierda (7/12), cifras en fila a la derecha (5/12), alineadas abajo | Apilado: título, bajada y cifras en fila de dos, sin líneas |
 | Globo de mercados | Gira solo; se detiene con el mouse encima; se arrastra; nombre del pin con hover, foco o clic | Se arrastra en horizontal (el scroll vertical de la página sigue funcionando); nombre del pin al tocarlo |
 | Descarga del catálogo | Texto y botón a la izquierda; a la derecha la imagen con círculo (mitad del ancho) | Imagen a la derecha desde tablet y debajo del texto en mobile |
 | Integración vertical (pasos a la vista) | Seis pasos en una fila (foto en rectángulo, número y nombre); debajo, el texto del paso activo y las flechas | Tablet: igual. Mobile: carrusel con un paso grande y el siguiente asomado, el texto pegado bajo cada paso; sin flechas (se recorre con swipe) |

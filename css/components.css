@@ -6411,6 +6411,58 @@ body:has(.site-header.is-hidden) .subnav {
   }
 }
 
+/* Encabezado con cifras (.split--stats): título y bajada a la izquierda y las
+   cifras (.stats) a la derecha, alineadas abajo con la bajada y sin las líneas
+   de la franja, para que título, cifras y el contenido que sigue (por ejemplo
+   el slider de fotos) se lean como un solo bloque. Mobile: apilado, cifras en
+   fila de dos. Nosotros › Nos mueve el desarrollo de las personas. */
+.split--stats {
+  margin-bottom: var(--space-40);
+}
+
+.split--stats .section-head {
+  margin-bottom: 0;
+}
+
+.split--stats .stats {
+  border: 0;
+}
+
+.split--stats .stat,
+.split--stats .stat:first-child {
+  padding: 0 var(--space-16) 0 0;
+}
+
+@media (min-width: 1024px) {
+  .split--stats {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    align-items: end;
+    margin-bottom: var(--space-48);
+  }
+
+  .split--stats .section-head__lead {
+    max-width: none;
+  }
+
+  .split--stats .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .split--stats .stat,
+  .split--stats .stat:first-child {
+    padding: 0 var(--space-20) 0 0;
+  }
+}
+
+/* Entre 1024 y 1279 px las cifras bajan a Cifra M para que no queden pegadas */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .split--stats .stat__value {
+    font-size: var(--text-figure-m-size);
+    line-height: var(--text-figure-m-lh);
+    letter-spacing: var(--text-figure-m-ls);
+  }
+}
+
 /* Próximo evento sin caja: fecha, título y detalle sobre una línea */
 .ir-event {
   display: flex;
@@ -9080,17 +9132,6 @@ html:not(.js) .company-visual__tag {
 }
 
 /* Página Sustentabilidad: espaciados entre piezas del kit */
-/* Nosotros › Personas: aire entre las cifras y el slider de fotos */
-.people__stats {
-  margin-bottom: var(--space-48);
-}
-
-@media (min-width: 1024px) {
-  .people__stats {
-    margin-bottom: var(--space-64);
-  }
-}
-
 /* Presencia territorial: frase y tres cifras bajo los pilares (las líneas son las
    de .stats) */
 .community__presence {
