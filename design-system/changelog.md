@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Sustentabilidad: Membresías pasa a Asociatividad
+- Código ✓ · Pedido de Felipe. La sección se llama "Certificaciones y asociatividad" y la pestaña "Asociatividad". Quedan solo SalmonChile, Asociación de Salmonicultores de Magallanes, GSI y GSSI (salen DJSI y FAIRR). GSSI es nueva: logo del cliente en `assets/certs/gssi.png` y descripción de ejemplo marcada "(por definir)". También se actualiza la referencia a la sección en una respuesta de preguntas frecuentes (`js/faqs.js`). En `ui-kit.md` se quita de paso la mención a Operaciones sustentables (sección eliminada).
+
 ## 2026-12-15 · Sustentabilidad: sale Operaciones sustentables
 - Código ✓ · Pedido de Felipe. Se elimina la sección (fondo de agua azul) entre Una salmonicultura moderna y Comunidades. Comunidades pasa a `section--joined` para que entre dos secciones blancas quede el aire de una sola (72 a 128 px), como en el inicio. Los componentes que usaba siguen en el kit.
 

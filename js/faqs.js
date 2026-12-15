@@ -28,7 +28,7 @@ window.MX_FAQS = {
   sustentabilidad: [
     ["¿Qué es la Estrategia ABC?","Es la estrategia de sustentabilidad de Multi X. Cada letra es un pilar, Animal, Biósfera y Comunidades, que agrupa iniciativas y metas con seguimiento periódico. [contenido por definir]"],
     ["¿Dónde encuentro la Memoria Integrada?","En Sustentabilidad: la más reciente en Memoria integrada y todas las ediciones en Transparencia y reportes, donde puedes verlas o descargarlas en PDF. [contenido por definir]"],
-    ["¿Qué certificaciones tienen sus centros y plantas?","Contamos con BAP, ASC, MSC, ISO 9001, 14001 y 45001, IFS, BRCGS y Kosher. El detalle está en Sustentabilidad › Certificaciones y membresías. [contenido por definir]"],
+    ["¿Qué certificaciones tienen sus centros y plantas?","Contamos con BAP, ASC, MSC, ISO 9001, 14001 y 45001, IFS, BRCGS y Kosher. El detalle está en Sustentabilidad › Certificaciones y asociatividad. [contenido por definir]"],
     ["¿Cómo puede postular mi comunidad al Banco de Proyectos?","Escribe a nuestro equipo de Asuntos Corporativos y Sustentabilidad. [contenido por definir]"]
   ],
   proveedores: [
