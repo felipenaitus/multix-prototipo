@@ -1203,9 +1203,10 @@
       sudamerica: [[-56, 13, -82, -34]],
       europa: [[35, 72, -25, 45]],
       asia: [[-11, 78, 45, 180], [5, 46, 125, 146]],
-      oceania: [[-48, -8, 110, 180]]
+      oceania: [[-48, -8, 110, 180]],
+      medioriente: [[29, 34, 33, 37]]
     };
-    var REGION_ORDER = ['centroamerica', 'norteamerica', 'sudamerica', 'europa', 'asia', 'oceania'];
+    var REGION_ORDER = ['medioriente', 'centroamerica', 'norteamerica', 'sudamerica', 'europa', 'asia', 'oceania'];
     var marked = {};
     $all('.globe__pins > li[data-region]', box).forEach(function (li) { marked[li.getAttribute('data-region')] = true; });
     function regionOf(latDeg, lonDeg) {

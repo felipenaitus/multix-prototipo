@@ -124,13 +124,41 @@
           <div class="markets__globe reveal" style="--reveal-step: 1">
             <div class="globe" data-globe>
               <canvas class="globe__canvas" aria-hidden="true"></canvas>
-              <ul class="globe__pins" role="list" aria-label="Regiones de destino">
-                <li data-lat="45" data-lon="-100" data-region="norteamerica">Norteamérica</li>
-                <li data-lat="13" data-lon="-86" data-region="centroamerica">Centroamérica</li>
-                <li data-lat="-15" data-lon="-60" data-region="sudamerica">Sudamérica</li>
-                <li data-lat="50" data-lon="12" data-region="europa">Europa</li>
-                <li data-lat="35" data-lon="105" data-region="asia">Asia</li>
-                <li data-lat="-25" data-lon="135" data-region="oceania">Oceanía</li>
+              <!-- Países de destino (33): pin por país; data-region pinta su región en el globo -->
+              <ul class="globe__pins" role="list" aria-label="Países de destino">
+                <li data-lat="39" data-lon="-98" data-region="norteamerica">Estados Unidos</li>
+                <li data-lat="56" data-lon="-106" data-region="norteamerica">Canadá</li>
+                <li data-lat="23" data-lon="-102" data-region="norteamerica">México</li>
+                <li data-lat="-33" data-lon="-71" data-region="sudamerica">Chile</li>
+                <li data-lat="-35" data-lon="-64" data-region="sudamerica">Argentina</li>
+                <li data-lat="-10" data-lon="-52" data-region="sudamerica">Brasil</li>
+                <li data-lat="4" data-lon="-73" data-region="sudamerica">Colombia</li>
+                <li data-lat="-1.5" data-lon="-78.5" data-region="sudamerica">Ecuador</li>
+                <li data-lat="-23" data-lon="-58" data-region="sudamerica">Paraguay</li>
+                <li data-lat="-10" data-lon="-76" data-region="sudamerica">Perú</li>
+                <li data-lat="-33" data-lon="-56" data-region="sudamerica">Uruguay</li>
+                <li data-lat="7" data-lon="-66" data-region="sudamerica">Venezuela</li>
+                <li data-lat="35" data-lon="103" data-region="asia">China</li>
+                <li data-lat="36" data-lon="138" data-region="asia">Japón</li>
+                <li data-lat="36" data-lon="128" data-region="asia">Corea del Sur</li>
+                <li data-lat="23.7" data-lon="121" data-region="asia">Taiwán</li>
+                <li data-lat="22.3" data-lon="114.2" data-region="asia">Hong Kong</li>
+                <li data-lat="15" data-lon="101" data-region="asia">Tailandia</li>
+                <li data-lat="4" data-lon="102" data-region="asia">Malasia</li>
+                <li data-lat="1.35" data-lon="103.8" data-region="asia">Singapur</li>
+                <li data-lat="12" data-lon="122" data-region="asia">Filipinas</li>
+                <li data-lat="16" data-lon="107" data-region="asia">Vietnam</li>
+                <li data-lat="48" data-lon="67" data-region="asia">Kazajistán</li>
+                <li data-lat="51" data-lon="10" data-region="europa">Alemania</li>
+                <li data-lat="50.6" data-lon="4.5" data-region="europa">Bélgica</li>
+                <li data-lat="46.5" data-lon="2.5" data-region="europa">Francia</li>
+                <li data-lat="55.2" data-lon="23.9" data-region="europa">Lituania</li>
+                <li data-lat="52" data-lon="19" data-region="europa">Polonia</li>
+                <li data-lat="56" data-lon="40" data-region="europa">Rusia</li>
+                <li data-lat="10" data-lon="-84" data-region="centroamerica">Costa Rica</li>
+                <li data-lat="8.5" data-lon="-80" data-region="centroamerica">Panamá</li>
+                <li data-lat="-25" data-lon="134" data-region="oceania">Australia</li>
+                <li data-lat="31.5" data-lon="35" data-region="medioriente">Israel</li>
               </ul>
             </div>
             <ul class="globe__legend t-small" role="list">

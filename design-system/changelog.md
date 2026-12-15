@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Productos: un pin por país en el globo de mercados
+- Código ✓ · Pedido de Felipe (opción "un pin por país"). Los seis pines de región pasan a 33 pines, uno por país de destino según la lista del cliente: Estados Unidos, Canadá y México; Chile, Argentina, Brasil, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela; China, Japón, Corea del Sur, Taiwán, Hong Kong, Tailandia, Malasia, Singapur, Filipinas, Vietnam y Kazajistán; Alemania, Bélgica, Francia, Lituania, Polonia y Rusia; Costa Rica y Panamá; Australia; Israel. Cada pin mantiene su `data-region` para pintar la región; se agrega Medio Oriente (Israel) a las cajas de región en `js/components.js`. El pin de Rusia va en el oeste (Moscú), junto a Europa.
+
 ## 2026-12-14 · Ofertas por región: flecha blanca sobre coral
 - Código ✓ · Pedido del cliente vía Felipe: nunca azul sobre coral. En el hover de `.offer-row` (Inicio › Trabaja con nosotros) la flecha del círculo Coral 400 pasa de Ink 900 a blanco (`--color-text-inverse`). Ojo: choca con CLAUDE.md §4 ("nunca texto blanco sobre coral", por contraste: blanco sobre Coral 400 ≈ 2,3:1); aquí es un ícono, no texto, y manda el pedido del cliente. Falta decidir si la regla vale también para el botón de acento (texto Ink 900 sobre Coral 400).
 
