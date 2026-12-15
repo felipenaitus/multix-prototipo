@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Sustentabilidad: sale Operaciones sustentables
+- Código ✓ · Pedido de Felipe. Se elimina la sección (fondo de agua azul) entre Una salmonicultura moderna y Comunidades. Comunidades pasa a `section--joined` para que entre dos secciones blancas quede el aire de una sola (72 a 128 px), como en el inicio. Los componentes que usaba siguen en el kit.
+
 ## 2026-12-15 · Productos: pines del globo separados
 - Código ✓ · Pedido de Felipe: los pines muy juntos se corren de su posición real para que se vean y se puedan tocar (al menos ~7° entre países). Movidos: Francia, Bélgica, Alemania, Polonia, Lituania, Tailandia, Vietnam, Malasia, Singapur, Hong Kong, Costa Rica, Panamá, Argentina y Uruguay. Regla para pines nuevos: dejar ese mismo espacio mínimo.
 
