@@ -19,7 +19,7 @@ window.MX_SEARCH = {
     ["Oportunidades laborales","Trabaja con Nosotros","Todas las ofertas laborales, con filtros por región, ciudad y área de trabajo.","oportunidades-laborales.html","ofertas empleo vacantes cargos"],
     ["Noticias","La compañía","Hitos de la compañía, sostenibilidad, innovación y comunidad.","noticias.html","prensa novedades"],
     ["Productos","Negocio","Salmón Atlántico fresco, congelado y ahumado para clientes en América, Europa y Asia.","productos.html","salmon fresco congelado ahumado catalogo marcas"],
-    ["Sustentabilidad","Negocio","Estrategia ABC, operaciones sustentables, vinculación comunitaria, certificaciones, memoria integrada, reportes y políticas.","sustentabilidad.html","sostenibilidad esg medio ambiente certificaciones asc"],
+    ["Sustentabilidad","Negocio","Estrategia ABC, vinculación comunitaria, certificaciones, memoria integrada, reportes y políticas.","sustentabilidad.html","sostenibilidad esg medio ambiente certificaciones asc"],
     ["Inversionistas","Inversionistas","Resultados, documentos, eventos y contacto para inversionistas.","inversionistas.html","inversores accionistas"],
     ["Centro de Resultados","Inversionistas","Resultados trimestrales y memorias anuales para descargar.","centro-de-resultados.html","resultados trimestrales estados financieros memoria"],
     ["Resultados trimestrales","Inversionistas › Centro de Resultados","Comunicado, presentación, estados financieros y análisis razonado de cada trimestre.","centro-de-resultados.html#resultados-trimestrales","estados financieros analisis razonado presentacion"],
