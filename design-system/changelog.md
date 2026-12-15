@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Productos: pines del globo separados
+- Código ✓ · Pedido de Felipe: los pines muy juntos se corren de su posición real para que se vean y se puedan tocar (al menos ~7° entre países). Movidos: Francia, Bélgica, Alemania, Polonia, Lituania, Tailandia, Vietnam, Malasia, Singapur, Hong Kong, Costa Rica, Panamá, Argentina y Uruguay. Regla para pines nuevos: dejar ese mismo espacio mínimo.
+
 ## 2026-12-15 · Productos: un pin por país en el globo de mercados
 - Código ✓ · Pedido de Felipe (opción "un pin por país"). Los seis pines de región pasan a 33 pines, uno por país de destino según la lista del cliente: Estados Unidos, Canadá y México; Chile, Argentina, Brasil, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela; China, Japón, Corea del Sur, Taiwán, Hong Kong, Tailandia, Malasia, Singapur, Filipinas, Vietnam y Kazajistán; Alemania, Bélgica, Francia, Lituania, Polonia y Rusia; Costa Rica y Panamá; Australia; Israel. Cada pin mantiene su `data-region` para pintar la región; se agrega Medio Oriente (Israel) a las cajas de región en `js/components.js`. El pin de Rusia va en el oeste (Moscú), junto a Europa.
 
