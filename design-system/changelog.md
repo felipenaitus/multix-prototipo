@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Inversionistas: últimos documentos en recuadros independientes
+- Código ✓ · Pedido de Felipe. Las tres partes dejan de compartir el fondo crema: cada documento es su propio recuadro crema con `--radius-xl`, con la misma proporción (5/12, 4/12 y 3/12) y aire entre ellos; se quitan las líneas divisorias.
+
 ## 2026-12-15 · Inversionistas: últimos documentos del trimestre en tres partes
 - Código ✓ · Pedido de Felipe. Bajo el hero de Inversionistas, la presentación de resultados se reemplaza por la nueva variante de `<results-release>` con tres documentos (`<a data-doc>`): Análisis razonado (la más ancha), Estados financieros y Memoria anual (la más angosta), en el mismo bloque crema y de alto parecido. Pesos de archivo `[MB por definir]`. La variante de una presentación sigue en el kit. Pendiente de llevar a Figma.
 
