@@ -6411,58 +6411,6 @@ body:has(.site-header.is-hidden) .subnav {
   }
 }
 
-/* Encabezado con cifras (.split--stats): título y bajada a la izquierda y las
-   cifras (.stats) a la derecha, alineadas abajo con la bajada y sin las líneas
-   de la franja, para que título, cifras y el contenido que sigue (por ejemplo
-   el slider de fotos) se lean como un solo bloque. Mobile: apilado, cifras en
-   fila de dos. Nosotros › Nos mueve el desarrollo de las personas. */
-.split--stats {
-  margin-bottom: var(--space-40);
-}
-
-.split--stats .section-head {
-  margin-bottom: 0;
-}
-
-.split--stats .stats {
-  border: 0;
-}
-
-.split--stats .stat,
-.split--stats .stat:first-child {
-  padding: 0 var(--space-16) 0 0;
-}
-
-@media (min-width: 1024px) {
-  .split--stats {
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    align-items: end;
-    margin-bottom: var(--space-48);
-  }
-
-  .split--stats .section-head__lead {
-    max-width: none;
-  }
-
-  .split--stats .stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .split--stats .stat,
-  .split--stats .stat:first-child {
-    padding: 0 var(--space-20) 0 0;
-  }
-}
-
-/* Entre 1024 y 1279 px las cifras bajan a Cifra M para que no queden pegadas */
-@media (min-width: 1024px) and (max-width: 1279px) {
-  .split--stats .stat__value {
-    font-size: var(--text-figure-m-size);
-    line-height: var(--text-figure-m-lh);
-    letter-spacing: var(--text-figure-m-ls);
-  }
-}
-
 /* Próximo evento sin caja: fecha, título y detalle sobre una línea */
 .ir-event {
   display: flex;
@@ -8941,6 +8889,92 @@ html:not(.js) .company-visual__tag {
 
   .figure-total {
     margin-top: var(--space-96);
+  }
+}
+
+/* Relato con slider (.slider-split): título, bajada y cifras integrados con el
+   slider de fotos con texto. Mobile y tablet: apilado (encabezado, cifras en fila
+   sin líneas y el slider de siempre). Desde 1024 px, dos columnas (5/12 y 7/12):
+   a la izquierda el encabezado arriba, las cifras y los controles del slider
+   abajo; a la derecha las fotos, del alto de la columna, que se asoman solo hacia
+   el borde derecho de la pantalla. El contenedor del slider pasa a display:
+   contents para que la pista y los controles se ubiquen en la grilla.
+   Nosotros › Nos mueve el desarrollo de las personas. */
+.slider-split > .section-head {
+  margin-bottom: var(--space-32);
+}
+
+.slider-split > .stats {
+  margin-bottom: var(--space-40);
+  border: 0;
+}
+
+.slider-split > .stats .stat,
+.slider-split > .stats .stat:first-child {
+  padding: 0 var(--space-16) 0 0;
+}
+
+@media (min-width: 1024px) {
+  .slider-split {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    grid-template-rows: auto 1fr auto auto;
+    column-gap: var(--space-64);
+  }
+
+  .slider-split > .section-head {
+    grid-column: 1;
+    grid-row: 1;
+    margin-bottom: var(--space-40);
+  }
+
+  .slider-split .section-head__lead {
+    max-width: none;
+  }
+
+  .slider-split > .stats {
+    grid-column: 1;
+    grid-row: 3;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 0;
+  }
+
+  .slider-split .photo-slider {
+    display: contents;
+  }
+
+  .slider-split .photo-slider__track {
+    --slider-bleed: max(var(--layout-gutter), calc((100vw - var(--layout-content-width)) / 2));
+    grid-column: 2;
+    grid-row: 1 / -1;
+    container-type: inline-size;
+    margin-inline: 0 calc(-1 * var(--slider-bleed));
+    padding-inline: 0 var(--slider-bleed);
+    scroll-padding-inline: 0 var(--slider-bleed);
+  }
+
+  .slider-split .photo-slide {
+    flex-basis: 100cqw;
+    min-height: calc(100cqw * 4 / 5);
+  }
+
+  .slider-split .photo-slide__body {
+    padding: var(--space-48) 20% var(--space-40) var(--space-40);
+  }
+
+  .slider-split .photo-slider__foot {
+    grid-column: 1;
+    grid-row: 4;
+    margin-top: var(--space-40);
+  }
+}
+
+/* Entre 1024 y 1279 px las cifras bajan a Cifra M para que no queden pegadas */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .slider-split .stat__value {
+    font-size: var(--text-figure-m-size);
+    line-height: var(--text-figure-m-lh);
+    letter-spacing: var(--text-figure-m-ls);
   }
 }
 

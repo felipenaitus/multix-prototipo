@@ -849,7 +849,7 @@
         new IntersectionObserver(function (entries) {
           visible = entries[0].isIntersecting;
           schedule();
-        }, { threshold: 0.4 }).observe(box);
+        }, { threshold: 0.4 }).observe(track); // la pista: en .slider-split el contenedor va con display: contents
       }
       mark(0);
       schedule();
