@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Gobernanza: documentos de Gobierno Corporativo en desplegables
+- Código ✓ · Pedido de Felipe. El panel queda con dos títulos grandes: "Gobierno Corporativo" (Directores y Principales ejecutivos, igual que antes) y "Políticas y documentos" (nombre provisorio, por confirmar). Los tres grupos de documentos pasan a desplegables con título de sección, como Directores, con la cantidad de documentos al lado; parten abiertos. Nueva regla de espaciado `.page-group + .section-head` (64 px antes del segundo título).
+
 ## 2026-12-15 · Inversionistas: contorno en hover de los últimos documentos
 - Código ✓ · Pedido de Felipe. Al pasar el mouse (o con foco en uno de sus enlaces) cada recuadro muestra un contorno delgado Navy 900 (`--border-thin`, `--color-border-brand`), con `--duration-fast` (estado de interacción Base de `motion.md`).
 
