@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Gobernanza: subtítulos desplegables en variante light
+- Código ✓ · Pedido de Felipe. Nueva variante `.doc-years--light` (kit y `ui-kit.md`): el título de cada desplegable con título de sección pasa a Sora 300 (peso del Título 1) para distinguirse de los títulos "Gobierno Corporativo" y "Políticas y documentos". Se aplica a Directores, Principales ejecutivos y los tres grupos de documentos. De paso se corrige un error del cambio anterior: la última fila de cada grupo de documentos quedaba sin cerrar y los desplegables se anidaban (faltaban las líneas entre ellos).
+
 ## 2026-12-15 · Gobernanza: documentos de Gobierno Corporativo en desplegables
 - Código ✓ · Pedido de Felipe. El panel queda con dos títulos grandes: "Gobierno Corporativo" (Directores y Principales ejecutivos, igual que antes) y "Políticas y documentos" (nombre confirmado por Felipe). Los tres grupos de documentos pasan a desplegables con título de sección, como Directores, con la cantidad de documentos al lado; parten abiertos. Nueva regla de espaciado `.page-group + .section-head` (64 px antes del segundo título).
 

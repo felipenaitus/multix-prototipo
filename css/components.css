@@ -1180,6 +1180,13 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
   color: var(--color-text-brand);
 }
 
+/* Variante light (.doc-years--light): el título del desplegable en Sora 300 (peso
+   del Título 1), para distinguirlo de los títulos de sección. Gobernanza ›
+   Gobierno Corporativo (pedido de Felipe, 2026-12-15). */
+.doc-years--light .doc-year__heading .t-h3 {
+  font-weight: var(--text-h1-weight);
+}
+
 .acc-panel > .people {
   padding: var(--space-32) 0 var(--space-48);
 }
