@@ -2727,6 +2727,18 @@ a.pagination__item:hover,
   background: var(--color-bg-subtle);
 }
 
+/* Hover (o foco dentro): aparece un contorno Navy 900 delgado (sombra interior,
+   sin mover el contenido), con --duration-fast */
+.release-doc {
+  box-shadow: inset 0 0 0 var(--border-thin) transparent;
+  transition: box-shadow var(--duration-fast) var(--easing-standard);
+}
+
+.release-doc:hover,
+.release-doc:focus-within {
+  box-shadow: inset 0 0 0 var(--border-thin) var(--color-border-brand);
+}
+
 .release-doc__title {
   margin-top: var(--space-4);
 }

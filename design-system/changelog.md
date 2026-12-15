@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Inversionistas: contorno en hover de los últimos documentos
+- Código ✓ · Pedido de Felipe. Al pasar el mouse (o con foco en uno de sus enlaces) cada recuadro muestra un contorno delgado Navy 900 (`--border-thin`, `--color-border-brand`), con `--duration-fast` (estado de interacción Base de `motion.md`).
+
 ## 2026-12-15 · Inversionistas: últimos documentos en recuadros independientes
 - Código ✓ · Pedido de Felipe. Las tres partes dejan de compartir el fondo crema: cada documento es su propio recuadro crema con `--radius-xl`, con la misma proporción (5/12, 4/12 y 3/12) y aire entre ellos; se quitan las líneas divisorias.
 
