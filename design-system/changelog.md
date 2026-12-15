@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-15 · Inversionistas: últimos documentos del trimestre en tres partes
+- Código ✓ · Pedido de Felipe. Bajo el hero de Inversionistas, la presentación de resultados se reemplaza por la nueva variante de `<results-release>` con tres documentos (`<a data-doc>`): Análisis razonado (la más ancha), Estados financieros y Memoria anual (la más angosta), en el mismo bloque crema y de alto parecido. Pesos de archivo `[MB por definir]`. La variante de una presentación sigue en el kit. Pendiente de llevar a Figma.
+
 ## 2026-12-15 · Nosotros: Personas como relato con slider
 - Código ✓ · Pedido de Felipe: la versión con `.split--stats` no integraba bien título, cifras y slider, y se permite adaptar el slider en esta sección. Se retira `.split--stats` (kit, CSS y docs) y se crea `.slider-split`: desde 1024 px, a la izquierda título, bajada, cifras y controles del slider; a la derecha las fotos con texto, que se asoman solo hacia el borde derecho. Mobile y tablet, apilado. En `js/components.js` el avance automático observa la pista en vez del contenedor (el contenedor va con `display: contents` en esta variante); los demás sliders no cambian. Pendiente de llevar a Figma.
 

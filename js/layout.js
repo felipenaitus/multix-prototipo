@@ -916,6 +916,35 @@
       if (this._ready) return;
       this._ready = true;
       injectSprite();
+      // Variante con documentos: <a data-doc data-label data-meta href>Nombre</a>
+      // dentro de la etiqueta. Se muestran en tres partes en fila, la primera
+      // más ancha (Análisis razonado, Estados financieros, Memoria anual).
+      var docs = Array.prototype.slice.call(this.querySelectorAll('a[data-doc]'));
+      if (docs.length) {
+        if (this.hasAttribute('inactive')) { this.hidden = true; return; }
+        this.classList.add('results-release');
+        this.setAttribute('role', 'region');
+        this.setAttribute('aria-label', 'Últimos documentos publicados');
+        this.innerHTML =
+          '<div class="container"><div class="results-release__inner results-release__inner--docs">' +
+            docs.map(function (a, i) {
+              var name = a.textContent.trim();
+              var href = a.getAttribute('href') || '#';
+              var label = a.getAttribute('data-label');
+              var meta = a.getAttribute('data-meta');
+              return '<div class="release-doc">' +
+                (label ? '<p class="t-label results-release__label">' + esc(label) + '</p>' : '') +
+                '<p class="' + (i === 0 ? 't-h2' : 't-h3') + ' release-doc__title">' + esc(name) + '</p>' +
+                (meta ? '<p class="t-small results-release__meta">' + esc(meta) + '</p>' : '') +
+                '<span class="release-doc__actions">' +
+                  '<a class="doc-link doc-link--view" href="' + esc(href) + '" target="_blank" rel="noopener">Ver PDF' + icon('external') + '<span class="visually-hidden"> ' + esc(name) + ' (abre en una pestaña nueva)</span></a>' +
+                  '<a class="doc-link" href="' + esc(href) + '" download>Descargar' + icon('download') + '<span class="visually-hidden"> ' + esc(name) + '</span></a>' +
+                '</span>' +
+              '</div>';
+            }).join('') +
+          '</div></div>';
+        return;
+      }
       var title = this.getAttribute('title');
       if (!title || this.hasAttribute('inactive')) {
         this.hidden = true;

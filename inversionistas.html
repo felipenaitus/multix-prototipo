@@ -36,9 +36,13 @@
 
     <ir-subnav current="inicio"></ir-subnav>
 
-    <!-- Presentación del último trimestre: se activa tras cada publicación de resultados
-         (para ocultarla, agregar el atributo inactive) -->
-    <results-release label="Nuevo · Resultados Q2 2026" title="Presentación de resultados Q2 2026" meta="Publicada el 28 ago 2026 · PDF 4,6 MB" href="#"></results-release>
+    <!-- Últimos documentos del trimestre (variante con documentos de <results-release>):
+         se activa tras cada publicación de resultados (para ocultarla, agregar el atributo inactive) -->
+    <results-release>
+      <a data-doc data-label="Nuevo · 2T 2026" data-meta="Trimestre al 30 de junio de 2026 · PDF [MB por definir]" href="#">Análisis razonado</a>
+      <a data-doc data-label="2T 2026" data-meta="Trimestre al 30 de junio de 2026 · PDF [MB por definir]" href="#">Estados financieros</a>
+      <a data-doc data-label="Anual" data-meta="PDF [MB por definir]" href="#">Memoria anual 2025</a>
+    </results-release>
 
     <!-- Intro: textos + métricas generales -->
     <section class="section" aria-labelledby="glance-title">

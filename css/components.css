@@ -2702,6 +2702,92 @@ a.pagination__item:hover,
   }
 }
 
+/* Variante con documentos (<a data-doc> dentro de <results-release>): el mismo
+   bloque crema dividido en tres partes. Mobile: apiladas con líneas entre ellas.
+   Tablet: la primera arriba a lo ancho y las otras dos en fila. Desde 1024 px,
+   las tres en fila con anchos decrecientes (5/12, 4/12 y 3/12) y líneas
+   verticales entre ellas. Inversionistas › últimos documentos del trimestre. */
+.results-release__inner--docs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0;
+  padding-block: var(--space-8);
+}
+
+.release-doc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+  padding-block: var(--space-24);
+}
+
+.release-doc + .release-doc {
+  border-top: var(--border-thin) solid var(--color-border-default);
+}
+
+.release-doc__title {
+  margin-top: var(--space-4);
+}
+
+.release-doc__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8) var(--space-24);
+  margin-top: auto;
+  padding-top: var(--space-16);
+}
+
+@media (min-width: 768px) {
+  .results-release__inner--docs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    padding-block: var(--space-8);
+  }
+
+  .release-doc:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .release-doc:nth-child(2) {
+    padding-right: var(--space-32);
+  }
+
+  .release-doc:nth-child(3) {
+    padding-left: var(--space-32);
+    border-left: var(--border-thin) solid var(--color-border-default);
+  }
+}
+
+@media (min-width: 1024px) {
+  .results-release__inner--docs {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr);
+    padding-block: var(--space-32);
+  }
+
+  .release-doc:first-child {
+    grid-column: auto;
+  }
+
+  .release-doc {
+    padding: 0 var(--space-32);
+  }
+
+  .release-doc:first-child {
+    padding-left: 0;
+  }
+
+  .release-doc:last-child {
+    padding-right: 0;
+  }
+
+  .release-doc + .release-doc {
+    border-top: 0;
+    border-left: var(--border-thin) solid var(--color-border-default);
+  }
+}
+
 /* Franja temporal (bloque transversal <season-strip> en js/layout.js).
    Mobile: dos líneas (etiqueta arriba; texto + enlace abajo). Desktop: una línea. */
 .season-strip {
