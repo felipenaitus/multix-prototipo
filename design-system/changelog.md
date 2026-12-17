@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Sustentabilidad: Anuario de Comunidades (nueva variante `.annual-featured--row`)
+- Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. Variante en fila del destacado de Memoria, más baja (235 px en desktop frente a 511 px): portada pequeña, título, descripción breve y "Ver PDF" / "Descargar". Agregada a `kit.html`, `ui-kit.md` y `responsive.md`. Se usa en Comunidades tras las cifras, con la portada de la memoria como provisoria `[foto por definir]` y descripción `[contenido por definir]`.
+
 ## 2026-12-17 · Sustentabilidad: se elimina ¿Qué nos hace sustentables?
 - Código ✓ · Pedido de Felipe. La sección se quita; sus cifras (`stats--accent`) quedan justo bajo el título de Una salmonicultura moderna y responsable, seguidas del párrafo "Situamos la sustentabilidad…" (`t-body-l`, texto secundario) y luego la lista con foto. Espaciados de página: `.modern__stats` y `.modern__lead` (40/48 px; 48/64 px desde 1024, párrafo al 68 % del ancho).
 

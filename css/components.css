@@ -1342,6 +1342,52 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
   margin-top: var(--space-16);
 }
 
+/* Documento destacado en fila: portada pequeña a la izquierda y, a la derecha,
+   título, descripción breve y acciones. Más bajo que el destacado de Memoria.
+   En mobile, apilado (portada arriba). */
+.annual-featured--row {
+  gap: var(--space-24);
+}
+
+.annual-featured--row .annual-featured__media {
+  margin: 0;
+}
+
+.annual-featured--row .annual-featured__body {
+  gap: var(--space-12);
+  padding-top: 0;
+  border-top: 0;
+}
+
+.annual-featured__text {
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+
+.annual-featured--row .annual-featured__actions {
+  margin-top: var(--space-12);
+}
+
+@media (min-width: 768px) {
+  .annual-featured--row {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    align-items: center;
+    gap: var(--space-40);
+  }
+}
+
+@media (min-width: 1024px) {
+  .annual-featured--row {
+    grid-template-columns: 4fr 8fr;
+    gap: var(--space-64);
+  }
+
+  .annual-featured--row .annual-featured__body {
+    max-width: 75%;
+  }
+}
+
 .annual-archive {
   display: flex;
   flex-direction: column;
@@ -9286,8 +9332,17 @@ html:not(.js) .company-visual__tag {
   color: var(--color-text-secondary);
 }
 
+/* Anuario de Comunidades: tras las cifras, separado por el aire de bloque */
+.community__yearbook {
+  margin-top: var(--space-64);
+}
+
 @media (min-width: 1024px) {
   .community__presence {
+    margin-top: var(--space-96);
+  }
+
+  .community__yearbook {
     margin-top: var(--space-96);
   }
 }

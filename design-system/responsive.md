@@ -117,3 +117,8 @@ Si un componente nuevo no está en esta tabla: proponer el patrón a Felipe ante
 
 ## Verificación
 Capturas con Playwright en 375, 768, 1024, 1280 y 1440px de todo lo modificado. Revisar: sin scroll horizontal de la página, textos sin cortar, zonas táctiles de 44px, menús y paneles que abren y cierran (incluido al tocar fuera y con la tecla Escape).
+
+## Documento destacado en fila (`.annual-featured--row`)
+- Mobile: apilado, portada arriba a todo el ancho y luego título, descripción y acciones.
+- 768: dos columnas (5fr 7fr), centradas en alto.
+- 1024: 4fr 8fr; el texto ocupa el 75 % de su columna.
