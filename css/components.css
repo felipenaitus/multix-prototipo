@@ -1406,6 +1406,61 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
   }
 }
 
+/* Variante con alto igualado: la franja crema mide lo mismo que título + bajada
+   (no se mide por su propio contenido: contain: size) y las acciones van bajo el
+   texto. El libro sobresale arriba y abajo. En mobile, igual que la fila. */
+.annual-featured--match .annual-featured__body {
+  gap: var(--space-16);
+}
+
+.annual-featured--match .annual-featured__text {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .annual-featured--match {
+    grid-template-rows: auto auto;
+    align-items: start;
+    row-gap: var(--space-24);
+  }
+
+  .annual-featured--match .annual-featured__body {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .annual-featured--match .annual-featured__actions {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 0;
+  }
+
+  .annual-featured--match .annual-featured__media {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: stretch;
+    aspect-ratio: auto;
+    contain: size;
+    overflow: visible;
+  }
+
+  .annual-featured--match .annual-featured__cover {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .annual-featured--match {
+    row-gap: var(--space-32);
+  }
+
+  .annual-featured--match .annual-featured__cover {
+    width: 84%;
+    margin: 0;
+  }
+}
+
 .annual-archive {
   display: flex;
   flex-direction: column;

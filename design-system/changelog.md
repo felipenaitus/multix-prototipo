@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Memoria integrada con la composición del Anuario (nuevo modificador `.annual-featured--match`)
+- Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. Memoria integrada pasa a la fila del Anuario: texto y acciones a la izquierda, portada a la derecha. El nuevo modificador `.annual-featured--match` hace que la franja crema mida lo mismo que título + bajada (`contain: size`) y deja las acciones bajo el texto; el libro sobresale arriba y abajo. Agregado a `kit.html`, `ui-kit.md` y `responsive.md`.
+
 ## 2026-12-17 · Botones "Ver PDF" / "Descargar": menos espacio entre ellos
 - Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. `.annual-featured__actions` pasa de 32 px a 12 px entre botones (igual que `.results-release__actions` y los paneles de filtros). Aplica a Memoria integrada y Anuario de Comunidades (Sustentabilidad), Memoria anual (Centro de Resultados) y al kit.
 
