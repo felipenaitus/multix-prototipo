@@ -4413,36 +4413,6 @@ a.pagination__item:hover,
   }
 }
 
-/* Apertura tras una sección crema (sin arco de cierre): el recorte dejaría ver
-   blanco a los lados, así que la sección no se recorta y unas "cortinas" del color
-   de la sección anterior cubren sus lados y esquinas, con el mismo ancho y radio
-   que el recorte. El color crema se toma en <main> porque las secciones oscuras
-   reasignan --color-bg-subtle. Ej.: Inversionistas, compañía en crema → Próximo
-   evento en azul. */
-main {
-  --open-behind: var(--color-bg-subtle);
-}
-
-.section--subtle:not(.section--curve-bottom) + .section--open-in:not(.section--subtle) {
-  position: relative;
-  clip-path: none;
-}
-
-.section--subtle:not(.section--curve-bottom) + .section--open-in:not(.section--subtle)::before {
-  --open-side: calc((1 - var(--open-progress, 1)) * var(--open-inset));
-  --open-corner: calc((1 - var(--open-progress, 1)) * var(--open-radius));
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1; /* sobre el contenido, como el recorte */
-  pointer-events: none;
-  background:
-    linear-gradient(var(--open-behind), var(--open-behind)) left top / var(--open-side) 100% no-repeat,
-    linear-gradient(var(--open-behind), var(--open-behind)) right top / var(--open-side) 100% no-repeat,
-    radial-gradient(circle at 100% 100%, transparent var(--open-corner), var(--open-behind) var(--open-corner)) left var(--open-side) top 0 / var(--open-corner) var(--open-corner) no-repeat,
-    radial-gradient(circle at 0 100%, transparent var(--open-corner), var(--open-behind) var(--open-corner)) right var(--open-side) top 0 / var(--open-corner) var(--open-corner) no-repeat;
-}
-
 /* Borde inferior curvo ([data-section-curve], components.js): en vez de un corte
    recto, la sección termina en un arco suave (como un horizonte) que se monta
    sobre la siguiente y se aplana a medida que se hace scroll (--curve-progress de
@@ -6866,6 +6836,27 @@ html:not(.js) .company-visual__tag {
     justify-self: start;
     align-self: end;
     margin-top: var(--space-32);
+  }
+}
+
+/* Recuadro azul al ancho del contenido (.event-box, con .section--inverse
+   .section--water .on-dark): el fondo de agua en un rectángulo redondeado, sin
+   Apertura ni Horizonte; entra con el revelado normal. Inversionistas › Próximo
+   evento (Felipe, 2026-12-17). */
+.event-box {
+  padding: var(--space-40) var(--space-24);
+  border-radius: var(--radius-xl);
+}
+
+@media (min-width: 768px) {
+  .event-box {
+    padding: var(--space-48) var(--space-48);
+  }
+}
+
+@media (min-width: 1024px) {
+  .event-box {
+    padding: var(--space-64) var(--space-64);
   }
 }
 

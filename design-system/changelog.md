@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Inversionistas: Próximo evento en recuadro azul al ancho del contenido
+- Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. La sección azul a todo el ancho (con Apertura y Horizonte) se reemplaza por un recuadro redondeado con el fondo de agua al ancho del contenido (`.event-box`, nuevo en el kit), dentro de una sección blanca; la crema anterior termina en corte recto. Se retiran las cortinas crema de la entrada anterior (ya no hacen falta) y Contacto pasa a `section--joined` para que entre el recuadro y Contacto quede solo el aire de una sección. Es una excepción al "sin cajas", pedida por Felipe.
+
 ## 2026-12-17 · Inversionistas: la crema no cierra con arco; solo entra el azul
 - Código ✓ · Pedido de Felipe. Una compañía integrada deja el Horizonte (cierre curvo) para no mezclarse con la Apertura del Próximo evento. Como la Apertura recorta la sección y dejaría ver blanco entre la crema y el azul, cuando una sección oscura con Apertura sigue a una crema sin Horizonte, en vez de recortarse muestra cortinas crema con el mismo ancho y radio del recorte (`main { --open-behind }` + `::before`). Documentado en `motion.md`.
 
