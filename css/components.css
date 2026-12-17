@@ -1406,7 +1406,7 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
   }
 }
 
-/* Variante con alto igualado: la franja crema mide lo mismo que título + bajada
+/* Variante con alto igualado: la franja crema mide lo mismo que título, bajada y acciones
    (no se mide por su propio contenido: contain: size) y las acciones van bajo el
    texto. El libro sobresale arriba y abajo. En mobile, igual que la fila. */
 .annual-featured--match .annual-featured__body {
@@ -1437,7 +1437,7 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
 
   .annual-featured--match .annual-featured__media {
     grid-column: 2;
-    grid-row: 1;
+    grid-row: 1 / 3;
     align-self: stretch;
     aspect-ratio: auto;
     contain: size;
@@ -1456,7 +1456,7 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
   }
 
   .annual-featured--match .annual-featured__cover {
-    width: 84%;
+    width: 94%;
     margin: 0;
   }
 }

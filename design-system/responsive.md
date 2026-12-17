@@ -125,4 +125,4 @@ Capturas con Playwright en 375, 768, 1024, 1280 y 1440px de todo lo modificado. 
 
 ## Documento destacado con alto igualado (`.annual-featured--match`)
 - Mobile: apilado, portada arriba, luego título, bajada y acciones.
-- 768 y 1024: mismas columnas que la fila; la franja crema toma el alto de título + bajada y las acciones quedan bajo el texto. Si el texto es alto (768), el libro cabe dentro de la franja; en desktop, sobresale.
+- 768 y 1024: mismas columnas que la fila; la franja crema toma el alto del bloque de texto, desde el título hasta los botones. Si el texto es alto (768), el libro cabe dentro de la franja; en desktop, sobresale.
