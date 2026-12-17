@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Inversionistas: se retira el Próximo evento
+- Código ✓ · Pedido de Felipe. Se quita el recuadro azul del Próximo evento. Una compañía integrada vuelve a cerrar con el Horizonte (`section--curve-bottom`) y Contacto vuelve a su espacio normal de sección. `.event-box` e `.ir-module--row` quedan en el kit, sin uso en páginas.
+
 ## 2026-12-17 · Sustentabilidad mobile: sliders en lista con foto y pilares; cifras de a dos
 - Código ✓ · Pedido de Felipe (cambia el patrón mobile que estaba definido). Bajo 768 px: la lista con foto (`.media-switch`) y los tres pilares (`.pillars--three`) pasan de apilados a slider horizontal con scroll-snap (una pieza al 85 % y parte de la siguiente, como `.value-list--row`); las cifras en tres (`.stats--three`) quedan dos arriba y la tercera abajo con línea a todo el ancho, como las demás cifras. Tablet y desktop sin cambios. Actualizado `responsive.md`.
 
