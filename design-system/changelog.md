@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Documento destacado en fila: texto a la izquierda, portada a la derecha
+- Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. `.annual-featured--row` invierte sus columnas desde 768 (7fr 5fr; 8fr 4fr desde 1024). En mobile sigue apilado con la portada arriba.
+
 ## 2026-12-17 · Sustentabilidad: Anuario de Comunidades (nueva variante `.annual-featured--row`)
 - Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. Variante en fila del destacado de Memoria, más baja (235 px en desktop frente a 511 px): portada pequeña, título, descripción breve y "Ver PDF" / "Descargar". Agregada a `kit.html`, `ui-kit.md` y `responsive.md`. Se usa en Comunidades tras las cifras, con la portada de la memoria como provisoria `[foto por definir]` y descripción `[contenido por definir]`.
 

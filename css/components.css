@@ -1342,8 +1342,8 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
   margin-top: var(--space-16);
 }
 
-/* Documento destacado en fila: portada pequeña a la izquierda y, a la derecha,
-   título, descripción breve y acciones. Más bajo que el destacado de Memoria.
+/* Documento destacado en fila: título, descripción breve y acciones a la izquierda
+   y la portada pequeña a la derecha. Más bajo que el destacado de Memoria.
    En mobile, apilado (portada arriba). */
 .annual-featured--row {
   gap: var(--space-24);
@@ -1371,15 +1371,19 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
 @media (min-width: 768px) {
   .annual-featured--row {
     display: grid;
-    grid-template-columns: 5fr 7fr;
+    grid-template-columns: 7fr 5fr;
     align-items: center;
     gap: var(--space-40);
+  }
+
+  .annual-featured--row .annual-featured__media {
+    order: 2;
   }
 }
 
 @media (min-width: 1024px) {
   .annual-featured--row {
-    grid-template-columns: 4fr 8fr;
+    grid-template-columns: 8fr 4fr;
     gap: var(--space-64);
   }
 
