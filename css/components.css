@@ -1338,7 +1338,7 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-16) var(--space-32);
+  gap: var(--space-12);
   margin-top: var(--space-16);
 }
 

@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Botones "Ver PDF" / "Descargar": menos espacio entre ellos
+- Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. `.annual-featured__actions` pasa de 32 px a 12 px entre botones (igual que `.results-release__actions` y los paneles de filtros). Aplica a Memoria integrada y Anuario de Comunidades (Sustentabilidad), Memoria anual (Centro de Resultados) y al kit.
+
 ## 2026-12-17 · Documento destacado en fila: libro más grande que sobresale de la franja
 - Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. La portada ocupa más ancho (columnas 1fr 1fr desde 768 y 5fr 7fr desde 1024) sobre una franja crema más baja (2:1 y 5:2), y el libro, más grande que la franja, sobresale arriba y abajo como efecto. La altura del módulo se mantiene (246 px en desktop). En mobile no cambia.
 
