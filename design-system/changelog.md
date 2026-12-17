@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Inversionistas: la crema no cierra con arco; solo entra el azul
+- Código ✓ · Pedido de Felipe. Una compañía integrada deja el Horizonte (cierre curvo) para no mezclarse con la Apertura del Próximo evento. Como la Apertura recorta la sección y dejaría ver blanco entre la crema y el azul, cuando una sección oscura con Apertura sigue a una crema sin Horizonte, en vez de recortarse muestra cortinas crema con el mismo ancho y radio del recorte (`main { --open-behind }` + `::before`). Documentado en `motion.md`.
+
 ## 2026-12-17 · Inversionistas: cifras dentro de Una compañía integrada
 - Código ✓ · Pedido de Felipe. Las cinco cifras dejan su sección propia y pasan bajo la composición de Una compañía integrada del sur de Chile (crema), con el mismo patrón de Nosotros (`.stats--five.home-stats`: 64 px bajo la composición, 96 px desde 1024, cifras en coral por la excepción ya existente de `.home-stats`; solo se actualizó su comentario en `tokens.css`).
 
