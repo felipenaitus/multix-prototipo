@@ -40,7 +40,7 @@ Regla general: cada funcionalidad se construye para desktop y mobile en la misma
 | Precio de la acción (detalle + gráfico) | Detalle a la izquierda (1/3) con línea vertical; gráfico a la derecha (2/3), proporción 3:1 | Detalle arriba y gráfico abajo, separados por una línea; chips en una fila; gráfico en proporción 2:1 (3:1 desde 768 px) |
 | Contacto IR y alertas al inversionista | Título a la izquierda y contacto a la derecha; debajo, bloque crema a todo el ancho con texto a la izquierda y correo + "Suscribir" a la derecha | Todo apilado; en el bloque crema, el texto arriba y "Suscribir" a todo el ancho bajo el campo |
 | Estrategia ABC (`.abc`) | Tres letras en fila; panel con descripción a la izquierda y foto 16:9 a la derecha | Las tres letras siguen en fila (sin selector); descripción arriba y la foto debajo, a ancho completo |
-| Cifras en tres (`.stats--three`) | Tres en fila separadas por líneas verticales | Una debajo de otra, separadas por líneas |
+| Cifras en tres (`.stats--three`) | Tres en fila separadas por líneas verticales | Tablet: tres en fila. Mobile: dos arriba y la tercera abajo, con una línea a todo el ancho entre filas (como las demás cifras; 2026-12-17) |
 | Fila de oferta (`.job-row`) | Datos a la izquierda y "Ver oferta" a la derecha | "Ver oferta" debajo de los datos; el área y la ciudad pueden pasar a dos líneas |
 | Chips de un valor (`.job-chips`: regiones, tipo de contenido) | Chips en fila | Siempre selector desplegable (el de las pestañas) |
 | Lista de valores en fila (`.value-list--row`) | Cuatro en fila (dos en tablet) | Slider horizontal con scroll-snap: una pieza y parte de la siguiente |
@@ -52,7 +52,7 @@ Regla general: cada funcionalidad se construye para desktop y mobile en la misma
 | Tabla comparativa (`.data-table--compare`) | Tabla: indicador a la izquierda y una columna por alternativa, la destacada en color de marca | Una tarjeta por indicador: el indicador arriba y debajo, por cada alternativa, su ícono y nombre junto al valor |
 | Slider de fotos (`.photo-slider`) | Foto 16:9 al 80 % del ancho del contenido; la pista llega a los bordes de la pantalla y ahí se asoma la siguiente (o la anterior); tramos y flechas debajo | Foto 4:5 al 86 % del ancho; se desliza con el dedo; tramos y flechas debajo |
 | Slider con texto (`.photo-slider--story`) | Foto 4:3 al 80 % del ancho del contenido; título y párrafo (Body) sobre la foto con margen derecho amplio | Foto 9:16 al 86 % del ancho; párrafo en Small; la foto se alarga si el texto no cabe |
-| Lista con foto (`.media-switch`) | Lista de títulos a la izquierda y foto del activo a la derecha; cambia con el mouse | Tablet: dos por fila, cada título con su foto encima. Mobile: uno debajo del otro. Sin interacción |
+| Lista con foto (`.media-switch`) | Lista de títulos a la izquierda y foto del activo a la derecha; cambia con el mouse | Tablet: dos por fila, cada título con su foto encima. Mobile: slider horizontal con scroll-snap, una pieza (foto y título) y parte de la siguiente (2026-12-17). Sin interacción de hover |
 | Tablas en general (dividendos, etc.) | Tabla | Si tiene ≤ 3 columnas, se mantiene; si tiene más, cada fila pasa a tarjeta con pares etiqueta–valor |
 | Paginación | Números + flechas | Flechas + "Página 2 de 8" |
 | Gráfico de la acción | Gráfico con ejes y tooltip al hover | Gráfico simplificado; tooltip al tocar; selector de período en tira con scroll |
@@ -85,7 +85,7 @@ Regla general: cada funcionalidad se construye para desktop y mobile en la misma
 | Línea de tiempo (Nosotros › Historia) | Igual que el relato vertical: título y hito arriba, año sobre el círculo al centro, descripción abajo a la izquierda y la línea con los años abajo a la derecha, flechas debajo | Todo en una columna; los años bajo la línea a todo el ancho (tramos de 44 px de alto) y las flechas debajo a la derecha |
 | Lista de valores | Filas a la derecha del propósito | Debajo del propósito, a ancho completo |
 | Pilares con foto | Dos en fila | Uno debajo del otro, foto a ancho completo |
-| Tres pilares con foto (`.pillars--three`) | Los tres en fila (también en tablet) | Uno debajo del otro, foto a ancho completo |
+| Tres pilares con foto (`.pillars--three`) | Los tres en fila (también en tablet) | Slider horizontal con scroll-snap: un pilar y parte del siguiente (2026-12-17) |
 | Presentación del último trimestre | Ícono, etiqueta, nombre y datos a la izquierda; "Ver PDF" y "Descargar" a la derecha | Ícono y textos arriba; los dos botones debajo, en dos mitades a lo ancho |
 | Últimos documentos del trimestre (`<results-release>` con `data-doc`) | Tres recuadros en fila (5/12, 4/12 y 3/12); enlaces alineados abajo | Tablet: el primero a lo ancho y los otros dos en fila. Mobile: apilados |
 | Sub-menú de Inversionistas | Franja Navy 900 bajo el hero en la página principal; en las páginas internas, arriba del todo (antes del título), fija bajo la fila compacta del header al hacer scroll | Se desliza de lado con el acceso activo centrado; una flecha blanca a la derecha (sobre un fundido Navy 900) indica que hay más secciones y avanza la tira al tocarla; desaparece al llegar al final; queda arriba del todo cuando el header se esconde y bajo el header cuando reaparece |

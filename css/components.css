@@ -8779,7 +8779,8 @@ html:not(.js) .company-visual__tag {
     gap: var(--space-40);
   }
 
-  /* Tres pilares (.pillars--three): los tres en fila desde tablet. Sustentabilidad › Comunidades */
+  /* Tres pilares (.pillars--three): los tres en fila desde tablet (en mobile, slider:
+     ver abajo). Sustentabilidad › Comunidades */
   .pillars.pillars--three {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--space-24);
@@ -8789,6 +8790,30 @@ html:not(.js) .company-visual__tag {
 @media (min-width: 1024px) {
   .pillars.pillars--three {
     gap: var(--space-40);
+  }
+}
+
+/* Mobile: los tres pilares en slider horizontal con scroll-snap; se ve parte del
+   siguiente (Felipe, 2026-12-17) */
+@media (max-width: 767px) {
+  .pillars.pillars--three {
+    display: flex;
+    gap: var(--space-24);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-inline: calc(-1 * var(--layout-gutter));
+    padding-inline: var(--layout-gutter);
+    scroll-padding-inline: var(--layout-gutter);
+  }
+
+  .pillars.pillars--three::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pillars--three > .pillar {
+    flex: 0 0 85%;
+    scroll-snap-align: start;
   }
 }
 
@@ -8960,8 +8985,8 @@ html:not(.js) .company-visual__tag {
 }
 
 /* Lista con foto (.media-switch + [data-media-switch]): títulos numerados
-   separados por líneas delgadas. Mobile: cada título con su foto encima (2 por
-   fila en tablet). Desde 1024 px, la lista queda a la izquierda y las fotos se
+   separados por líneas delgadas. Mobile: cada título con su foto encima, en
+   slider (2 por fila en tablet). Desde 1024 px, la lista queda a la izquierda y las fotos se
    apilan a la derecha (todas en el mismo lugar): al pasar el mouse por un
    título se vuelve el activo y su foto aparece con un fundido y un leve
    acercamiento. Sin cajas. Sustentabilidad › Una salmonicultura moderna. */
@@ -9009,6 +9034,30 @@ html:not(.js) .company-visual__tag {
 
 .media-switch__icon {
   display: none;
+}
+
+/* Mobile: cada título con su foto, en slider horizontal con scroll-snap; se ve
+   parte del siguiente (Felipe, 2026-12-17) */
+@media (max-width: 767px) {
+  .media-switch__list {
+    display: flex;
+    gap: var(--space-24);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-inline: calc(-1 * var(--layout-gutter));
+    padding-inline: var(--layout-gutter);
+    scroll-padding-inline: var(--layout-gutter);
+  }
+
+  .media-switch__list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .media-switch__item {
+    flex: 0 0 85%;
+    scroll-snap-align: start;
+  }
 }
 
 @media (min-width: 768px) {
@@ -9307,16 +9356,15 @@ html:not(.js) .company-visual__tag {
   color: var(--color-text-brand);
 }
 
-/* Cifras en tres (.stats--three): para bloques de tres cifras. En mobile, una
-   debajo de la otra (separadas por líneas horizontales); desde tablet, las tres
-   en fila, sin líneas verticales.
-   Sustentabilidad › Proteína del futuro y Vinculación comunitaria. */
-.stats--three {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.stats--three .stat + .stat {
-  border-top: var(--border-thin) solid var(--color-border-default);
+/* Cifras en tres (.stats--three): para bloques de tres cifras. En mobile, como
+   las demás cifras: dos arriba y la tercera abajo, separadas por una línea
+   (Felipe, 2026-12-17); desde tablet, las tres en fila, sin líneas verticales.
+   Sustentabilidad › Comunidades. */
+@media (max-width: 767px) {
+  /* La tercera ocupa la fila completa: su línea va a todo el ancho */
+  .stats--three .stat:nth-child(3) {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 768px) {

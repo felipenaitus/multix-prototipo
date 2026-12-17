@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Sustentabilidad mobile: sliders en lista con foto y pilares; cifras de a dos
+- Código ✓ · Pedido de Felipe (cambia el patrón mobile que estaba definido). Bajo 768 px: la lista con foto (`.media-switch`) y los tres pilares (`.pillars--three`) pasan de apilados a slider horizontal con scroll-snap (una pieza al 85 % y parte de la siguiente, como `.value-list--row`); las cifras en tres (`.stats--three`) quedan dos arriba y la tercera abajo con línea a todo el ancho, como las demás cifras. Tablet y desktop sin cambios. Actualizado `responsive.md`.
+
 ## 2026-12-17 · Gobernanza: se elimina la subpágina Reportes ESG
 - Código ✓ · Pedido de Felipe. Se quitan la pestaña y el panel Reportes ESG de `gobernanza.html` (quedan Gobierno Corporativo, Hechos Esenciales, Junta de Accionistas y Compliance), la mención en la meta descripción y sus seis entradas del buscador (`js/busqueda.js`). El enlace antiguo `gobernanza.html#reportes-esg` abre la primera pestaña. El tipo de documento "Reportes ESG" del Centro de Resultados no se tocó.
 
