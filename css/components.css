@@ -1368,27 +1368,41 @@ body:has(.site-header.is-hidden) .page-tabs.is-bar {
   margin-top: var(--space-12);
 }
 
+/* Desde 768 la franja crema es más ancha que alta y el libro, más grande que ella,
+   sobresale arriba y abajo (efecto de objeto sobre la franja) */
 @media (min-width: 768px) {
   .annual-featured--row {
     display: grid;
-    grid-template-columns: 7fr 5fr;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: var(--space-40);
   }
 
   .annual-featured--row .annual-featured__media {
     order: 2;
+    aspect-ratio: 2 / 1;
+  }
+
+  .annual-featured--row .annual-featured__cover {
+    width: 112%;
+    max-width: none;
+    margin: calc(var(--space-40) * -1) 0;
   }
 }
 
 @media (min-width: 1024px) {
   .annual-featured--row {
-    grid-template-columns: 8fr 4fr;
+    grid-template-columns: 5fr 7fr;
     gap: var(--space-64);
   }
 
-  .annual-featured--row .annual-featured__body {
-    max-width: 75%;
+  .annual-featured--row .annual-featured__media {
+    aspect-ratio: 5 / 2;
+  }
+
+  .annual-featured--row .annual-featured__cover {
+    width: 96%;
+    margin: calc(var(--space-64) * -1) 0;
   }
 }
 

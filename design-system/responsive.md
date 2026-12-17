@@ -120,5 +120,5 @@ Capturas con Playwright en 375, 768, 1024, 1280 y 1440px de todo lo modificado. 
 
 ## Documento destacado en fila (`.annual-featured--row`)
 - Mobile: apilado, portada arriba a todo el ancho y luego título, descripción y acciones.
-- 768: dos columnas, texto a la izquierda y portada a la derecha (7fr 5fr), centradas en alto.
-- 1024: 8fr 4fr; el texto ocupa el 75 % de su columna.
+- 768: dos columnas iguales, texto a la izquierda y portada a la derecha; la franja crema pasa a 2:1 y el libro sobresale de ella.
+- 1024: 5fr 7fr; franja 5:2, el libro sobresale 64 px arriba y abajo.
