@@ -218,8 +218,9 @@
   --color-bg-accent-hover: var(--color-coral-500);
 }
 
-/* Excepción: las cifras de Nosotros › Presentes en el sur de Chile van en Coral
-   500 sobre crema, como las cifras destacadas sobre blanco (Felipe, 2026-12-14) */
+/* Excepción: las cifras bajo una composición en crema (.home-stats: Nosotros ›
+   Presentes en el sur de Chile e Inversionistas › Una compañía integrada) van en
+   Coral 500 sobre crema, como las cifras destacadas sobre blanco (Felipe, 2026-12-14) */
 .section--subtle .home-stats {
   --color-text-accent-on-dark: var(--color-coral-500);
 }

@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Inversionistas: cifras dentro de Una compañía integrada
+- Código ✓ · Pedido de Felipe. Las cinco cifras dejan su sección propia y pasan bajo la composición de Una compañía integrada del sur de Chile (crema), con el mismo patrón de Nosotros (`.stats--five.home-stats`: 64 px bajo la composición, 96 px desde 1024, cifras en coral por la excepción ya existente de `.home-stats`; solo se actualizó su comentario en `tokens.css`).
+
 ## 2026-12-17 · Inversionistas: sin intro, compañía tras los documentos y Próximo evento en fila
 - Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. Se quitan el título "Relación con Inversionistas" y su bajada (las cinco cifras se mantienen). "Una compañía integrada del sur de Chile" pasa justo después de las tres tarjetas de documentos. En la sección azul se retira "Últimos documentos publicados" y el Próximo evento usa la nueva variante `.ir-module--row` (título y acceso a la izquierda, evento a la derecha en desktop; agregada a `kit.html`, `ui-kit.md` y `responsive.md`). Una sección crema tras `<results-release>` deja 64 px de blanco para no pegarse a las tarjetas crema.
 
