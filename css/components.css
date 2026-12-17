@@ -2763,6 +2763,13 @@ a.pagination__item:hover,
   padding-top: var(--space-48);
 }
 
+/* Si la que sigue tiene fondo (crema), no se pega a las tarjetas crema: queda aire
+   blanco entre ambas y la sección conserva su espacio interior normal */
+.results-release:not([hidden]) + .section--subtle {
+  margin-top: var(--space-64);
+  padding-top: var(--layout-section-gap);
+}
+
 .results-release__inner {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -6829,6 +6836,42 @@ html:not(.js) .company-visual__tag {
     justify-self: start;
     align-self: end;
     margin-top: var(--space-32);
+  }
+}
+
+/* Módulo único en fila (.ir-module--row): cuando queda solo el próximo evento.
+   Hasta desktop, apilado como el módulo; en desktop, título y acceso a la izquierda
+   (juntos, centrados en alto) y el evento destacado a la derecha, entre líneas. */
+@media (min-width: 1024px) {
+  .ir-module--row {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: var(--space-64);
+    row-gap: 0;
+    align-items: center;
+  }
+
+  .ir-module--row > .t-h2 {
+    grid-column: 1;
+    grid-row: 2;
+    padding-bottom: var(--space-24);
+  }
+
+  .ir-module--row > .btn {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: start;
+    margin-top: 0;
+  }
+
+  .ir-module--row > .date-list {
+    grid-column: 2;
+    grid-row: 1 / -1;
+  }
+
+  .ir-module--row .date-item {
+    border-top: var(--border-thin) solid var(--color-border-default);
   }
 }
 
