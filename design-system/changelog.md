@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Sustentabilidad: se elimina ¿Qué nos hace sustentables?
+- Código ✓ · Pedido de Felipe. La sección se quita; sus cifras (`stats--accent`) quedan justo bajo el título de Una salmonicultura moderna y responsable, seguidas del párrafo "Situamos la sustentabilidad…" (`t-body-l`, texto secundario) y luego la lista con foto. Espaciados de página: `.modern__stats` y `.modern__lead` (40/48 px; 48/64 px desde 1024, párrafo al 68 % del ancho).
+
 ## 2026-12-17 · Sustentabilidad: nuevo orden de secciones
 - Código ✓ · Pedido de Felipe. Nuevo orden: Estrategia ABC · (¿Qué nos hace sustentables?, se mantiene por ahora) · Memoria · Una salmonicultura moderna y responsable · Comunidades · Proteína del futuro · Certificaciones y asociatividad · Transparencia y reportes · Preguntas frecuentes. Ajustes de unión: Una salmonicultura moderna entra con línea (`section--continued`) tras la Memoria; Proteína y Certificaciones quedan en una sola franja crema (Apertura al entrar en Proteína, Certificaciones unida sin línea y con el borde curvo al salir); Transparencia entra recta tras la curva y Preguntas frecuentes, con línea.
 

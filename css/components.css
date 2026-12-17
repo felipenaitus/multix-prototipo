@@ -9254,6 +9254,27 @@ html:not(.js) .company-visual__tag {
 }
 
 /* Página Sustentabilidad: espaciados entre piezas del kit */
+/* Una salmonicultura moderna: cifras y párrafo entre el título y la lista con foto */
+.modern__stats {
+  margin-bottom: var(--space-40);
+}
+
+.modern__lead {
+  margin: 0 0 var(--space-48);
+  color: var(--color-text-secondary);
+}
+
+@media (min-width: 1024px) {
+  .modern__stats {
+    margin-bottom: var(--space-48);
+  }
+
+  .modern__lead {
+    max-width: 68%;
+    margin-bottom: var(--space-64);
+  }
+}
+
 /* Presencia territorial: frase y tres cifras bajo los pilares (las líneas son las
    de .stats) */
 .community__presence {
