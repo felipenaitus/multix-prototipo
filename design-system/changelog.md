@@ -4,6 +4,9 @@ Registro de cambios del kit (tokens, estilos de texto y componentes). Cada entra
 
 Formato: `AAAA-MM-DD · [Figma ✓/pendiente] [Código ✓/pendiente] · descripción`
 
+## 2026-12-17 · Gobernanza: se elimina la subpágina Reportes ESG
+- Código ✓ · Pedido de Felipe. Se quitan la pestaña y el panel Reportes ESG de `gobernanza.html` (quedan Gobierno Corporativo, Hechos Esenciales, Junta de Accionistas y Compliance), la mención en la meta descripción y sus seis entradas del buscador (`js/busqueda.js`). El enlace antiguo `gobernanza.html#reportes-esg` abre la primera pestaña. El tipo de documento "Reportes ESG" del Centro de Resultados no se tocó.
+
 ## 2026-12-17 · Inversionistas: Próximo evento en recuadro azul al ancho del contenido
 - Código ✓ · Pendiente de llevar a Figma · Pedido de Felipe. La sección azul a todo el ancho (con Apertura y Horizonte) se reemplaza por un recuadro redondeado con el fondo de agua al ancho del contenido (`.event-box`, nuevo en el kit), dentro de una sección blanca; la crema anterior termina en corte recto. Se retiran las cortinas crema de la entrada anterior (ya no hacen falta) y Contacto pasa a `section--joined` para que entre el recuadro y Contacto quede solo el aire de una sección. Es una excepción al "sin cajas", pedida por Felipe.
 
